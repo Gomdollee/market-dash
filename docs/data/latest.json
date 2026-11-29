@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-29T03:10:27+00:00",
+ "generated_at": "2026-11-29T07:51:23+00:00",
  "sections": {
   "fx": {
    "status": "ok",
-   "attempted_at": "2026-11-29T03:10:27+00:00",
-   "last_success_at": "2026-11-29T03:10:27+00:00",
+   "attempted_at": "2026-11-29T07:51:23+00:00",
+   "last_success_at": "2026-11-29T07:51:23+00:00",
    "error": null,
    "data": {
-    "as_of": "2026-11-28",
+    "as_of": "2026-11-29",
     "rate": 1333.9,
     "prev_rate": 1343.53,
     "prev_date": "2026-11-27",
@@ -21,8 +21,8 @@
   },
   "nasdaq": {
    "status": "ok",
-   "attempted_at": "2026-11-29T03:10:27+00:00",
-   "last_success_at": "2026-11-29T03:10:27+00:00",
+   "attempted_at": "2026-11-29T07:51:23+00:00",
+   "last_success_at": "2026-11-29T07:51:23+00:00",
    "error": null,
    "data": {
     "name": "나스닥 종합",
@@ -1722,13 +1722,13 @@
      "summary": "원화로 투자했다면 나스닥 지수는 +2.37%예요 (달러 기준 +2.31% + 환율 +0.07% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-11-29T03:10:40+00:00"
+    "fetched_at": "2026-11-29T07:51:38+00:00"
    }
   },
   "sp500": {
    "status": "ok",
-   "attempted_at": "2026-11-29T03:10:27+00:00",
-   "last_success_at": "2026-11-29T03:10:27+00:00",
+   "attempted_at": "2026-11-29T07:51:23+00:00",
+   "last_success_at": "2026-11-29T07:51:23+00:00",
    "error": null,
    "data": {
     "name": "S&P 500",
@@ -3276,21 +3276,21 @@
      "summary": "원화로 투자했다면 S&P 500 지수는 +1.66%예요 (달러 기준 +1.60% + 환율 +0.07% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-11-29T03:10:40+00:00"
+    "fetched_at": "2026-11-29T07:51:38+00:00"
    }
   },
   "gold": {
    "status": "ok",
-   "attempted_at": "2026-11-29T03:10:27+00:00",
-   "last_success_at": "2026-11-29T03:10:27+00:00",
+   "attempted_at": "2026-11-29T07:51:23+00:00",
+   "last_success_at": "2026-11-29T07:51:23+00:00",
    "error": null,
    "data": {
     "name": "국제 금값",
     "short": "금",
     "kind": "commodity",
     "gold_krw": {
-     "per_don": 589554,
-     "per_gram": 157214
+     "per_don": 594235,
+     "per_gram": 158463
     },
     "five_year": {
      "since": "2021-11-27",
@@ -4337,7 +4337,7 @@
       ],
       [
        "2026-11-27",
-       3639.6
+       3668.5
       ]
      ],
      "drawdowns": [
@@ -4411,8 +4411,8 @@
        "recovered": null,
        "current": {
         "date": "2026-11-27",
-        "value": 3639.6,
-        "from_end_pct": 3.53
+        "value": 3668.5,
+        "from_end_pct": 4.36
        }
       },
       {
@@ -4688,42 +4688,42 @@
      "desc": "역사적으로도 드문 큰 하락이에요."
     },
     "summary": [
-     "금 값은 지난 거래일에 2.94% 올랐어요.",
-     "최고점보다 31.6% 낮은 '깊은 약세장' 상태예요.",
-     "'역사적 폭락' 단계(-40%)까지 8.4%p 더 떨어지면 도달해요."
+     "금 값은 지난 거래일에 3.75% 올랐어요.",
+     "최고점보다 31.0% 낮은 '깊은 약세장' 상태예요.",
+     "'역사적 폭락' 단계(-40%)까지 9.0%p 더 떨어지면 도달해요."
     ],
     "symbol": "GC=F",
     "as_of": "2026-11-27",
     "prev_date": "2026-11-25",
-    "close": 3639.6,
+    "close": 3668.5,
     "prev_close": 3535.8,
-    "change_pct": 2.94,
+    "change_pct": 3.75,
     "peak": {
      "value": 5318.4,
      "date": "2026-01-29"
     },
-    "drawdown_pct": -31.57,
+    "drawdown_pct": -31.02,
     "gauge": {
      "prev_line": -30.0,
      "next_line": -40.0,
-     "remaining_pp": 8.43,
-     "progress": 0.1566
+     "remaining_pp": 8.98,
+     "progress": 0.1022
     },
     "krw": {
-     "change_pct": 3.0,
+     "change_pct": 3.82,
      "fx_change_pct": 0.07,
      "fx_now": 1343.53,
      "fx_prev": 1342.65,
-     "summary": "원화로 투자했다면 금 값은 +3.00%예요 (달러 기준 +2.94% + 환율 +0.07% 효과)."
+     "summary": "원화로 투자했다면 금 값은 +3.82%예요 (달러 기준 +3.75% + 환율 +0.07% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-11-29T03:10:40+00:00"
+    "fetched_at": "2026-11-29T07:51:38+00:00"
    }
   },
   "fear_greed": {
    "status": "ok",
-   "attempted_at": "2026-11-29T03:10:27+00:00",
-   "last_success_at": "2026-11-29T03:10:27+00:00",
+   "attempted_at": "2026-11-29T07:51:23+00:00",
+   "last_success_at": "2026-11-29T07:51:23+00:00",
    "error": null,
    "data": {
     "score": 24.89,
@@ -5126,8 +5126,8 @@
   },
   "vix": {
    "status": "ok",
-   "attempted_at": "2026-11-29T03:10:27+00:00",
-   "last_success_at": "2026-11-29T03:10:27+00:00",
+   "attempted_at": "2026-11-29T07:51:23+00:00",
+   "last_success_at": "2026-11-29T07:51:23+00:00",
    "error": null,
    "data": {
     "as_of": "2026-11-27",
@@ -5414,13 +5414,13 @@
      ]
     ],
     "live": false,
-    "fetched_at": "2026-11-29T03:10:40+00:00"
+    "fetched_at": "2026-11-29T07:51:38+00:00"
    }
   },
   "movers": {
    "status": "ok",
-   "attempted_at": "2026-11-29T03:10:27+00:00",
-   "last_success_at": "2026-11-29T03:10:27+00:00",
+   "attempted_at": "2026-11-29T07:51:23+00:00",
+   "last_success_at": "2026-11-29T07:51:23+00:00",
    "error": null,
    "data": {
     "universe": "나스닥-100",
@@ -5750,17 +5750,17 @@
       },
       "news": [
        {
-        "title": "The S&P 500 Index Recently Fell to Its Lowest Level Since the 2022 Bear Market. Here's What History Says About Whether You Should Buy Stocks Right Now.",
-        "link": "https://www.fool.com/investing/2026/11/28/the-s-and-p-500-index-recently-fell-to-its-lowest-level-since-the-2022-bear-market-here-s-what-history-says-about-whether-you-should-buy-stocks-right-now/?.tsrc=rss",
+        "title": "AMD Versus NVDA Stock: AMD Is Coming For Nvidia’s AI Crown In 2027, Says Beth Kindig — Analyst Sees Two Chipmakers Heading For A Showdown",
+        "link": "https://stocktwits.com/news-articles/markets/equity/amd-stock-versus-nvda-stock-2027/cNRPCA6R9nL?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-11-29T02:26:02+00:00",
+        "published": "2026-11-29T07:33:13+00:00",
         "lang": "en"
        },
        {
-        "title": "Huge Market Rebound Shows Why It Pays to Stay Invested",
-        "link": "https://www.fool.com/investing/2026/11/28/huge-market-rebound-shows-why-it-pays-to-stay-invested/?.tsrc=rss",
+        "title": "Prediction: This Is What Nvidia Will Be Worth in 2030",
+        "link": "https://www.fool.com/investing/2026/11/29/prediction-this-is-what-nvidia-will-be-worth-in-2030/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-11-29T01:22:02+00:00",
+        "published": "2026-11-29T06:20:02+00:00",
         "lang": "en"
        }
       ]
@@ -5799,10 +5799,10 @@
       "change_pct": 5.38,
       "volume": 76574100,
       "reason": {
-       "title": "[특징주] 인텔리안테크, 우주항공 매수세 유입에 강세...LEO·MEO 위성통신 안테나 부각",
-       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8ydmZPNEt0Y2U0bl8yTFFtakhKUEQ5cjJ0OWVwdnNlN1NNWElsYXpkM0FpbkFDOXU2dXkwNzNjSk9vV3JGZk5TcC0tU09MZFkxMVF3RlhqUGtvNzlWRHYzWWx4WERzbS1uXzBuSQ?oc=5",
-       "source": "와이드경제",
-       "published": "2026-11-27T00:48:02+00:00",
+       "title": "인텔 주가, 오늘 왜 급등하나?",
+       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYZTFUMzNTSWRSZGF2dkdyamRqOUNkaFlXdDR4VjFsYXQtWWdiSGZGeU43T1l1YmNvLUg0RS1hbGJTYXRPSHBIb3diT1daR3BxMmdEeWhpV0lJMFQ2b09zZTJlRmxYamQwSU54WXJReDQ5cXBpME84?oc=5",
+       "source": "Investing.com 한국어",
+       "published": "2026-11-27T10:11:00+00:00",
        "lang": "ko"
       },
       "news": [
@@ -5838,17 +5838,17 @@
       },
       "news": [
        {
+        "title": "Musk Says Grok Bot “Can Do Almost Anything.” One Founder’s Team Already Prefers It to Claude",
+        "link": "https://www.tikr.com/blog/musk-says-grok-bot-can-do-almost-anything-one-founders-team-already-prefers-it-to-claude?ref=yahoofinance&tlnk=yf-261129-rfhcrcc8&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-11-29T07:03:12+00:00",
+        "lang": "en"
+       },
+       {
         "title": "Elon Musk sends SpaceX stock investors a blunt verdict for 2027",
         "link": "https://www.thestreet.com/investing/stocks/elon-musk-sends-spacex-stock-investors-a-blunt-signal-for-2027?.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2026-11-29T01:37:00+00:00",
-        "lang": "en"
-       },
-       {
-        "title": "Billionaire Izzy Englander’s Millennium Cut Its SpaceX Shares 89% to 1.9 Million",
-        "link": "https://247wallst.com/investing/2026/11/28/billionaire-izzy-englanders-millennium-cut-its-spacex-shares-89-to-1-9-million/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-11-28T20:07:29+00:00",
         "lang": "en"
        }
       ]
@@ -5887,13 +5887,13 @@
      }
     ],
     "live": false,
-    "fetched_at": "2026-11-29T03:10:40+00:00"
+    "fetched_at": "2026-11-29T07:51:38+00:00"
    }
   },
   "sectors": {
    "status": "ok",
-   "attempted_at": "2026-11-29T03:10:27+00:00",
-   "last_success_at": "2026-11-29T03:10:27+00:00",
+   "attempted_at": "2026-11-29T07:51:23+00:00",
+   "last_success_at": "2026-11-29T07:51:23+00:00",
    "error": null,
    "data": {
     "as_of": "2026-11-27",
@@ -6008,91 +6008,91 @@
      }
     ],
     "live": false,
-    "fetched_at": "2026-11-29T03:10:40+00:00"
+    "fetched_at": "2026-11-29T07:51:38+00:00"
    }
   },
   "news": {
    "status": "ok",
-   "attempted_at": "2026-11-29T03:10:27+00:00",
-   "last_success_at": "2026-11-29T03:10:27+00:00",
+   "attempted_at": "2026-11-29T07:51:23+00:00",
+   "last_success_at": "2026-11-29T07:51:23+00:00",
    "error": null,
    "data": {
     "items": [
      {
-      "title": "The S&P 500 Index Recently Fell to Its Lowest Level Since the 2022 Bear Market. Here's What History Says About Whether You Should Buy Stocks Right Now.",
-      "link": "https://www.fool.com/investing/2026/11/28/the-s-and-p-500-index-recently-fell-to-its-lowest-level-since-the-2022-bear-market-here-s-what-history-says-about-whether-you-should-buy-stocks-right-now/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-11-29T02:26:02+00:00",
+      "title": "Trump-backed crypto token plunges by more than 50 percent overnight",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdU96THdybEJpRXJYeDZrZHpsOUMzSW1EQ19FdEFXdlIwZ0hkRFY5RHllM0ZHOEh1Zk1OQXdfNDNEZWZoSVJERUdvWGdqdFNuX2Z4Uzc3dUFJSVlZRm5kamYwUFEyWUo5VEhhWXk3Q1dCdl9qd2JLeDFZRG5xdzFPUkxFWjM5bS1SVTY4dU5JX2M0b2xkdkFVZTdPSHd1OE1ZYXZHTGFjNlp6Ni1GNEM5MTFMT3hpdk9LTkVJ?oc=5",
+      "source": "The Washington Post",
+      "published": "2026-11-29T06:29:15+00:00",
       "lang": "en"
      },
      {
-      "title": "She Plans to Retire in Early 2028 With a $1.2 Million 401(k), 80% in Stocks. If Wall Street’s Record-Profit Bet Snaps Back and Stocks Fall 10%, She Loses $96,000 Just as Withdrawals Begin",
-      "link": "https://247wallst.com/personal-finance/2026/11/28/she-plans-to-retire-in-early-2028-with-a-1-2-million-401k-80-in-stocks-if-wall-streets-record-profit-bet-snaps-back-and-stocks-fall-10-she-loses-96000-just-as-withdrawals-begin/?.tsrc=rss",
+      "title": "조정장에도 주식 사는 미국인⋯가계자산 증시 쏠림 역대 최대",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ISVVIc1hPZi1vZ0tVNnh4bzBSR3dIdXFYUjB1RmhwU0h2d0wxLWVWaHFaNXVpNUZ0NHBCSlVFenQza2dUUUswNkJLUFZvcTVlNTBpVw?oc=5",
+      "source": "이투데이",
+      "published": "2026-11-29T05:54:00+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "Nvidia’s Turbulent Week Exposes Bigger Risks For Markets, El-Erian Warns — ‘Incredible Volatility’",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-turbulent-week-exposes-bigger-risks-el-erian-warns/cNRPD2XR9nX?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-11-29T02:18:59+00:00",
+      "published": "2026-11-29T05:15:12+00:00",
       "lang": "en"
      },
      {
-      "title": "피터 시프 \"비트코인·이더리움, 팔 이유는 많아\"",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5QU9MLXlQSk9pbFZqTUFFbFRVR2RBVUNicndvS2VtWE5EaXBSNVc0T19KcGZHaHZSZDZyNTdKN3o1R3B5eUpTZVJQNjhGSUdi?oc=5",
-      "source": "블루밍비트",
-      "published": "2026-11-29T01:51:18+00:00",
+      "title": "미국 증시 급락에도 가계 주식 비중 사상 최고…경제 전반에 자산가격 위험 확대",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NOS01S2pubkxXSVVhN25mTzB4bmtyWmRpa0ZkSThoNGRjekk5SWZ6TlF3VDJJdVI1STI4U1ZzMU1nOGVjSHRZc3h1YldCYUExS1c5dGN6LWFwcW5GM1BCdEtsbF8tUmlKTF9mX2F3?oc=5",
+      "source": "아시아투데이",
+      "published": "2026-11-29T05:00:22+00:00",
       "lang": "ko"
      },
      {
-      "title": "톰 리 \"증시, 중대한 변곡점일 수도...투자 근거 잘 살펴야\"",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwWUZQWlRxSkc1RXNrRXFUYWVHOWdrMkZmMmZrN2hOdVlGbzg3Ql9zMEUxc3oyazZIaGFtVXlwQjZ3eGxXSEJvekJXM0pJekZt?oc=5",
-      "source": "블루밍비트",
-      "published": "2026-11-29T01:39:57+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "뉴욕증시, 기술주 강세 속 나스닥 주간 6% 급등 마감",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XeVN2cmpnQW1yU2xaWHpEdUJiN3NuSElEVkFzMDdtN1B3dmRmcmY1b0U1UzZJNVFUUzcyS3Z0QkJaMWd2aVRaeXF1SmpiN2hNSlZuTHNwNNIBXEFVX3lxTFA3dGZJdXVIMm1VSWJHOGFmclg0bW83QUo0X2dLY3lpVm0yM0VyOUhVaGQxRWJxSGRCaUQ4MlJLWDBSX1lJTGVLdENFcUwzZ3VIdjJBekpVZGhTVjNO?oc=5",
-      "source": "기독일보",
-      "published": "2026-11-29T01:36:17+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "\"월가 AI 투자 무너진다\"…나스닥 5.3% 급락 '검은 금요일' > 시애틀 뉴스/핫이슈",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9MUHVFSkl5MTFqWEdFby1UUVBOdnd3WTE2eUlVN0ROV3VEVkhiODBpQTVEOHhENWpGcHBLaXNJY2c1ZGRaQ3NhbWpn?oc=5",
-      "source": "SeattleN",
-      "published": "2026-11-29T01:23:39+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "Huge Market Rebound Shows Why It Pays to Stay Invested",
-      "link": "https://www.fool.com/investing/2026/11/28/huge-market-rebound-shows-why-it-pays-to-stay-invested/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-11-29T01:22:02+00:00",
+      "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb19GLUViamFBNkd0MDliWUJqWmpsUUVWQzdVVTc0T2gyYS0zck53dGQycE1lZEFoVXF4TEdTZzNBOHJoNnZma2owWTFUeXhCQjR4N1ZxZnJiZXNrZmRnck1sUmpZNUdHRWFpNDhWNUV5U24xWDcyWVdQZ1dHeVg0dVIwMDI?oc=5",
+      "source": "Financial Times",
+      "published": "2026-11-29T05:00:11+00:00",
       "lang": "en"
      },
      {
-      "title": "젠슨 황, 美 의회 첫 증언…'中 반도체 유출' 추궁받는다",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VbXVYNVJJNDJMTHBLcXRnOUJrTVo1VjN0QkVnMzVMY1BrVXQ5a1p3R3ZRVXZjWk5yUXBYbVE1UHZMUGwzeXJSV1hLUWN2ZEkyek16NzJuSTYzeFdTVnJ2ajZBYnRvUnc?oc=5",
-      "source": "자본시장뉴스",
-      "published": "2026-11-29T01:10:37+00:00",
+      "title": "Warren Buffett Said \"Mr. Market Is There to Serve You, Not to Guide You.\" It's the Best Rule I Know for a Stock Market Correction.",
+      "link": "https://www.fool.com/investing/2026/11/28/warren-buffett-said-mr-market-is-there-to-serve-you-not-to-guide-you-it-s-the-best-rule-i-know-for-a-stock-market-correction/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-11-29T04:43:01+00:00",
+      "lang": "en"
+     },
+     {
+      "title": "블프에 불뿜은 AI·기술주…나스닥 2.3%↑[뉴욕마감] - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wd0R5dndJbVpDSDRmZWVNS25KQ2xTYjVJRmo3TEZDSk5xT3ltemhFTWFuZmxwYnJ2TjJpblBOQkJpM1BKeVJKc1JMeWg2NE5Ia1BYcjAzLWp2dVBIUDdBV09yTEtqbFdn0gFuQVVfeXFMUGZkWTAxcFpua3lnR1FESm9YNndFRmZVSnJwUmlKYi1taHZxbFJpQ2duRkZXbWxRTzc2eTNzaTU4ZDdpdlpvN2FObENkM0J1ajFLRVVvUDBCczdZMTd2VnN4QXRtSUpJVGlXMUR1bXc?oc=5",
+      "source": "머니투데이",
+      "published": "2026-11-29T03:33:46+00:00",
       "lang": "ko"
      },
      {
-      "title": "\"집 살 돈까지 주식에\"…미국서 벌어진 사상 초유의 일",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00SWxTT1BlcjRNMlBlZGNSWWFXOFY0cVZFaENGcnBiRkk5blhJYzNPcFNJa0hMSUdVS2ZRN1JzbHBXd2ZqMjBpb3RKTGlqYW5FZzd3cUdrSEZYQQ?oc=5",
-      "source": "한국경제",
-      "published": "2026-11-29T00:55:00+00:00",
-      "lang": "ko"
+      "title": "Bank of America resets 2027 S&P 500 target after market pullback",
+      "link": "https://www.thestreet.com/investing/stocks/bank-of-america-resets-2027-sp-500-target-after-market-pullback?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-11-29T03:33:00+00:00",
+      "lang": "en"
      },
      {
-      "title": "美의회 불려 가는 젠슨 황…투자자 ‘하락 공포’ 꺾어낼 시험대 [투자360]",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jOF9ZMzZUb2ozcTNFcHFtekh6bG9jT1hYV0tKSXUyb3N6eUg2TEZRaUtfTzhFYTl3S0Z5ZVZIQ0tvWjFiX0h5cl9hMUFuU3Z3OGhKWWFn?oc=5",
-      "source": "헤럴드경제",
-      "published": "2026-11-29T00:45:00+00:00",
-      "lang": "ko"
+      "title": "Americans pour $13.1B into Black Friday online shopping, beating expectations",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNVBpMnlRMTlQYUk2ZkluMXJUeWl4Z3lBbnhLeG92MVdleUcwMmQ4MGxlSTRpdnZWTzRqT3NJVzdoR21jZ1RLUW5KNnBiOXR1a1dac09OMU9jcWhkQm5SM2dJUHUzdFZCS3BSSVEybC13MEdwaHdXbjRtM1MyTWJUaDRXOHhYeDFVX080TXlSSjXSAZYBQVVfeXFMT013VEhWRmlJTkxyaXNDMU56RWVTRk9tTDhUOWJ2c3lOaWtkc2h4SFdqMEs2eVNKaHRma2x2VXoyX00yRWpSY0IxQmxpUllrWDl2TGdlUTdCakZRUE1ieW5vb0M1bllET0d3cWRtZWRWWEswVGpQamc2TzU0MjB4b3Zqek5oTTkzdXV2dmVrcmNaUzNYeXFB?oc=5",
+      "source": "Fox Business",
+      "published": "2026-11-29T03:32:00+00:00",
+      "lang": "en"
+     },
+     {
+      "title": "How many Americans are finding inventive ways to save on grocery costs",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRzR6NFppQ2YyUmEtNkJFbk84RWladWVWLV8tTnlLRjAwaWFwdm5sNkhOYThubTBHUzBRNUQ2U0pVRWZPa3FLYnVXWktlLW5kMFlkVlAxRU42aVl3Sm5mQkN3SUxuanFkMUpaYXRSLXZGZk44RnF0bjFjT3RBV0wtZHBB?oc=5",
+      "source": "CBS News",
+      "published": "2026-11-29T02:34:26+00:00",
+      "lang": "en"
      }
     ],
     "keywords": [
      {
       "word": "nvidia",
-      "count": 12,
+      "count": 13,
       "ko": "엔비디아"
      },
      {
@@ -6116,6 +6116,11 @@
       "ko": "중국"
      },
      {
+      "word": "s&p",
+      "count": 8,
+      "ko": "S&P"
+     },
+     {
       "word": "jensen",
       "count": 7,
       "ko": null
@@ -6126,14 +6131,19 @@
       "ko": null
      },
      {
-      "word": "s&p",
-      "count": 6,
-      "ko": "S&P"
-     },
-     {
-      "word": "deals",
+      "word": "center",
       "count": 5,
       "ko": null
+     },
+     {
+      "word": "data",
+      "count": 5,
+      "ko": "데이터/지표"
+     },
+     {
+      "word": "economy",
+      "count": 5,
+      "ko": "경제"
      },
      {
       "word": "fed",
@@ -6141,41 +6151,31 @@
       "ko": "연준"
      },
      {
-      "word": "people",
+      "word": "trade",
       "count": 5,
-      "ko": null
+      "ko": "무역"
      },
      {
-      "word": "tech",
-      "count": 5,
-      "ko": "기술주"
-     },
-     {
-      "word": "center",
+      "word": "americans",
       "count": 4,
       "ko": null
      },
      {
-      "word": "chips",
+      "word": "bank",
       "count": 4,
-      "ko": "반도체"
-     },
-     {
-      "word": "company",
-      "count": 4,
-      "ko": null
+      "ko": "은행"
      }
     ],
-    "keyword_base_count": 116
+    "keyword_base_count": 118
    }
   },
   "calendar": {
    "status": "ok",
-   "attempted_at": "2026-11-29T03:10:27+00:00",
-   "last_success_at": "2026-11-29T03:10:27+00:00",
+   "attempted_at": "2026-11-29T07:51:23+00:00",
+   "last_success_at": "2026-11-29T07:51:23+00:00",
    "error": null,
    "data": {
-    "today_et": "2026-11-28",
+    "today_et": "2026-11-29",
     "start": "2026-11-01",
     "end": "2027-01-31",
     "events": [
@@ -6284,12 +6284,6 @@
     "warnings": [],
     "sessions": [
      {
-      "date": "2026-11-27",
-      "open": "2026-11-27T23:30:00+09:00",
-      "close": "2026-11-28T03:00:00+09:00",
-      "early": true
-     },
-     {
       "date": "2026-11-30",
       "open": "2026-11-30T23:30:00+09:00",
       "close": "2026-12-01T06:00:00+09:00",
@@ -6371,6 +6365,12 @@
       "date": "2026-12-17",
       "open": "2026-12-17T23:30:00+09:00",
       "close": "2026-12-18T06:00:00+09:00",
+      "early": false
+     },
+     {
+      "date": "2026-12-18",
+      "open": "2026-12-18T23:30:00+09:00",
+      "close": "2026-12-19T06:00:00+09:00",
       "early": false
      }
     ]

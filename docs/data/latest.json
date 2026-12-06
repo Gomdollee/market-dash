@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-06T08:00:23+00:00",
+ "generated_at": "2026-12-06T12:20:55+00:00",
  "sections": {
   "fx": {
    "status": "ok",
-   "attempted_at": "2026-12-06T08:00:23+00:00",
-   "last_success_at": "2026-12-06T08:00:23+00:00",
+   "attempted_at": "2026-12-06T12:20:55+00:00",
+   "last_success_at": "2026-12-06T12:20:55+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-06",
@@ -21,8 +21,8 @@
   },
   "nasdaq": {
    "status": "ok",
-   "attempted_at": "2026-12-06T08:00:23+00:00",
-   "last_success_at": "2026-12-06T08:00:23+00:00",
+   "attempted_at": "2026-12-06T12:20:55+00:00",
+   "last_success_at": "2026-12-06T12:20:55+00:00",
    "error": null,
    "data": {
     "name": "나스닥 종합",
@@ -1722,13 +1722,13 @@
      "summary": "원화로 투자했다면 나스닥 지수는 -3.04%예요 (달러 기준 -2.37% + 환율 -0.69% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-06T08:00:44+00:00"
+    "fetched_at": "2026-12-06T12:21:09+00:00"
    }
   },
   "sp500": {
    "status": "ok",
-   "attempted_at": "2026-12-06T08:00:23+00:00",
-   "last_success_at": "2026-12-06T08:00:23+00:00",
+   "attempted_at": "2026-12-06T12:20:55+00:00",
+   "last_success_at": "2026-12-06T12:20:55+00:00",
    "error": null,
    "data": {
     "name": "S&P 500",
@@ -3276,13 +3276,13 @@
      "summary": "원화로 투자했다면 S&P 500 지수는 -2.15%예요 (달러 기준 -1.47% + 환율 -0.69% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-06T08:00:44+00:00"
+    "fetched_at": "2026-12-06T12:21:09+00:00"
    }
   },
   "gold": {
    "status": "ok",
-   "attempted_at": "2026-12-06T08:00:23+00:00",
-   "last_success_at": "2026-12-06T08:00:23+00:00",
+   "attempted_at": "2026-12-06T12:20:55+00:00",
+   "last_success_at": "2026-12-06T12:20:55+00:00",
    "error": null,
    "data": {
     "name": "국제 금값",
@@ -4717,13 +4717,13 @@
      "summary": "원화로 투자했다면 금 값은 -0.37%예요 (달러 기준 +0.33% + 환율 -0.69% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-06T08:00:44+00:00"
+    "fetched_at": "2026-12-06T12:21:09+00:00"
    }
   },
   "fear_greed": {
    "status": "ok",
-   "attempted_at": "2026-12-06T08:00:23+00:00",
-   "last_success_at": "2026-12-06T08:00:23+00:00",
+   "attempted_at": "2026-12-06T12:20:55+00:00",
+   "last_success_at": "2026-12-06T12:20:55+00:00",
    "error": null,
    "data": {
     "score": 39.83,
@@ -5126,8 +5126,8 @@
   },
   "vix": {
    "status": "ok",
-   "attempted_at": "2026-12-06T08:00:23+00:00",
-   "last_success_at": "2026-12-06T08:00:23+00:00",
+   "attempted_at": "2026-12-06T12:20:55+00:00",
+   "last_success_at": "2026-12-06T12:20:55+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-04",
@@ -5414,13 +5414,13 @@
      ]
     ],
     "live": false,
-    "fetched_at": "2026-12-06T08:00:44+00:00"
+    "fetched_at": "2026-12-06T12:21:09+00:00"
    }
   },
   "movers": {
    "status": "ok",
-   "attempted_at": "2026-12-06T08:00:23+00:00",
-   "last_success_at": "2026-12-06T08:00:23+00:00",
+   "attempted_at": "2026-12-06T12:20:55+00:00",
+   "last_success_at": "2026-12-06T12:20:55+00:00",
    "error": null,
    "data": {
     "universe": "나스닥-100",
@@ -5438,7 +5438,7 @@
        "title": "Fortinet Inc (FTNT) 주식 움직였습니다 상승 6.91%에 12월4일: 전체 분석",
        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMHNCSEx3WjhEMWg2ZHp3VmNvcmMxaWh2X0xQdWZvWTVKeHo0MTRacTZkaXF0eUJrSjdGb3ZnSmhWY3c4OGNyQ3lBcG0xV2lkUkVrcU5YQ2RkclJUcUpFR2JkYmY1SE5FR2ZzZVBoU2cxbnN2VUExbXo3SnVybThhVHAwN2xza1B3eXlJT3N5NA?oc=5",
        "source": "TradingKey",
-       "published": "2026-12-04T19:17:19+00:00",
+       "published": "2026-12-04T10:17:00+00:00",
        "lang": "ko"
       },
       "news": [
@@ -5657,10 +5657,10 @@
       "change_pct": -10.15,
       "volume": 8618600,
       "reason": {
-       "title": "Arm Holdings PLC (ARM) 주식 움직였습니다 하락 8.75%에 12월4일: 핵심 원인 공개",
-       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ09MMUNuemdaZFRXYnY2NkFRbE9XU3ZMbTdscl9hbUFuVGVmN3B6NlpNTDJyRnJ0MzlKUG5faXhfRWwyX0xralc4YTFyWGtFVUNBS1hlYXF2aHl6Y1dnYWZ3V0NpYWZEVkNQUW9jSC00dVBEdGVmSi1YZVBBN1NDVzFXNEZBaTJuaFZYZU9B?oc=5",
-       "source": "TradingKey",
-       "published": "2026-12-04T17:17:16+00:00",
+       "title": "Arm 주가, 오늘 개장 전 거래에서 급락한 이유는?",
+       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xWTBVNDlwcVRWYklkQk9LRVNiMnBzY3R6SF9LMFpFdk9TZjJRbExxcjVNMWVGUzMzejhFdER1cmRfclhLUlE1cXFsdXhxTGFhbFBCZ09LdjNKU0RZaXprTkVsa292cG9BMjlxb0c1dDNoaGk0VG9V?oc=5",
+       "source": "Investing.com 한국어",
+       "published": "2026-12-04T10:29:00+00:00",
        "lang": "ko"
       },
       "news": [
@@ -5767,20 +5767,20 @@
       },
       "news": [
        {
-        "title": "Trump’s crackdown on Chinese AI puts $300m Nscale funding deal at risk",
-        "link": "https://uk.finance.yahoo.com/news/trump-crackdown-chinese-ai-puts-070000200.html?.tsrc=rss",
+        "title": "I’m 45 and tired of the volatility of the stock market. Can’t I just park my cash in high-yield savings until I retire?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/m-45-tired-volatility-stock-120000495.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-06T07:00:00+00:00",
+        "published": "2026-12-06T12:00:00+00:00",
         "lang": "en",
-        "title_ko": "중국 AI에 대한 트럼프의 단속으로 3억 달러 규모의 Nscale 자금 조달 거래가 위험에 빠짐"
+        "title_ko": "나는 45세이고 주식 시장의 변동성에 지쳤습니다. 은퇴할 때까지 현금을 고수익 저축에 넣어둘 수는 없나요?"
        },
        {
-        "title": "Nvidia Is Now the Cheapest of the \"Magnificent Seven\" Stocks. Is This a Once-in-a-Generation Buying Opportunity?",
-        "link": "https://www.fool.com/investing/2026/12/06/nvidia-is-now-the-cheapest-of-the-magnificent-seven-stocks-is-this-a-once-in-a-generation-buying-opportunity/?.tsrc=rss",
+        "title": "We're Witnessing the Stock Market Do Something for Only the 4th Time Since the Great Recession, and History Says It's Obvious What Comes Next for Stocks",
+        "link": "https://www.fool.com/investing/2026/12/06/witnessing-stock-market-do-something-only-4th-time-since-great-recession-history-says-obvious-what-next-for-stocks/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-06T06:58:02+00:00",
+        "published": "2026-12-06T11:56:02+00:00",
         "lang": "en",
-        "title_ko": "Nvidia는 이제 \"Magnificent Seven\" 주식 중 가장 저렴한 주식입니다. 이것은 한 세대에 한 번뿐인 구매 기회입니까?"
+        "title_ko": "우리는 대불황 이후 주식시장이 4번째로 어떤 일을 하는 것을 목격하고 있으며, 역사에 따르면 주식의 다음 단계는 분명합니다."
        }
       ]
      },
@@ -5800,20 +5800,20 @@
       },
       "news": [
        {
+        "title": "MU, SNDK Valuations Sink As Analysts Bet On Memory Bust — Beth Kindig Explains Why Wall Street Could Be Wrong",
+        "link": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-valuations-sink-analysts-bet-memory-bust-beth-kindig-wall-street-wrong/cN5fdraR9sU?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-06T09:17:16+00:00",
+        "lang": "en",
+        "title_ko": "MU, SNDK 가치는 분석가들이 메모리 붕괴에 베팅함에 따라 하락합니다 - Beth Kindig가 월스트리트가 틀릴 수 있는 이유를 설명합니다"
+       },
+       {
         "title": "Cameron Dawson Says Micron’s Margins “Fall a Lot” in a Downturn. Analysts Already Pencil In a 22-Point Drop",
         "link": "https://www.tikr.com/blog/cameron-dawson-says-microns-margins-fall-a-lot-in-a-downturn-analysts-already-pencil-in-a-22-point-drop?ref=yahoofinance&tlnk=yf-261205-rrj2hf7v&.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2026-12-05T22:50:17+00:00",
         "lang": "en",
         "title_ko": "Cameron Dawson은 경기 침체기에 Micron의 마진이 \"많이 하락\"했다고 말합니다. 분석가들은 이미 22포인트 하락을 기록했습니다."
-       },
-       {
-        "title": "Micron Is Down 11% in a Month. Goldman Sachs Just Upgraded It to Buy With a $1,100 Target. Can MU Get Back to $800?",
-        "link": "https://247wallst.com/investing/2026/12/05/micron-is-down-11-in-a-month-goldman-sachs-just-upgraded-it-to-buy-with-a-1100-target-can-mu-get-back-to-800/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-05T14:42:12+00:00",
-        "lang": "en",
-        "title_ko": "마이크론은 한 달 만에 11% 하락했다. Goldman Sachs는 방금 $1,100 목표로 구매하도록 업그레이드했습니다. MU가 $800로 돌아갈 수 있나요?"
        }
       ]
      },
@@ -5834,20 +5834,20 @@
       },
       "news": [
        {
+        "title": "Why One Wall Street Analyst Sees 60% Upside in Broadcom",
+        "link": "https://www.fool.com/investing/2026/12/06/why-one-wall-street-analyst-sees-60-upside-in-broadcom/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-06T11:32:02+00:00",
+        "lang": "en",
+        "title_ko": "한 월스트리트 분석가가 Broadcom의 60% 상승 여력을 보는 이유"
+       },
+       {
         "title": "Intel Is Up 45% in a Year. Doubling Its Server Chip Capacity Is “Still Not Enough.” Time to Buy?",
         "link": "https://www.tikr.com/blog/intel-is-up-45-in-a-year-doubling-its-server-chip-capacity-is-still-not-enough-time-to-buy?ref=yahoofinance&tlnk=yf-261205-m9fv249f&.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2026-12-05T20:22:04+00:00",
         "lang": "en",
         "title_ko": "인텔은 1년 만에 45% 상승했습니다. 서버 칩 용량을 두 배로 늘리는 것은 \"아직 충분하지 않습니다.\" 구매할 시간인가요?"
-       },
-       {
-        "title": "Intel Lost 39% in Three Months. Its Data Center Sales Just Grew 78%",
-        "link": "https://www.tikr.com/blog/intel-lost-39-in-three-months-its-data-center-sales-just-grew-78?ref=yahoofinance&tlnk=yf-261205-p538jj4h&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-05T20:21:35+00:00",
-        "lang": "en",
-        "title_ko": "인텔은 3개월 만에 39% 손실을 입었습니다. 데이터 센터 매출이 78% 증가했습니다."
        }
       ]
      },
@@ -5867,20 +5867,20 @@
       },
       "news": [
        {
-        "title": "Will SpaceX Buy Tesla? Gary Black Sees a Year-End Deal, Warns SpaceX Stock Could Fall Up to 20%",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-buy-tesla-gary-black-043006436.html?.tsrc=rss",
+        "title": "Northrop Grumman's New Space Rocket Still Not Ready for Primetime -- So It's Asking SpaceX for Help",
+        "link": "https://www.fool.com/investing/2026/12/06/northrop-grumman-s-new-space-rocket-still-not-ready-for-primetime-so-it-s-asking-spacex-for-help/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-06T04:30:06+00:00",
+        "published": "2026-12-06T11:26:02+00:00",
         "lang": "en",
-        "title_ko": "SpaceX가 Tesla를 인수할까요? 게리 블랙(Gary Black), 연말 거래를 보고 SpaceX 주가가 최대 20% 하락할 수 있다고 경고"
+        "title_ko": "Northrop Grumman의 새로운 우주 로켓은 아직 프라임타임 준비가 되지 않았습니다. 그래서 SpaceX에 도움을 요청하고 있습니다."
        },
        {
-        "title": "Elon Musk has Tesla and SpaceX investors facing a big decision",
-        "link": "https://www.thestreet.com/investing/stocks/elon-musk-has-tesla-and-spacex-investors-facing-a-big-decision?.tsrc=rss",
+        "title": "SpaceX and Tesla Are Closing In on a Merger. Should You Buy SpaceX Stock Before They Do?",
+        "link": "https://www.fool.com/investing/2026/12/06/spacex-and-tesla-are-closing-in-on-a-merger-should-you-buy-spacex-stock-before-they-do/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-06T03:17:00+00:00",
+        "published": "2026-12-06T09:35:02+00:00",
         "lang": "en",
-        "title_ko": "Elon Musk는 Tesla 및 SpaceX 투자자들이 큰 결정에 직면하게 되었습니다."
+        "title_ko": "SpaceX와 Tesla가 합병을 마무리하고 있습니다. SpaceX 주식을 구매하기 전에 구매해야 할까요?"
        }
       ]
      },
@@ -5920,13 +5920,13 @@
      }
     ],
     "live": false,
-    "fetched_at": "2026-12-06T08:00:44+00:00"
+    "fetched_at": "2026-12-06T12:21:09+00:00"
    }
   },
   "sectors": {
    "status": "ok",
-   "attempted_at": "2026-12-06T08:00:23+00:00",
-   "last_success_at": "2026-12-06T08:00:23+00:00",
+   "attempted_at": "2026-12-06T12:20:55+00:00",
+   "last_success_at": "2026-12-06T12:20:55+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-04",
@@ -6041,92 +6041,91 @@
      }
     ],
     "live": false,
-    "fetched_at": "2026-12-06T08:00:44+00:00"
+    "fetched_at": "2026-12-06T12:21:09+00:00"
    }
   },
   "news": {
    "status": "ok",
-   "attempted_at": "2026-12-06T08:00:23+00:00",
-   "last_success_at": "2026-12-06T08:00:23+00:00",
+   "attempted_at": "2026-12-06T12:20:55+00:00",
+   "last_success_at": "2026-12-06T12:20:55+00:00",
    "error": null,
    "data": {
     "items": [
      {
-      "title": "美中 갈등 사이에 낀 韓 반도체...솔리다임 美 투자 엎어진 까닭[이상은의 워싱턴나우]",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16SGI1LWtONkE4cF9kV3pPSWNuV3E3V0M3bEdVbExxLVYyYVlrX2dFMXVRd0ZYTlZQV3NlT2JKdy1FYnBYUDVKRDZDY1phWWFlUVR4VW8tZURTUQ?oc=5",
-      "source": "한국경제",
-      "published": "2026-12-06T07:57:07+00:00",
+      "title": "Wall Street to launch round-the-clock stock market trading",
+      "link": "https://uk.finance.yahoo.com/news/wall-street-launch-round-clock-115727453.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-06T11:57:27+00:00",
+      "lang": "en",
+      "title_ko": "월스트리트, 24시간 주식시장 거래 개시"
+     },
+     {
+      "title": "We're Witnessing the Stock Market Do Something for Only the 4th Time Since the Great Recession, and History Says It's Obvious What Comes Next for Stocks",
+      "link": "https://www.fool.com/investing/2026/12/06/witnessing-stock-market-do-something-only-4th-time-since-great-recession-history-says-obvious-what-next-for-stocks/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-06T11:56:02+00:00",
+      "lang": "en",
+      "title_ko": "우리는 대불황 이후 주식시장이 4번째로 어떤 일을 하는 것을 목격하고 있으며, 역사에 따르면 주식의 다음 단계는 분명합니다."
+     },
+     {
+      "title": "AppLovin Gained More Than 70% in a Single Month. Can the Rally Continue?",
+      "link": "https://www.fool.com/investing/2026/12/06/applovin-gained-more-than-70-in-a-single-month-can-the-rally-continue/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-06T11:30:02+00:00",
+      "lang": "en",
+      "title_ko": "AppLovin은 한 달 만에 70% 이상의 수익을 올렸습니다. 집회는 계속될 수 있을까?"
+     },
+     {
+      "title": "Stocks Just Had Their Worst November Since 2008. Here's What History Says Happens in December.",
+      "link": "https://www.fool.com/investing/2026/12/06/stocks-just-had-their-worst-november-since-2008-here-s-what-history-says-happens-in-december/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-06T11:12:02+00:00",
+      "lang": "en",
+      "title_ko": "주식은 2008년 이후 최악의 11월을 보냈습니다. 역사가 12월에 일어난 일을 알려드립니다."
+     },
+     {
+      "title": "[주간증시전망] 엔비디아 악재, 외국인 매도 전환···코스피 5200선 지켜낼까",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lREdIa0lXQ3VwckRMWXQtX3VoRUdhQTFrN1phMVdvT2xpaWJPMXpWMUhCUmRCUTlQalhsMGNsU1k1SWNZazEzMkJDTEt3T0dXZG1vTm9OdmVCNGYzSmo2dUhBQm1TMWJEMHc?oc=5",
+      "source": "서울파이낸스",
+      "published": "2026-12-06T11:00:00+00:00",
       "lang": "ko"
      },
      {
-      "title": "반짝 랠리 벌써 끝났나...美 FOMC, 올해 마지막 네 마녀의 날 분수령",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQY0pGMGJ1V0REcmJvTGw3RU5Dc3lQQ0tzYUdmT3pwakdFWnRJbjZJTllNWG5RUTNXVG1sLWl1dnNHSEFub2cxaFFqNHJaQXZ2VWZfVVB2MlhMZ9IBWEFVX3lxTE0tRlBITmFHU2VPZlVQVXF1YWdYY2NEajRxcml1OTZpS1lRMlM0R2JYSWwyUDYwZWd1RGhYYmRmMWRaZ0dYenBuNnVxNV95WHVmZEMzMjRMTEM?oc=5",
-      "source": "아주경제",
-      "published": "2026-12-06T07:45:08+00:00",
+      "title": "Trump Media faces $25 million margin call after Bitcoin drop, report says",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zbThkRUhUeEJldnJYc2JSTHQtbmh0VWZMQzlfN05RVlBDLUJ1cjk2OVB2N0pRNU1kUzAxbXBvQWNyY3hfSHdPWE5KN0diVkdmSDJleUc5U0xKOERqTjZZbDlZNEdDODJyUmxIajhJYmZkbENUYW9qeWUzZXp6Zw?oc=5",
+      "source": "Mashable",
+      "published": "2026-12-06T10:56:53+00:00",
+      "lang": "en",
+      "title_ko": "트럼프 미디어는 비트코인 ​​하락 이후 2,500만 달러의 마진 콜에 직면해 있다고 보고서는 밝혔습니다."
+     },
+     {
+      "title": "[뉴욕증시-주간전망] 산타랠리 '분수령'···FOMC 점도표·브로드컴 실적 '변수'",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zSTV4clJkSTVTWTYxbGZkdndvSGxPaW5VaW5CMHR1UnlJcmVtUmpaVkdaUkZNbFhzYXhCdUduaEk0WkV0S2FoQml2aVY3d1JtT1NVdHlhTDY1ejFaLXBLckFvc3pzT0FMWmc?oc=5",
+      "source": "서울파이낸스",
+      "published": "2026-12-06T10:43:08+00:00",
       "lang": "ko"
      },
      {
-      "title": "Former DHS secretary Kristi L. Noem’s divorce is finalized",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVlNHQnNqbUF1NGRJX1pJOUFHSURsY3RjMEJYeVhPWGFrdklwVWhwMGt4M21XWXRtTDhHZ1drcDljUVU1ZXZuOE9wLV9DejhjQUFvR0ZKWFZXMXkzRy1NeFk2Ni1pQ2ozZDhEdlpBN3h4cnMybVViN2pld0JZdEJoNnlQQTNOS0FDOXFkYUgzcTN1eGlTV1IwM0JHNW5KcVhlV081eGlrajRza3EtZ01LRmlNbkg?oc=5",
-      "source": "The Washington Post",
-      "published": "2026-12-06T07:04:57+00:00",
+      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYVZWb2JLWFRGY2xOZEZTMTNYak0tdHFyVWllcnljb0UwbnkxNmVldTNGSEc1WXJEbEk3WHV6LXBWalZRLW5yMnoyVlN0alF3ejFVQXM3ckxnY3VLLXA2NFhWWFhvYjh4MU9LNnFtS2ZPbzZyWWZUZzdCbmxoSlRyeGpobU1aMWZqTkNiU1EtakdYUmViUVFLNm5tbTBkclc1ZmE5M1pHQ2U2QdIBrwFBVV95cUxQOHZDdC00eWhCY2VFb0dIM2JpdWwwQkpxTUVocV8zSkVQTTRieHRHQVVRLTc2RlBWV3RnUmxmUHRtS0ljandnRnNqY3BiUGJIRVlNX1dSYXk2YjlfSXRiOFdHT2RmV1FsWmFrcHc3Q1cwcWUtYlNnZTVwck8yVWMwdmZZaTEzS0x5a0wyR3RlMjlGcWk1Qm9qV0pOSXplUWgtaG5XdU0xOEhRS0dCd0F3?oc=5",
+      "source": "CNBC",
+      "published": "2026-12-06T10:24:14+00:00",
       "lang": "en",
-      "title_ko": "전 DHS 장관 Kristi L. Noem의 이혼이 확정되었습니다."
+      "title_ko": "OpenAI와 Anthropic은 암호화 공격을 방지하기 위한 노력에 속도를 내고 있다고 밝혔습니다."
      },
      {
-      "title": "The Best 3 Financial Stocks to Buy for 2027",
-      "link": "https://www.fool.com/investing/2026/12/06/the-best-3-financial-stocks-to-buy-for-2027/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-06T06:43:02+00:00",
-      "lang": "en",
-      "title_ko": "2027년에 매수해야 할 최고의 3개 금융주"
-     },
-     {
-      "title": "FTSE giant ‘quitting London to escape headache on big pay deals’",
-      "link": "https://uk.finance.yahoo.com/news/ftse-giant-quitting-london-escape-063000173.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-06T06:30:00+00:00",
-      "lang": "en",
-      "title_ko": "FTSE 거대 기업 '큰 급여 거래로 인한 골치 아픈 일을 피하기 위해 런던을 그만뒀다'"
-     },
-     {
-      "title": "Mayor Johnson points to ferries as bridge closures begin",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNejJmZy1rX3pkWFRvQlZleG1wbkszd21nZ0gzcWp1SEZjWGltVXM3VExMX2ZiU3N4MmJIc1dYZmlQV0N3YktPOUoxT3NiYTVEQU5WRkprUTBFWWR4dGFvQ3lHN2l3X3FWSzR5WGhoWlRqc1RvWE0zcE1JenhPa2NhSzhaNHJRNDJnVlR5UkdYSVRKYThneUFXNWpCYmVUc0N0V01zaDdzR1FFc01IUmltWUliWERxZnI0Q0M4eUhGVEFjQWxmQ19tQ2h1RzVaZE0?oc=5",
-      "source": "WJCL",
-      "published": "2026-12-06T06:05:00+00:00",
-      "lang": "en",
-      "title_ko": "존슨 시장은 다리 폐쇄가 시작되면서 페리를 지적합니다."
-     },
-     {
-      "title": "Kevin O’Leary Says He ‘Got Slaughtered’ Before He Capped Every Stock at 5%. A 66-Year-Old With $1 Million in an S&P 500 Index Fund Is Over That Line 3 Times",
-      "link": "https://247wallst.com/investing/2026/12/05/kevin-oleary-says-he-got-slaughtered-before-he-capped-every-stock-at-5-a-66-year-old-with-1-million-in-an-sp-500-index-fund-is-over-that-line-3-times/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-06T04:23:00+00:00",
-      "lang": "en",
-      "title_ko": "Kevin O'Leary는 모든 주식의 상한선을 5%로 설정하기 전에 '살해당했다'고 말했습니다. S&P 500 인덱스 펀드에 100만 달러를 보유한 66세 노인이 그 선을 세 번 넘었습니다"
-     },
-     {
-      "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
-      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-06T03:47:20+00:00",
-      "lang": "en",
-      "title_ko": "다우존스 선물: S&P 500 지지 중단, Nvidia 10분기 지연; 매수 지역의 4개 주식"
-     },
-     {
-      "title": "삼성전자, 美 데이터센터 냉각업체 모덱서스와 인수 협상",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxaEtWVUxpcS1faDFSY3B4clNyb2U0cXdVNDh1U1o3X1IwazFWY1c0RHFZYVBwOTVjUG1Yb2Z1V2pVMnBwNjMteVYyTjkwYzdEbC1MY0JGYmxfdkYwRnVsanR6LVFKVUUwZEpFc0RpUzg5YXRaV21IalQwSQ?oc=5",
-      "source": "부산일보",
-      "published": "2026-12-06T03:38:55+00:00",
+      "title": "[금융핫이슈] 엔비디아 덮친 ‘텐큐 폭탄’…삼전닉스는 안전한가?",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tWjBkcl9DOWdnVkM3NUNpVDM4SDZBOEZVb0NsYUdxVGlBWEV0LVJERE5PM2VYTV9ESUltbzhYT1RTUjc4Y1lfdUhQZnlLaWJMREZJaldWZVhLU0otMkJtQldLbUxrSjNKUTI00gFvQVVfeXFMTlJpVzU0WW9xaU5iRVk3VTl0QzdUZHhKaW5zSlhjelBWeWhwcjRhNnVtaVFUckRhSUo0MUlFdFh4Q2tMT3JBVTlydmg4RExSXzM4YUJSOUtiR3Z4cVhTYzJuNTM5TXM5UzEycVBBcFRF?oc=5",
+      "source": "펜앤마이크",
+      "published": "2026-12-06T10:11:34+00:00",
       "lang": "ko"
      },
      {
-      "title": "My open letter to Congress about AI | Bill Gates",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yeC03dlBIN0h3YlNuWEFKc2REVlBrNUlpVkVFcEN1bVZrQVpkanlyaHdRUTZaYWlFMUxwVzhxNGUxZ1lLVHlQNFc3ZXd4Uk9VemJGZlJySkl3dVhBRHJuQS1NWQ?oc=5",
-      "source": "Gates Notes",
-      "published": "2026-12-06T02:24:33+00:00",
-      "lang": "en",
-      "title_ko": "AI에 관해 의회에 보내는 공개 서한 | 빌 게이츠"
+      "title": "미국증시 전망…브로드컴 실적, AI 금융위험 시험대",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tMVB5VllVMnZzS1lkbkN4dXpFRlN0WF9uOEt0NkJWNVJCMktqYk10RXZDMF9aSHZ1TVBNS3o3ZlFkcEJfeFVhM2V3ZjJ5dEhhelIwYmNodzRaa2hMdkdJaURhNnhuZnAtZmpSNEE2Vko4Zw?oc=5",
+      "source": "톱스타뉴스",
+      "published": "2026-12-06T09:55:39+00:00",
+      "lang": "ko"
      }
     ],
     "keywords": [
@@ -6137,7 +6136,7 @@
      },
      {
       "word": "huang",
-      "count": 12,
+      "count": 11,
       "ko": null
      },
      {
@@ -6146,73 +6145,73 @@
       "ko": null
      },
      {
-      "word": "buy",
-      "count": 7,
-      "ko": "매수"
-     },
-     {
-      "word": "china",
-      "count": 7,
-      "ko": "중국"
-     },
-     {
-      "word": "s&p",
-      "count": 7,
-      "ko": "S&P"
-     },
-     {
       "word": "trump",
-      "count": 7,
+      "count": 8,
       "ko": "트럼프"
      },
      {
-      "word": "bitcoin",
-      "count": 4,
-      "ko": "비트코인"
-     },
-     {
-      "word": "chips",
-      "count": 4,
-      "ko": "반도체"
-     },
-     {
-      "word": "means",
-      "count": 4,
-      "ko": null
-     },
-     {
-      "word": "money",
-      "count": 4,
-      "ko": null
-     },
-     {
-      "word": "tech",
-      "count": 4,
-      "ko": "기술주"
+      "word": "china",
+      "count": 6,
+      "ko": "중국"
      },
      {
       "word": "warren",
+      "count": 6,
+      "ko": null
+     },
+     {
+      "word": "bitcoin",
+      "count": 5,
+      "ko": "비트코인"
+     },
+     {
+      "word": "buy",
+      "count": 5,
+      "ko": "매수"
+     },
+     {
+      "word": "s&p",
+      "count": 5,
+      "ko": "S&P"
+     },
+     {
+      "word": "buffett",
+      "count": 4,
+      "ko": "버핏"
+     },
+     {
+      "word": "company",
       "count": 4,
       "ko": null
      },
      {
-      "word": "ban",
-      "count": 3,
+      "word": "elon",
+      "count": 4,
       "ko": null
      },
      {
-      "word": "buffett",
-      "count": 3,
-      "ko": "버핏"
+      "word": "fed",
+      "count": 4,
+      "ko": "연준"
+     },
+     {
+      "word": "investors",
+      "count": 4,
+      "ko": "투자자"
+     },
+     {
+      "word": "musk",
+      "count": 4,
+      "ko": null
      }
     ],
-    "keyword_base_count": 106
+    "keyword_base_count": 110
    }
   },
   "calendar": {
    "status": "ok",
-   "attempted_at": "2026-12-06T08:00:23+00:00",
-   "last_success_at": "2026-12-06T08:00:23+00:00",
+   "attempted_at": "2026-12-06T12:20:55+00:00",
+   "last_success_at": "2026-12-06T12:20:55+00:00",
    "error": null,
    "data": {
     "today_et": "2026-12-06",

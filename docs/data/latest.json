@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-07T03:44:36+00:00",
+ "generated_at": "2026-12-07T08:48:12+00:00",
  "sections": {
   "fx": {
    "status": "ok",
-   "attempted_at": "2026-12-07T03:44:36+00:00",
-   "last_success_at": "2026-12-07T03:44:36+00:00",
+   "attempted_at": "2026-12-07T08:48:12+00:00",
+   "last_success_at": "2026-12-07T08:48:12+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-07",
-    "rate": 1314.68,
+    "rate": 1310.38,
     "prev_rate": 1316.39,
     "prev_date": "2026-12-04",
-    "change_pct": -0.13,
+    "change_pct": -0.46,
     "summary": [
-     "환율이 2원 내렸어요 (1달러 = 1,315원).",
+     "환율이 6원 내렸어요 (1달러 = 1,310원).",
      "달러가 싸지면, 미국 주식을 원화로 따진 가치는 줄어들어요."
     ],
     "source": "Yahoo Finance"
@@ -21,8 +21,8 @@
   },
   "nasdaq": {
    "status": "ok",
-   "attempted_at": "2026-12-07T03:44:36+00:00",
-   "last_success_at": "2026-12-07T03:44:36+00:00",
+   "attempted_at": "2026-12-07T08:48:12+00:00",
+   "last_success_at": "2026-12-07T08:48:12+00:00",
    "error": null,
    "data": {
     "name": "나스닥 종합",
@@ -1722,13 +1722,13 @@
      "summary": "원화로 투자했다면 나스닥 지수는 -3.04%예요 (달러 기준 -2.37% + 환율 -0.69% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-07T03:44:50+00:00"
+    "fetched_at": "2026-12-07T08:48:24+00:00"
    }
   },
   "sp500": {
    "status": "ok",
-   "attempted_at": "2026-12-07T03:44:36+00:00",
-   "last_success_at": "2026-12-07T03:44:36+00:00",
+   "attempted_at": "2026-12-07T08:48:12+00:00",
+   "last_success_at": "2026-12-07T08:48:12+00:00",
    "error": null,
    "data": {
     "name": "S&P 500",
@@ -3276,24 +3276,24 @@
      "summary": "원화로 투자했다면 S&P 500 지수는 -2.15%예요 (달러 기준 -1.47% + 환율 -0.69% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-07T03:44:50+00:00"
+    "fetched_at": "2026-12-07T08:48:24+00:00"
    }
   },
   "gold": {
    "status": "ok",
-   "attempted_at": "2026-12-07T03:44:36+00:00",
-   "last_success_at": "2026-12-07T03:44:36+00:00",
+   "attempted_at": "2026-12-07T08:48:12+00:00",
+   "last_success_at": "2026-12-07T08:48:12+00:00",
    "error": null,
    "data": {
     "name": "국제 금값",
     "short": "금",
     "kind": "commodity",
     "gold_krw": {
-     "per_don": 602673,
-     "per_gram": 160713
+     "per_don": 602118,
+     "per_gram": 160565
     },
     "five_year": {
-     "since": "2021-12-06",
+     "since": "2021-12-07",
      "weekly": [
       [
        "2021-12-10",
@@ -4336,8 +4336,12 @@
        3639.6
       ],
       [
-       "2026-12-06",
-       3797.3
+       "2026-12-04",
+       3783.3
+      ],
+      [
+       "2026-12-07",
+       3811.2
       ]
      ],
      "drawdowns": [
@@ -4410,9 +4414,9 @@
        "ongoing": true,
        "recovered": null,
        "current": {
-        "date": "2026-12-06",
-        "value": 3797.3,
-        "from_end_pct": 8.02
+        "date": "2026-12-07",
+        "value": 3811.2,
+        "from_end_pct": 8.41
        }
       },
       {
@@ -4688,50 +4692,50 @@
      "desc": "20% 이상 떨어지면 '약세장(베어마켓)'이라고 불러요. 경기 걱정이 큰 시기예요."
     },
     "summary": [
-     "금 값은 지난 거래일에 0.37% 올랐어요.",
-     "최고점보다 28.6% 낮은 '약세장' 상태예요.",
-     "'깊은 약세장' 단계(-30%)까지 1.4%p 더 떨어지면 도달해요."
+     "금 값은 지난 거래일에 0.74% 올랐어요.",
+     "최고점보다 28.3% 낮은 '약세장' 상태예요.",
+     "'깊은 약세장' 단계(-30%)까지 1.7%p 더 떨어지면 도달해요."
     ],
     "symbol": "GC=F",
-    "as_of": "2026-12-06",
+    "as_of": "2026-12-07",
     "prev_date": "2026-12-04",
-    "close": 3797.3,
+    "close": 3811.2,
     "prev_close": 3783.3,
-    "change_pct": 0.37,
+    "change_pct": 0.74,
     "peak": {
      "value": 5318.4,
      "date": "2026-01-29"
     },
-    "drawdown_pct": -28.6,
+    "drawdown_pct": -28.34,
     "gauge": {
      "prev_line": -20.0,
      "next_line": -30.0,
-     "remaining_pp": 1.4,
-     "progress": 0.8601
+     "remaining_pp": 1.66,
+     "progress": 0.8339
     },
     "krw": {
-     "change_pct": 0.37,
-     "fx_change_pct": 0.0,
-     "fx_now": 1316.39,
+     "change_pct": 0.28,
+     "fx_change_pct": -0.46,
+     "fx_now": 1310.38,
      "fx_prev": 1316.39,
-     "summary": "원화로 투자했다면 금 값은 +0.37%예요 (달러 기준 +0.37% + 환율 +0.00% 효과)."
+     "summary": "원화로 투자했다면 금 값은 +0.28%예요 (달러 기준 +0.74% + 환율 -0.46% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-07T03:44:50+00:00"
+    "fetched_at": "2026-12-07T08:48:24+00:00"
    }
   },
   "fear_greed": {
    "status": "ok",
-   "attempted_at": "2026-12-07T03:44:36+00:00",
-   "last_success_at": "2026-12-07T03:44:36+00:00",
+   "attempted_at": "2026-12-07T08:48:12+00:00",
+   "last_success_at": "2026-12-07T08:48:12+00:00",
    "error": null,
    "data": {
     "score": 39.83,
-    "as_of": "2026-12-04T23:59:54+00:00",
-    "prev_close": 47.11,
-    "week_ago": 29.46,
-    "month_ago": 34.17,
-    "year_ago": 36.03,
+    "as_of": "2026-12-07T08:32:01+00:00",
+    "prev_close": 39.83,
+    "week_ago": 30.03,
+    "month_ago": 24.35,
+    "year_ago": 38.14,
     "zone": {
      "label": "공포",
      "desc": "불안한 분위기라 조심스럽게 사고파는 중이에요.",
@@ -4741,10 +4745,6 @@
      "투자자 심리는 100점 만점에 40점, '공포' 상태예요."
     ],
     "history": [
-     [
-      "2026-07-24",
-      40.77
-     ],
      [
       "2026-07-27",
       38.23
@@ -5120,38 +5120,34 @@
      [
       "2026-12-04",
       39.83
+     ],
+     [
+      "2026-12-07",
+      39.83
      ]
     ]
    }
   },
   "vix": {
    "status": "ok",
-   "attempted_at": "2026-12-07T03:44:36+00:00",
-   "last_success_at": "2026-12-07T03:44:36+00:00",
+   "attempted_at": "2026-12-07T08:48:12+00:00",
+   "last_success_at": "2026-12-07T08:48:12+00:00",
    "error": null,
    "data": {
-    "as_of": "2026-12-04",
-    "close": 21.67,
-    "prev_close": 18.46,
-    "change": 3.21,
-    "change_pct": 17.39,
+    "as_of": "2026-12-07",
+    "close": 22.15,
+    "prev_close": 21.67,
+    "change": 0.48,
+    "change_pct": 2.22,
     "zone": {
      "label": "불안",
      "desc": "평소보다 크게 출렁일 거라고 보는 사람이 많아요.",
      "level": 2
     },
     "summary": [
-     "공포지수(VIX)는 21.7, '불안' 수준이에요."
+     "공포지수(VIX)는 22.1, '불안' 수준이에요."
     ],
     "history": [
-     [
-      "2026-09-03",
-      14.32
-     ],
-     [
-      "2026-09-04",
-      14.53
-     ],
      [
       "2026-09-07",
       15.3
@@ -5411,16 +5407,20 @@
      [
       "2026-12-04",
       21.67
+     ],
+     [
+      "2026-12-07",
+      22.15
      ]
     ],
     "live": false,
-    "fetched_at": "2026-12-07T03:44:50+00:00"
+    "fetched_at": "2026-12-07T08:48:24+00:00"
    }
   },
   "movers": {
    "status": "ok",
-   "attempted_at": "2026-12-07T03:44:36+00:00",
-   "last_success_at": "2026-12-07T03:44:36+00:00",
+   "attempted_at": "2026-12-07T08:48:12+00:00",
+   "last_success_at": "2026-12-07T08:48:12+00:00",
    "error": null,
    "data": {
     "universe": "나스닥-100",
@@ -5476,20 +5476,20 @@
       },
       "news": [
        {
+        "title": "Monster Beverage Targets Restaurants and Budget Energy Drinks for Growth",
+        "link": "https://www.marketbeat.com/instant-alerts/event-monster-beverage-targets-restaurants-and-budget-energy-drinks-for-growth-2026-12-07/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-07T07:12:11+00:00",
+        "lang": "en",
+        "title_ko": "Monster Beverage는 성장을 위해 레스토랑과 저가형 에너지 음료를 목표로 합니다."
+       },
+       {
         "title": "Chipotle Mexican Grill vs. Monster Beverage: Which Stock Is a Better Buy for 2027?",
         "link": "https://www.fool.com/coverage/better-buy/2026/12/05/chipotle-mexican-grill-vs-monster-beverage-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2026-12-05T22:58:15+00:00",
         "lang": "en",
         "title_ko": "치폴레 멕시칸 그릴 vs. 몬스터 음료: 2027년에 어떤 주식을 사는 것이 더 나을까요?"
-       },
-       {
-        "title": "Monster Beverage’s international growth and capital efficiency justify premium valuation, says Jefferies",
-        "link": "https://www.proactiveinvestors.com/companies/news/1102850/monster-beverage-s-international-growth-and-capital-efficiency-justify-premium-valuation-says-jefferies-1102850.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-02T19:21:00+00:00",
-        "lang": "en",
-        "title_ko": "Monster Beverage의 국제적인 성장과 자본 효율성은 프리미엄 가치 평가를 정당화한다고 Jefferies는 말합니다."
        }
       ]
      },
@@ -5599,20 +5599,20 @@
       },
       "news": [
        {
-        "title": "Applied Digital Is “Existentially Tied” to CoreWeave, Warns Ed Zitron. It Needs $10 Billion for the Meta Build",
-        "link": "https://www.tikr.com/blog/applied-digital-is-existentially-tied-to-coreweave-warns-ed-zitron-it-needs-10-billion-for-the-meta-build?ref=yahoofinance&tlnk=yf-261206-3c9ghxqq&.tsrc=rss",
+        "title": "CRWV And NBIS Could Win In All 3 AI Scenarios, Says Morgan Stanley — Neocloud Spending Forecast Falls 40%",
+        "link": "https://stocktwits.com/news-articles/markets/equity/crwv-nbis-win-3-ai-scenarios-morgan-stanley-neocloud-spending-forecast-falls/cN5W9xVR9tt?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-06T17:20:46+00:00",
+        "published": "2026-12-07T08:02:02+00:00",
         "lang": "en",
-        "title_ko": "Applied Digital은 CoreWeave와 \"실질적으로 묶여\" 있다고 Ed Zitron은 경고합니다. 메타 빌드에는 100억 달러가 필요합니다."
+        "title_ko": "CRWV와 NBIS는 세 가지 AI 시나리오 모두에서 승리할 수 있다고 Morgan Stanley가 밝혔습니다. Neocloud 지출 예측은 40% 감소했습니다."
        },
        {
-        "title": "Trump’s Top Economist Calls Nvidia’s Feynman “100 Times Faster Than the Blackwells.” That’s a Problem for CoreWeave",
-        "link": "https://www.tikr.com/blog/trumps-top-economist-calls-nvidias-feynman-100-times-faster-than-the-blackwells-thats-a-problem-for-coreweave?ref=yahoofinance&tlnk=yf-261206-54gwvjpf&.tsrc=rss",
+        "title": "CoreWeave CFO Defends AI Cloud Financing After $4.3B Raise: ‘We’ve Spent Years Developing And Proving This Model’",
+        "link": "https://stocktwits.com/news-articles/markets/equity/core-weave-cfo-defends-ai-cloud-financing-after-4-3-b-raise-we-ve-spent-years-developing-and-proving-this-model/cN5WPfGR9ti?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-06T09:13:25+00:00",
+        "published": "2026-12-07T03:56:48+00:00",
         "lang": "en",
-        "title_ko": "트럼프의 최고 경제학자는 Nvidia의 Feynman을 \"Blackwells보다 100배 빠르다\"고 부릅니다. 이것이 CoreWeave의 문제입니다"
+        "title_ko": "CoreWeave CFO, 43억 달러 조달 후 AI 클라우드 파이낸싱 옹호: '우리는 이 모델을 개발하고 증명하는 데 수년을 보냈습니다'"
        }
       ]
      },
@@ -5632,20 +5632,20 @@
       },
       "news": [
        {
+        "title": "CRWV And NBIS Could Win In All 3 AI Scenarios, Says Morgan Stanley — Neocloud Spending Forecast Falls 40%",
+        "link": "https://stocktwits.com/news-articles/markets/equity/crwv-nbis-win-3-ai-scenarios-morgan-stanley-neocloud-spending-forecast-falls/cN5W9xVR9tt?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-07T08:02:02+00:00",
+        "lang": "en",
+        "title_ko": "CRWV와 NBIS는 세 가지 AI 시나리오 모두에서 승리할 수 있다고 Morgan Stanley가 밝혔습니다. Neocloud 지출 예측은 40% 감소했습니다."
+       },
+       {
         "title": "Elon Musk Calls SpaceX’s GPU Rental Offers ‘Eye-Wateringly High’ — Here’s What CRWV And NBIS Are Charging",
         "link": "https://stocktwits.com/news-articles/markets/equity/elon-musk-spacex-gpu-rental-offers-eye-wateringly-high-what-crwv-nbis-charging/cN5WbRqR9tB?.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2026-12-07T01:53:57+00:00",
         "lang": "en",
         "title_ko": "Elon Musk는 SpaceX의 GPU 임대 제안을 '눈이 부시게 높음'이라고 부릅니다. CRWV와 NBIS가 충전하는 내용은 다음과 같습니다."
-       },
-       {
-        "title": "Inside Wall Street’s Fastest-Growing AI Hedge Fund: Value Aligned Research Advisors’ Top 5 Stock Picks",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/inside-wall-street-fastest-growing-010039137.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-07T01:00:39+00:00",
-        "lang": "en",
-        "title_ko": "월스트리트에서 가장 빠르게 성장하는 AI 헤지 펀드 내부: Value Aligned Research Advisors의 상위 5개 주식 추천"
        }
       ]
      },
@@ -5699,20 +5699,20 @@
       },
       "news": [
        {
-        "title": "Why Michael Saylor Won't Back a Bitcoin Freeze for Satoshi's Coins",
-        "link": "https://beincrypto.com/why-saylor-wont-back-bitcoin-freeze/?.tsrc=rss",
+        "title": "Dow, S&P 500 Futures, Nasdaq Futures Slip As Fed Rate Decision, 23-Hour Trading Launch, Nvidia Fallout Set Week’s Agenda: MSTR, GLXY, IONQ, USO In Focus",
+        "link": "https://stocktwits.com/news-articles/markets/equity/dow-nasdaq-sp500-futures-slip-fed-nvidia-23-hour-trading/cN5WPeeR9tL?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-06T22:00:00+00:00",
+        "published": "2026-12-07T03:52:27+00:00",
         "lang": "en",
-        "title_ko": "Michael Saylor가 Satoshi의 코인에 대한 비트코인 ​​동결을 지지하지 않는 이유"
+        "title_ko": "Dow, S&P 500 선물, Nasdaq 선물은 연준 금리 결정으로 하락, 23시간 거래 개시, Nvidia Fallout 주간 의제 설정: MSTR, GLXY, IONQ, USO 집중"
        },
        {
-        "title": "Strategy Has $4.5 Billion to Ride Out Bitcoin’s Quantum Scare. Monday’s Filing Shows the Burn Rate",
-        "link": "https://www.tikr.com/blog/strategy-has-4-5-billion-to-ride-out-bitcoins-quantum-scare-mondays-filing-shows-the-burn-rate?ref=yahoofinance&tlnk=yf-261206-qgh7rcmc&.tsrc=rss",
+        "title": "Even Peter Schiff Says Bitcoin Slump Is Not a Crisis",
+        "link": "https://beincrypto.com/peter-schiff-bitcoin-not-a-crisis/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-06T19:17:59+00:00",
+        "published": "2026-12-07T03:15:00+00:00",
         "lang": "en",
-        "title_ko": "전략은 비트코인의 양자 공포를 극복하기 위해 45억 달러를 보유하고 있습니다. 월요일 제출에는 연소율이 표시됩니다."
+        "title_ko": "Peter Schiff조차도 비트코인 ​​슬럼프는 위기가 아니라고 말합니다."
        }
       ]
      },
@@ -5767,20 +5767,20 @@
       },
       "news": [
        {
-        "title": "Dow Jones Futures Fall As 23-Hour Stock Market Trading Begins; Nvidia In Focus",
-        "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-as.html?.tsrc=rss",
+        "title": "European shares slip as Nvidia jitters, central bank rate-hike week weigh",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slip-nvidia-jitters-083500716.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-07T03:37:41+00:00",
+        "published": "2026-12-07T08:35:00+00:00",
         "lang": "en",
-        "title_ko": "23시간 주식시장 거래가 시작되면서 다우존스 선물 하락; 엔비디아의 초점"
+        "title_ko": "엔비디아 불안, 중앙은행 금리 인상 주간 부담으로 유럽 주가 하락"
        },
        {
-        "title": "Chamath Palihapitiya Bets Against Crypto As AI Advances — Burry Points To NVDA Jitters And Says Bitcoin Isn’t Worth $1K",
-        "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/chamath-palihapitiya-bets-against-crypto-burry-nvda-jitters-bitcoin-worth/cN5W25lR9tg?.tsrc=rss",
+        "title": "Tech Turmoil to Roll Into This Week: Market Analysis",
+        "link": "https://finance.yahoo.com/video/tech-turmoil-roll-week-market-081926906.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-07T03:10:32+00:00",
+        "published": "2026-12-07T08:19:26+00:00",
         "lang": "en",
-        "title_ko": "Chamath Palihapitiya는 AI가 발전함에 따라 암호화폐에 반대합니다 — Burry는 NVDA의 불안감을 지적하고 비트코인은 1,000달러 가치가 없다고 말합니다"
+        "title_ko": "이번 주에 닥칠 기술 혼란: 시장 분석"
        }
       ]
      },
@@ -5800,20 +5800,20 @@
       },
       "news": [
        {
+        "title": "BE Stock Dips After Outperforming PANW, CRWD, SNDK, MU Last Week — Morningstar Sees 52% Downside But Retail Says ‘Buy’ The Dip",
+        "link": "https://stocktwits.com/news-articles/markets/equity/be-stock-dips-after-outperforming-panw-crwd-sndk-mu-last-week-morningstar-sees-52-downside-but-retail-says-buy-the-dip/cN5WBtWR9ts?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-07T07:59:10+00:00",
+        "lang": "en",
+        "title_ko": "지난 주 PANW, CRWD, SNDK, MU를 능가한 후 BE 주식 하락 — Morningstar는 52%의 하락세를 보았지만 소매업체에서는 하락세를 '매수'라고 말합니다."
+       },
+       {
         "title": "SanDisk Corp. (SNDK) is One of the 10 Stocks That Will Make You Rich in 2027",
         "link": "https://finance.yahoo.com/markets/stocks/articles/sandisk-corp-sndk-one-10-005455099.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2026-12-07T00:54:55+00:00",
         "lang": "en",
         "title_ko": "SanDisk Corp.(SNDK)은 2027년에 당신을 부자로 만들어줄 10대 주식 중 하나입니다."
-       },
-       {
-        "title": "Is Sandisk Stock a Buy Right Now?",
-        "link": "https://www.fool.com/investing/2026/12/06/is-sandisk-stock-a-buy-right-now/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-06T20:35:02+00:00",
-        "lang": "en",
-        "title_ko": "Sandisk 주식을 지금 매수할 수 있나요?"
        }
       ]
      },
@@ -5824,13 +5824,7 @@
       "close": 58.51,
       "change_pct": -7.22,
       "volume": 109880400,
-      "reason": {
-       "title": "인텔 주가 $58.51: 테슬라 협상 랠리 지운 7% 하락",
-       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc3VZQjNGQ1JCNzh1dHNIWFFvV2lRSWtMWkVIR09pSGtvSXFYcnN6YjU0UndVekJhcjhtWU15b2xuZ1pXWDc4RGVYejYtM19ldmpxaS1ob1paOGI5NnA4cmZFWmhVWTU0c1Z0YnM1VDZOc01zQm9GMk5CTUtYblVzZ1V5TXNXeVh2eGNNUF9HanhQZURzY3haRDdFNEtBMGwybWZFdl9URkdRLTctNmdITWNyT25ZdEg4OFhiY1lVQ0ctNWFp?oc=5",
-       "source": "FinanceFeeds",
-       "published": "2026-12-04T15:00:44+00:00",
-       "lang": "ko"
-      },
+      "reason": null,
       "news": [
        {
         "title": "An AI Hedge Fund Took Profits on Intel (INTC). Is the Comeback Over?",
@@ -5866,20 +5860,20 @@
       },
       "news": [
        {
-        "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
-        "link": "https://stocktwits.com/news-articles/markets/equity/ant-spcx-nvda-gme-dash-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5WRaER9t9?.tsrc=rss",
+        "title": "Can Anthropic Reach a $2 Trillion Market Cap?",
+        "link": "https://www.fool.com/investing/2026/12/07/can-anthropic-reach-a-usd2-trillion-market-cap/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-07T02:01:58+00:00",
+        "published": "2026-12-07T08:01:02+00:00",
         "lang": "en",
-        "title_ko": "ANT, SPCX, NVDA, GME, DASH: 지난 주 소매 거래자들이 이 주식에서 눈을 뗄 수 없었던 이유"
+        "title_ko": "Anthropic은 2조 달러의 시가총액에 도달할 수 있습니까?"
        },
        {
-        "title": "Elon Musk Calls SpaceX’s GPU Rental Offers ‘Eye-Wateringly High’ — Here’s What CRWV And NBIS Are Charging",
-        "link": "https://stocktwits.com/news-articles/markets/equity/elon-musk-spacex-gpu-rental-offers-eye-wateringly-high-what-crwv-nbis-charging/cN5WbRqR9tB?.tsrc=rss",
+        "title": "Elon Musk Just Put a One-Week Clock on His SpaceX Giveaway: 'Be Sure to Claim Your Child's Account'",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-just-put-one-040536566.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-07T01:53:57+00:00",
+        "published": "2026-12-07T04:05:36+00:00",
         "lang": "en",
-        "title_ko": "Elon Musk는 SpaceX의 GPU 임대 제안을 '눈이 부시게 높음'이라고 부릅니다. CRWV와 NBIS가 충전하는 내용은 다음과 같습니다."
+        "title_ko": "Elon Musk는 SpaceX 경품 행사에 1주 시계를 넣었습니다: '자녀의 계정을 반드시 청구하세요'"
        }
       ]
      },
@@ -5900,32 +5894,32 @@
       },
       "news": [
        {
-        "title": "Why Michael Saylor Won't Back a Bitcoin Freeze for Satoshi's Coins",
-        "link": "https://beincrypto.com/why-saylor-wont-back-bitcoin-freeze/?.tsrc=rss",
+        "title": "Dow, S&P 500 Futures, Nasdaq Futures Slip As Fed Rate Decision, 23-Hour Trading Launch, Nvidia Fallout Set Week’s Agenda: MSTR, GLXY, IONQ, USO In Focus",
+        "link": "https://stocktwits.com/news-articles/markets/equity/dow-nasdaq-sp500-futures-slip-fed-nvidia-23-hour-trading/cN5WPeeR9tL?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-06T22:00:00+00:00",
+        "published": "2026-12-07T03:52:27+00:00",
         "lang": "en",
-        "title_ko": "Michael Saylor가 Satoshi의 코인에 대한 비트코인 ​​동결을 지지하지 않는 이유"
+        "title_ko": "Dow, S&P 500 선물, Nasdaq 선물은 연준 금리 결정으로 하락, 23시간 거래 개시, Nvidia Fallout 주간 의제 설정: MSTR, GLXY, IONQ, USO 집중"
        },
        {
-        "title": "Strategy Has $4.5 Billion to Ride Out Bitcoin’s Quantum Scare. Monday’s Filing Shows the Burn Rate",
-        "link": "https://www.tikr.com/blog/strategy-has-4-5-billion-to-ride-out-bitcoins-quantum-scare-mondays-filing-shows-the-burn-rate?ref=yahoofinance&tlnk=yf-261206-qgh7rcmc&.tsrc=rss",
+        "title": "Even Peter Schiff Says Bitcoin Slump Is Not a Crisis",
+        "link": "https://beincrypto.com/peter-schiff-bitcoin-not-a-crisis/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-06T19:17:59+00:00",
+        "published": "2026-12-07T03:15:00+00:00",
         "lang": "en",
-        "title_ko": "전략은 비트코인의 양자 공포를 극복하기 위해 45억 달러를 보유하고 있습니다. 월요일 제출에는 연소율이 표시됩니다."
+        "title_ko": "Peter Schiff조차도 비트코인 ​​슬럼프는 위기가 아니라고 말합니다."
        }
       ]
      }
     ],
     "live": false,
-    "fetched_at": "2026-12-07T03:44:50+00:00"
+    "fetched_at": "2026-12-07T08:48:24+00:00"
    }
   },
   "sectors": {
    "status": "ok",
-   "attempted_at": "2026-12-07T03:44:36+00:00",
-   "last_success_at": "2026-12-07T03:44:36+00:00",
+   "attempted_at": "2026-12-07T08:48:12+00:00",
+   "last_success_at": "2026-12-07T08:48:12+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-04",
@@ -6040,134 +6034,143 @@
      }
     ],
     "live": false,
-    "fetched_at": "2026-12-07T03:44:50+00:00"
+    "fetched_at": "2026-12-07T08:48:24+00:00"
    }
   },
   "news": {
    "status": "ok",
-   "attempted_at": "2026-12-07T03:44:36+00:00",
-   "last_success_at": "2026-12-07T03:44:36+00:00",
+   "attempted_at": "2026-12-07T08:48:12+00:00",
+   "last_success_at": "2026-12-07T08:48:12+00:00",
    "error": null,
    "data": {
     "items": [
      {
-      "title": "Dow Jones Futures Fall As 23-Hour Stock Market Trading Begins; Nvidia In Focus",
-      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-as.html?.tsrc=rss",
+      "title": "AppLovin to Participate in the Nasdaq 55th Investor Conference Held in Association with Morgan Stanley",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/applovin-participate-nasdaq-55th-investor-083000047.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-07T03:37:41+00:00",
+      "published": "2026-12-07T08:30:00+00:00",
       "lang": "en",
-      "title_ko": "23시간 주식시장 거래가 시작되면서 다우존스 선물 하락; 엔비디아의 초점"
+      "title_ko": "AppLovin, Morgan Stanley와 공동으로 개최하는 제55차 Nasdaq 투자자 컨퍼런스에 참가"
      },
      {
       "title": "Nasdaq futures fall as traders eye tech trade and wait for Fed rate decision: Live updates",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hU1NKZ1A4OWdGOTJMMzhmZi1OT3lkX3hnWnczRUlDZXQzLVYzRS1heE45aDJPeVRHVm96V2RhM0NmQlBMZUdacnVzYWZ6ZzJIYURGUVZxZTdhX2RxWjkyR2ZEWmg3UlQtV1VXSlZnQnZ6bW5mTjFR0gF8QVVfeXFMT042YU9QN01fWUxiTEpXNVJMc3lIOHl3ZjBOOG00X3ZmZXNxX3gzZDdodlQyY0VGbF9YMUh1WERBQTQtbURMSHV0bGFad2FJLVBDeWR3Z2tDdzJIaWRreDZST1hFNjRCUkYxT3JkQWcyX3JWVncyYXhUdTVnTg?oc=5",
       "source": "CNBC",
-      "published": "2026-12-07T03:24:38+00:00",
+      "published": "2026-12-07T08:10:33+00:00",
       "lang": "en",
       "title_ko": "거래자들이 기술 거래를 보고 연준 금리 결정을 기다리면서 나스닥 선물 하락: 실시간 업데이트"
      },
      {
-      "title": "Is Invesco QQQ a Buy After the Tech Sell-Off?",
-      "link": "https://www.fool.com/investing/2026/12/06/is-invesco-qqq-a-buy-after-the-tech-sell-off/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T03:14:02+00:00",
+      "title": "Dermatologist discusses Jensen Huang’s fingers",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rTEFDNExHemhkYXBIeEJCV3ZoTlV2aTNSNW1RUTcyUm11dDRETlNrSW5oTlBhM3lIVWViLTB1QjIzRjRWRGY5SDAzODFRcGR1dnBhZVZXZFh4ZFV4cXhOSVJyZG1CTC1yckNMQnlDR2FHdEtGWVF0NDJn?oc=5",
+      "source": "Taipei Times",
+      "published": "2026-12-07T08:00:52+00:00",
       "lang": "en",
-      "title_ko": "Invesco QQQ는 기술 매도 이후 매수인가요?"
+      "title_ko": "피부과 전문의가 Jensen Huang의 손가락에 대해 설명합니다."
      },
      {
-      "title": "미국 증시, 하루 23시간·주 5일 거래 시작",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE13MUU5eVlEbDNOZEF5OWtnejdKWVp5WjREZ1IyZ1BQUHhSNkV5LTcwS2RKZGk2S1pZOVllTzNpSjFpUGJwSS1vWXRjWlA?oc=5",
-      "source": "이코노미블록",
-      "published": "2026-12-07T03:06:00+00:00",
+      "title": "나스닥 23시간 거래 본격화...韓 증시 뒤쳐지나",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSOVBPN0J4Y1RHRUNLcHBXcWlmNVUzRHpJTXlENWxWZjI2eEYyVUdfZTJ2LU5XYXVvV3U1RWwwNHNrT0RMTWJSaUxOMHBzd3N5TV9vVlpEbHR0RkNYeWNLekZTRjV6anpJelBGSUswRDR4WVE?oc=5",
+      "source": "디지털투데이",
+      "published": "2026-12-07T07:51:28+00:00",
       "lang": "ko"
      },
      {
-      "title": "[뉴스프레소] 뉴욕증시 기술주 투매에 하락… 엔비디아·오픈AI 겹악재",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHdktBdWVSTzM4VnZYazVUcUZWVjd4WG5rekxpeGExams3ajc1NjFKVlEwdjM5X3NXbDRxZ0I5SUwxMDQyeGJLYl9zTWVwREpZdDg4Y3BqSDItUzkwRmxXWEQ2eldxS1Uw0gFuQVVfeXFMT0JlbXJ2SGVWSWRiYnlJbkxySTRuQXc5MmxIcG1zNktJaXF1aHNYZl9SYUhMM013MUVsTGcxZEk4ZzlNeFNkLTQxQXZRNTdRcloyT3lzZjVzSU5ObmE5QVBqenZuU2dxOUEwSGxmeHc?oc=5",
-      "source": "머니투데이",
-      "published": "2026-12-07T02:51:37+00:00",
+      "title": "[뉴욕증시 전략] AI주 동반 급락…12월 증시는 제자리",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wS2duYnEzNVdKTldhTUEwa2NETzFFYmxBTUxBOE1MSHJTcGlPTjZYQzlqOTdnbWNiZm9rZVFXaVBCeWdhdWwyZ0tMNWlNRlRseW400gFYQVVfeXFMUEluX09qWE1OZDlMT05seDRvMTVQLWNMMVM5OG1qNU9KRjE4ZmFZRzJHM1cyVC01b3N2ODdqRDVUc21GWi1SQnBUOFRTMXhzQXFVbkJlQW9oag?oc=5",
+      "source": "SBS Biz",
+      "published": "2026-12-07T07:37:00+00:00",
       "lang": "ko"
      },
      {
-      "title": "Larry Fink Called Bitcoin an ‘Asset of Fear’ a Year Ago. A 68-Year-Old Who Bought 1,000 Shares of BlackRock’s Bitcoin ETF on Day One Just Watched $71,000 Fall Back to What He Paid",
-      "link": "https://247wallst.com/investing/2026/12/06/larry-fink-called-bitcoin-an-asset-of-fear-a-year-ago-a-68-year-old-who-bought-1000-shares-of-blackrocks-bitcoin-etf-on-day-one-just-watched-71000-fall-back-to-what-he-paid/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-07T02:47:00+00:00",
+      "title": "LG Energy Suspends Global Battery Output After Cyberattack",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVXRZNWhmZmV1ci1URkhmV3cwRkNXRG1qbnZuTWhqbE1SU2pVRFRkMi1zQ3VIdjlzTUllY1BHcmNNWHJweHlUWHpmUWJGQkRZZXNqcHk1ZWpkUExqamhmTkZYby04eEN1ZndueFdNYzVRM2lnZHYxU0JheVVYY1JLRjlhN3lfSHR4X2hQLXJjeTlMbC02ck03c0JhVGRqZERLNmx1cnFNX3BJbEs4dHBHV2NxTG0?oc=5",
+      "source": "Bloomberg",
+      "published": "2026-12-07T07:30:00+00:00",
       "lang": "en",
-      "title_ko": "Larry Fink는 1년 전 비트코인을 '공포의 자산'이라고 불렀습니다. BlackRock의 비트코인 ​​ETF 1,000주를 첫날에 구입한 68세 노인은 방금 지불한 금액으로 $71,000가 하락하는 것을 목격했습니다."
+      "title_ko": "LG에너지, 사이버 공격 이후 글로벌 배터리 생산 중단"
      },
      {
-      "title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
+      "title": "Cyberattacks hamper Asia Inc, from factory floors to IPOs",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZk9ScWxERlQ0UUItenNUY0N4M0t3eDhiZmZxNlZ1ak9lOElsbHBidjJFcm4yeDJBcnhobjUyWEljVnZ2Y3I5ZVBERC00VENqbUVtRGVOS1dqSjNzWDg2bG9rRHIxZXFfTG9DUzdIN0lBdmVyd0NtbE1uOXhfYTF2Wl9DNWwtM2JuUHYzaGNxU292dTJ2UDcxNkFnQTBKNHEwTzUzZzBGV3hCUQ?oc=5",
       "source": "Reuters",
-      "published": "2026-12-07T02:45:44+00:00",
+      "published": "2026-12-07T07:06:08+00:00",
       "lang": "en",
-      "title_ko": "독점: AI 기반 암호화 작업에 대한 미국 NSA의 제한 사항 평가"
-     },
-     {
-      "title": "US stocks begin 23-hour trading in new era for Wall Street",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjNrUmhFM3BNZmhxLU51THZNZl9DckdMbzB0YUF0QlN6N0F2WklrRU56Y2I4RUc5cFhRRzNMQlVaQU1lZmczNDd1UEk2LXUwS0ZQeVdJZFNHeFZhNzBXTEo0OHQ0b2x2SkxncGJBNDQybTg4UUZyTS1Ta3NIWEFPZDB0RGk5SmlNMTBncQ?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-07T02:42:15+00:00",
-      "lang": "en",
-      "title_ko": "미국 주식, 월스트리트의 새로운 시대에 23시간 거래 시작"
-     },
-     {
-      "title": "美 증시 23시간 거래 시대…서학개미에 달라지는 것들",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0Q0JpRWRmSnoxTVBNUmpRRlZYb0t3LUNwT25OQzgzY2c1aXNKQ3RRc092VUYtYncxYnk1X3FXbFBjTUlUUU5jN3QyOGNGYlU?oc=5",
-      "source": "딜사이트",
-      "published": "2026-12-07T02:35:49+00:00",
-      "lang": "ko"
+      "title_ko": "사이버 공격은 공장 현장부터 IPO까지 Asia Inc를 방해합니다."
      },
      {
       "title": "Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUkltcHZPbzdfblRtWFl6XzlkMlNDbTJXc3hUc3VvMzFaRmR3Rko2MlZ2QjFmb3JVanFDVUZISDZKcW5zcUE1QU9XSTNVQnc5TnJWRVY5MXhlcVpTVHd4Qk5RYVJlRmthcUFXUnJNcEJkcjF5bkNlUW5XdzdvcUJfeEctU3dnOGNxclJpTFlnTXpmcE5mRVJzSXA1RVBHT2ZpNnpickFXdm5MN1JYUzRoZTEwQ1o?oc=5",
-      "source": "Bloomberg",
-      "published": "2026-12-07T02:30:00+00:00",
+      "source": "Bloomberg.com",
+      "published": "2026-12-07T07:01:00+00:00",
       "lang": "en",
       "title_ko": "아시아 주식은 AI 우려로 인해 미국 주식을 추적할 수 있습니다: 시장 마무리"
+     },
+     {
+      "title": "美 증시 23시간 거래 개막…서학개미 투자 환경 바뀐다",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvRkhmODFEZXJSOUtvR1hJb3dNWUpQdnQzdTdJTlR5NDQ0WDNEOUxhMW01cFNWYTVCck82d252ZmlqOHh5RFJvdUwtQ2xPTGxVZUtMSF8tSHd1X0U2b2dVUTM3ellLZW5DUElUSUtYVGTSAXRBVV95cUxPUE5zb2JfUTZrdlBmZ0ZYM1JpTVJaV0lyWkhWWHV5Q1VsSkZwS0NVX2RPeXotZ3lRRllTeFF2MkpxaHRDMFZKVmxtMXcyZHU0ZVppYllhWkZDNEZTZy1nTmUwLVpfQ3AzVndRUHdHWDlFeEtkNA?oc=5",
+      "source": "더페어",
+      "published": "2026-12-07T06:59:59+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "미국 증시 야간거래 개막…엔비디아 등 기술주에 투자 몰렸다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VVkJkTFlIekdFNHBOeUdZUlFFNjJIbzlBQVV1Nk9wZS16elg5Zk1keGVyTndlaEt4MHdrdzZGbHJfRTJXdWoyNEl3VllRWXBZelVETmRvYlZ0ZDRQUGNzaG9yM2pqZkZpRmc?oc=5",
+      "source": "SBS 뉴스",
+      "published": "2026-12-07T06:59:52+00:00",
+      "lang": "ko"
      }
     ],
     "keywords": [
      {
       "word": "nvidia",
-      "count": 15,
+      "count": 13,
       "ko": "엔비디아"
      },
      {
       "word": "fed",
-      "count": 8,
+      "count": 11,
       "ko": "연준"
      },
      {
       "word": "huang",
-      "count": 8,
+      "count": 10,
+      "ko": null
+     },
+     {
+      "word": "jensen",
+      "count": 9,
       "ko": null
      },
      {
       "word": "trump",
-      "count": 7,
+      "count": 8,
       "ko": "트럼프"
      },
      {
-      "word": "investors",
-      "count": 6,
-      "ko": "투자자"
+      "word": "trading",
+      "count": 7,
+      "ko": null
      },
      {
-      "word": "jensen",
+      "word": "hour",
       "count": 6,
       "ko": null
      },
      {
-      "word": "s&p",
+      "word": "nasdaq",
       "count": 6,
-      "ko": "S&P"
+      "ko": "나스닥"
      },
      {
-      "word": "china",
+      "word": "bitcoin",
       "count": 5,
-      "ko": "중국"
+      "ko": "비트코인"
+     },
+     {
+      "word": "futures",
+      "count": 5,
+      "ko": null
      },
      {
       "word": "million",
@@ -6180,29 +6183,19 @@
       "ko": "금리"
      },
      {
-      "word": "trading",
+      "word": "s&p",
       "count": 5,
-      "ko": null
+      "ko": "S&P"
      },
      {
-      "word": "bitcoin",
+      "word": "china",
       "count": 4,
-      "ko": "비트코인"
+      "ko": "중국"
      },
      {
-      "word": "ceo",
+      "word": "data",
       "count": 4,
-      "ko": "CEO"
-     },
-     {
-      "word": "fall",
-      "count": 4,
-      "ko": null
-     },
-     {
-      "word": "futures",
-      "count": 4,
-      "ko": null
+      "ko": "데이터/지표"
      }
     ],
     "keyword_base_count": 118
@@ -6210,11 +6203,11 @@
   },
   "calendar": {
    "status": "ok",
-   "attempted_at": "2026-12-07T03:44:36+00:00",
-   "last_success_at": "2026-12-07T03:44:36+00:00",
+   "attempted_at": "2026-12-07T08:48:12+00:00",
+   "last_success_at": "2026-12-07T08:48:12+00:00",
    "error": null,
    "data": {
-    "today_et": "2026-12-06",
+    "today_et": "2026-12-07",
     "start": "2026-12-01",
     "end": "2027-02-28",
     "events": [

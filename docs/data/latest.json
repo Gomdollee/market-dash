@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-09T07:00:40+00:00",
+ "generated_at": "2026-12-09T11:53:11+00:00",
  "sections": {
   "fx": {
    "status": "ok",
-   "attempted_at": "2026-12-09T07:00:40+00:00",
-   "last_success_at": "2026-12-09T07:00:40+00:00",
+   "attempted_at": "2026-12-09T11:53:11+00:00",
+   "last_success_at": "2026-12-09T11:53:11+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-09",
-    "rate": 1320.18,
+    "rate": 1320.63,
     "prev_rate": 1311.71,
     "prev_date": "2026-12-08",
-    "change_pct": 0.65,
+    "change_pct": 0.68,
     "summary": [
-     "환율이 8원 올랐어요 (1달러 = 1,320원).",
+     "환율이 9원 올랐어요 (1달러 = 1,321원).",
      "달러가 비싸지면, 미국 주식을 원화로 따진 가치는 늘어나요."
     ],
     "source": "Yahoo Finance"
@@ -21,8 +21,8 @@
   },
   "nasdaq": {
    "status": "ok",
-   "attempted_at": "2026-12-09T07:00:40+00:00",
-   "last_success_at": "2026-12-09T07:00:40+00:00",
+   "attempted_at": "2026-12-09T11:53:11+00:00",
+   "last_success_at": "2026-12-09T11:53:11+00:00",
    "error": null,
    "data": {
     "name": "나스닥 종합",
@@ -1726,13 +1726,13 @@
      "summary": "원화로 투자했다면 나스닥 지수는 +0.52%예요 (달러 기준 +0.84% + 환율 -0.32% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-09T07:00:59+00:00"
+    "fetched_at": "2026-12-09T11:53:34+00:00"
    }
   },
   "sp500": {
    "status": "ok",
-   "attempted_at": "2026-12-09T07:00:40+00:00",
-   "last_success_at": "2026-12-09T07:00:40+00:00",
+   "attempted_at": "2026-12-09T11:53:11+00:00",
+   "last_success_at": "2026-12-09T11:53:11+00:00",
    "error": null,
    "data": {
     "name": "S&P 500",
@@ -3284,21 +3284,21 @@
      "summary": "원화로 투자했다면 S&P 500 지수는 +0.16%예요 (달러 기준 +0.48% + 환율 -0.32% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-09T07:00:59+00:00"
+    "fetched_at": "2026-12-09T11:53:34+00:00"
    }
   },
   "gold": {
    "status": "ok",
-   "attempted_at": "2026-12-09T07:00:40+00:00",
-   "last_success_at": "2026-12-09T07:00:40+00:00",
+   "attempted_at": "2026-12-09T11:53:11+00:00",
+   "last_success_at": "2026-12-09T11:53:11+00:00",
    "error": null,
    "data": {
     "name": "국제 금값",
     "short": "금",
     "kind": "commodity",
     "gold_krw": {
-     "per_don": 601193,
-     "per_gram": 160318
+     "per_don": 605076,
+     "per_gram": 161354
     },
     "five_year": {
      "since": "2021-12-09",
@@ -4349,7 +4349,7 @@
       ],
       [
        "2026-12-09",
-       3777.1
+       3800.2
       ]
      ],
      "drawdowns": [
@@ -4423,8 +4423,8 @@
        "recovered": null,
        "current": {
         "date": "2026-12-09",
-        "value": 3777.1,
-        "from_end_pct": 7.44
+        "value": 3800.2,
+        "from_end_pct": 8.1
        }
       },
       {
@@ -4700,46 +4700,46 @@
      "desc": "20% 이상 떨어지면 '약세장(베어마켓)'이라고 불러요. 경기 걱정이 큰 시기예요."
     },
     "summary": [
-     "금 값은 지난 거래일에 0.53% 내렸어요.",
-     "최고점보다 29.0% 낮은 '약세장' 상태예요.",
-     "'깊은 약세장' 단계(-30%)까지 1.0%p 더 떨어지면 도달해요."
+     "금 값은 지난 거래일에 0.08% 올랐어요.",
+     "최고점보다 28.5% 낮은 '약세장' 상태예요.",
+     "'깊은 약세장' 단계(-30%)까지 1.5%p 더 떨어지면 도달해요."
     ],
     "symbol": "GC=F",
     "as_of": "2026-12-09",
     "prev_date": "2026-12-08",
-    "close": 3777.1,
+    "close": 3800.2,
     "prev_close": 3797.1,
-    "change_pct": -0.53,
+    "change_pct": 0.08,
     "peak": {
      "value": 5318.4,
      "date": "2026-01-29"
     },
-    "drawdown_pct": -28.98,
+    "drawdown_pct": -28.55,
     "gauge": {
      "prev_line": -20.0,
      "next_line": -30.0,
-     "remaining_pp": 1.02,
-     "progress": 0.8981
+     "remaining_pp": 1.45,
+     "progress": 0.8546
     },
     "krw": {
-     "change_pct": 0.12,
-     "fx_change_pct": 0.65,
-     "fx_now": 1320.18,
+     "change_pct": 0.76,
+     "fx_change_pct": 0.68,
+     "fx_now": 1320.63,
      "fx_prev": 1311.71,
-     "summary": "원화로 투자했다면 금 값은 +0.12%예요 (달러 기준 -0.53% + 환율 +0.65% 효과)."
+     "summary": "원화로 투자했다면 금 값은 +0.76%예요 (달러 기준 +0.08% + 환율 +0.68% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-09T07:00:59+00:00"
+    "fetched_at": "2026-12-09T11:53:34+00:00"
    }
   },
   "fear_greed": {
    "status": "ok",
-   "attempted_at": "2026-12-09T07:00:40+00:00",
-   "last_success_at": "2026-12-09T07:00:40+00:00",
+   "attempted_at": "2026-12-09T11:53:11+00:00",
+   "last_success_at": "2026-12-09T11:53:11+00:00",
    "error": null,
    "data": {
     "score": 30.63,
-    "as_of": "2026-12-09T01:00:00+00:00",
+    "as_of": "2026-12-09T11:35:46+00:00",
     "prev_close": 30.69,
     "week_ago": 43.2,
     "month_ago": 31.51,
@@ -5138,28 +5138,24 @@
   },
   "vix": {
    "status": "ok",
-   "attempted_at": "2026-12-09T07:00:40+00:00",
-   "last_success_at": "2026-12-09T07:00:40+00:00",
+   "attempted_at": "2026-12-09T11:53:11+00:00",
+   "last_success_at": "2026-12-09T11:53:11+00:00",
    "error": null,
    "data": {
-    "as_of": "2026-12-08",
-    "close": 21.83,
-    "prev_close": 23.26,
-    "change": -1.43,
-    "change_pct": -6.15,
+    "as_of": "2026-12-09",
+    "close": 22.65,
+    "prev_close": 21.83,
+    "change": 0.82,
+    "change_pct": 3.76,
     "zone": {
      "label": "불안",
      "desc": "평소보다 크게 출렁일 거라고 보는 사람이 많아요.",
      "level": 2
     },
     "summary": [
-     "공포지수(VIX)는 21.8, '불안' 수준이에요."
+     "공포지수(VIX)는 22.6, '불안' 수준이에요."
     ],
     "history": [
-     [
-      "2026-09-07",
-      15.3
-     ],
      [
       "2026-09-08",
       15.72
@@ -5423,20 +5419,24 @@
      [
       "2026-12-08",
       21.83
+     ],
+     [
+      "2026-12-09",
+      22.65
      ]
     ],
     "live": false,
-    "fetched_at": "2026-12-09T07:00:59+00:00"
+    "fetched_at": "2026-12-09T11:53:34+00:00"
    }
   },
   "movers": {
    "status": "ok",
-   "attempted_at": "2026-12-09T07:00:40+00:00",
-   "last_success_at": "2026-12-09T07:00:40+00:00",
+   "attempted_at": "2026-12-09T11:53:11+00:00",
+   "last_success_at": "2026-12-09T11:53:11+00:00",
    "error": null,
    "data": {
     "universe": "나스닥-100",
-    "universe_count": 100,
+    "universe_count": 98,
     "as_of": "2026-12-08",
     "gainers": [
      {
@@ -5455,20 +5455,19 @@
       },
       "news": [
        {
+        "title": "Should AppLovin Stock's Jump Change Your View?",
+        "link": "https://www.trefis.com/stock/app/articles/632377/should-applovin-stock-s-jump-change-your-view/2026-12-09?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-09T11:11:36+00:00",
+        "lang": "en"
+       },
+       {
         "title": "AppLovin Corp. (APP) Gets Double Boost From Investors, Analyst",
         "link": "https://finance.yahoo.com/markets/stocks/articles/applovin-corp-app-gets-double-051618216.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2026-12-09T05:36:18+00:00",
         "lang": "en",
         "title_ko": "AppLovin Corp.(APP), 투자자와 분석가로부터 두 배의 지지를 얻다"
-       },
-       {
-        "title": "Stifel’s $550 Target Says AppLovin’s Selloff Went Too Far. A Short Seller Disagrees",
-        "link": "https://www.tikr.com/blog/stifels-550-target-says-applovins-selloff-went-too-far-a-short-seller-disagrees?ref=yahoofinance&tlnk=yf-261208-942jvjp9&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-08T20:33:37+00:00",
-        "lang": "en",
-        "title_ko": "Stifel의 550달러 목표는 AppLovin의 매각이 너무 심했다고 말합니다. 공매도자는 이에 동의하지 않습니다."
        }
       ]
      },
@@ -5554,20 +5553,19 @@
       },
       "news": [
        {
+        "title": "Two Reasons To Stay Away From Datadog Stock Now",
+        "link": "https://www.trefis.com/stock/ddog/articles/632333/two-reasons-to-stay-away-from-datadog-stock-now/2026-12-09?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-09T11:26:19+00:00",
+        "lang": "en"
+       },
+       {
         "title": "Why Datadog Stock Rallied on Tuesday",
         "link": "https://www.fool.com/investing/2026/12/08/why-datadog-stock-rallied-on-tuesday/?.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2026-12-08T20:19:59+00:00",
         "lang": "en",
         "title_ko": "Datadog 주식이 화요일에 반등한 이유"
-       },
-       {
-        "title": "RapDev Named to Inc.'s 2026 Best in Business List for Best Growth Strategy",
-        "link": "https://finance.yahoo.com/technology/ai/articles/rapdev-named-inc-2026-best-193400621.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-08T19:34:00+00:00",
-        "lang": "en",
-        "title_ko": "RapDev, Inc.의 2026년 최고의 성장 전략 부문 최고 비즈니스 목록에 선정"
        }
       ]
      },
@@ -5773,20 +5771,18 @@
       },
       "news": [
        {
-        "title": "If You'd Invested $10,000 in SpaceX at Its IPO, Here's How Much You'd Have Today",
-        "link": "https://www.fool.com/investing/2026/12/09/if-you-d-invested-10000-in-spacex-at-its-ipo-heres-how-much-youd-have-today/?.tsrc=rss",
+        "title": "2 Monster AI Stocks to Buy in the Market Sell-Off",
+        "link": "https://www.fool.com/investing/2026/12/09/2-monster-ai-stocks-to-buy-in-the-market-sell-off/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-09T06:50:02+00:00",
-        "lang": "en",
-        "title_ko": "IPO 당시 SpaceX에 10,000달러를 투자했다면 현재 얼마를 받게 될까요?"
+        "published": "2026-12-09T11:35:01+00:00",
+        "lang": "en"
        },
        {
-        "title": "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners.",
-        "link": "https://www.fool.com/investing/2026/12/09/jensen-huang-is-back-at-nvidia-these-stocks-could-be-surprise-winners/?.tsrc=rss",
+        "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
+        "link": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-09T06:50:02+00:00",
-        "lang": "en",
-        "title_ko": "Jensen Huang이 Nvidia로 돌아왔습니다. 이 주식은 놀라운 승자가 될 수 있습니다."
+        "published": "2026-12-09T11:34:14+00:00",
+        "lang": "en"
        }
       ]
      },
@@ -5806,20 +5802,18 @@
       },
       "news": [
        {
-        "title": "The next big trade may have nothing to do with AI",
-        "link": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html?.tsrc=rss",
+        "title": "Sandisk’s CEO: DRAM Is “20 to 40x More Expensive Than NAND.” Good News for Sandisk, Less So for Micron",
+        "link": "https://www.tikr.com/blog/sandisks-ceo-dram-is-20-to-40x-more-expensive-than-nand-good-news-for-sandisk-less-so-for-micron?ref=yahoofinance&tlnk=yf-261209-w8qwfvq5&.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-08T20:00:00+00:00",
-        "lang": "en",
-        "title_ko": "다음 번 큰 거래는 AI와 관련이 없을 수도 있습니다"
+        "published": "2026-12-09T10:24:06+00:00",
+        "lang": "en"
        },
        {
-        "title": "Why Did Sandisk Stock Drop Today?",
-        "link": "https://www.fool.com/investing/2026/12/08/why-did-sandisk-stock-drop-today/?.tsrc=rss",
+        "title": "Micron Promises “Strong Shareholder Return Starting December 9.” Can a $250 Billion Builder Afford It?",
+        "link": "https://www.tikr.com/blog/micron-promises-strong-shareholder-return-starting-december-9-can-a-250-billion-builder-afford-it?ref=yahoofinance&tlnk=yf-261209-x2cjj837&.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-08T19:19:14+00:00",
-        "lang": "en",
-        "title_ko": "오늘 Sandisk 주가가 하락한 이유는 무엇입니까?"
+        "published": "2026-12-09T10:01:54+00:00",
+        "lang": "en"
        }
       ]
      },
@@ -5839,20 +5833,18 @@
       },
       "news": [
        {
-        "title": "If You'd Invested $10,000 in SpaceX at Its IPO, Here's How Much You'd Have Today",
-        "link": "https://www.fool.com/investing/2026/12/09/if-you-d-invested-10000-in-spacex-at-its-ipo-heres-how-much-youd-have-today/?.tsrc=rss",
+        "title": "Pentagon to Buy $13 Billion Worth of Satellite Services -- And SpaceX Could Take 96% of It",
+        "link": "https://www.fool.com/investing/2026/12/09/pentagon-buy-usd13-billion-worth-satellite-services-spacex-take-96-percent/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-09T06:50:02+00:00",
-        "lang": "en",
-        "title_ko": "IPO 당시 SpaceX에 10,000달러를 투자했다면 현재 얼마를 받게 될까요?"
+        "published": "2026-12-09T10:50:02+00:00",
+        "lang": "en"
        },
        {
-        "title": "SpaceX's Gwynne Shotwell Says Skilled Workers Earn More Than Engineers as Jamie Dimon Warns of Labor Shortage",
-        "link": "https://finance.yahoo.com/economy/policy/articles/spacexs-gwynne-shotwell-says-skilled-043007642.html?.tsrc=rss",
+        "title": "SpaceX says AT&T, Verizon and T-Mobile are 'freaked out' by Starlink Mobile",
+        "link": "https://finance.yahoo.com/markets/article/spacex-says-att-verizon-and-t-mobile-are-freaked-out-by-starlink-mobile-104321167.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-09T04:30:07+00:00",
-        "lang": "en",
-        "title_ko": "SpaceX의 Gwynne Shotwell은 Jamie Dimon이 노동력 부족에 대해 경고함에 따라 숙련된 근로자가 엔지니어보다 더 많은 돈을 벌고 있다고 말합니다."
+        "published": "2026-12-09T10:43:21+00:00",
+        "lang": "en"
        }
       ]
      },
@@ -5925,13 +5917,13 @@
      }
     ],
     "live": false,
-    "fetched_at": "2026-12-09T07:00:59+00:00"
+    "fetched_at": "2026-12-09T11:53:34+00:00"
    }
   },
   "sectors": {
    "status": "ok",
-   "attempted_at": "2026-12-09T07:00:40+00:00",
-   "last_success_at": "2026-12-09T07:00:40+00:00",
+   "attempted_at": "2026-12-09T11:53:11+00:00",
+   "last_success_at": "2026-12-09T11:53:11+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-08",
@@ -6046,101 +6038,90 @@
      }
     ],
     "live": false,
-    "fetched_at": "2026-12-09T07:00:59+00:00"
+    "fetched_at": "2026-12-09T11:53:34+00:00"
    }
   },
   "news": {
    "status": "ok",
-   "attempted_at": "2026-12-09T07:00:40+00:00",
-   "last_success_at": "2026-12-09T07:00:40+00:00",
+   "attempted_at": "2026-12-09T11:53:11+00:00",
+   "last_success_at": "2026-12-09T11:53:11+00:00",
    "error": null,
    "data": {
     "items": [
      {
-      "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-      "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-      "source": "CNBC",
-      "published": "2026-12-09T06:03:11+00:00",
-      "lang": "en",
-      "title_ko": "제이미 다이먼, 데이비드 솔로몬, 백악관 AI 보안 회의에 참석"
+      "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
+      "link": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T11:34:14+00:00",
+      "lang": "en"
+     },
+     {
+      "title": "What Is Going On With Cheap Boeing Stock?",
+      "link": "https://www.trefis.com/stock/ba/articles/632335/what-is-going-on-with-cheap-boeing-stock/2026-12-09?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T11:28:23+00:00",
+      "lang": "en"
+     },
+     {
+      "title": "Trump pressures the Federal Reserve to lower interest rates ahead of its meeting",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
+      "source": "AP News",
+      "published": "2026-12-09T11:28:00+00:00",
+      "lang": "en"
+     },
+     {
+      "title": "ExxonMobil Looks Cheap. Is It A Real Bargain?",
+      "link": "https://www.trefis.com/stock/xom/articles/632325/exxonmobil-looks-cheap-is-it-a-real-bargain/2026-12-09?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T11:24:13+00:00",
+      "lang": "en"
+     },
+     {
+      "title": "Adobe's Profit Is Up 60%, Its Stock Down 68%",
+      "link": "https://www.trefis.com/stock/adbe/articles/631712/adobe-s-profit-is-up-60-its-stock-down-68/2026-12-09?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T11:19:59+00:00",
+      "lang": "en"
+     },
+     {
+      "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-09T10:38:05+00:00",
+      "lang": "en"
      },
      {
       "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BWlQ0QWdUZGJhV0ZSbENBSWlJcWp0Vi1TeEpGTEhINVlYV2t4SmNoc0NLZV9keW5XRFU2S1daSGtZbmZmZ1JmSS10VG5EbEIyQjMwRWxhWTNqQmNKNW5qZkE2OXpfYlVyZDZ1VUo3Z0VWeDdkN29j0gF8QVVfeXFMUFBadUNVcFhQVVB4MG4weE51TDZEbXRaUEY1amVjOXFNQnc4Ui1KSnhnSTMxSFpDS0RzS2xxcnhXeEplak1QbHQ3eERVQ0FpOXMzZHB2eGJkcDcwNVpWeS1ySmF1ZG9fZVVwNlRpZGxtU2F6U2hvRW50Q3Vxaw?oc=5",
       "source": "CNBC",
-      "published": "2026-12-09T05:15:47+00:00",
+      "published": "2026-12-09T10:26:08+00:00",
       "lang": "en",
       "title_ko": "트레이더들이 연준 금리 결정을 기다리면서 주식 선물 하락: 실시간 업데이트"
      },
      {
-      "title": "금리·AI 악재 겹친 美증시, 2018년 12월 폭락장 재연하나",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HTy11SHVEckpCdUtKck1VbFRnSmlvM0I5OTh4V19SSEktaUdsRmI2Umc5YzlyREEtb3NYN2FzMDhGSm1ldFhSa1FGcjBlcnpjYVBWQVhJQVA3azE4N3FVMk95TWkzWEZqcWNfakZqX21zeUk5dFlQRtIBeEFVX3lxTE1HTy11SHVEckpCdUtKck1VbFRnSmlvM0I5OTh4V19SSEktaUdsRmI2Umc5YzlyREEtb3NYN2FzMDhGSm1ldFhSa1FGcjBlcnpjYVBWQVhJQVA3azE4N3FVMk95TWkzWEZqcWNfakZqX21zeUk5dFlQRg?oc=5",
-      "source": "뉴시스",
-      "published": "2026-12-09T05:11:57+00:00",
-      "lang": "ko"
+      "title": "Ynon Kreiz Says Skydance 'Can Compete With YouTube' in Viewers",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSEVFa29xRlNTOGUzWnJmVXFMLXNkLWZXblZ2ZnZ1NWhkelgzYTdqMllvM1p1VEhGZ0hrLW96V0hfRkFnUDZ2b0M2TC1FczllWDJGOTdCcFVWT2NVTm5GRGFvS1RVWENvaHN3QkQ3ZlBMY1phY2pZNTNadDJ5elJRaG1jbkotekxRQkV4X2N5VG5haG1rd08xenNaVXIzcjNGbll0RjhXNWVoak5Jc09nNzk0ZTI2MFBIVUhjNFozNA?oc=5",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-09T10:19:38+00:00",
+      "lang": "en"
      },
      {
-      "title": "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU0xCdTE5dVFhZS1DWVlwVFNNQ0gxOGJOT2Q2ZHB6eVM1WkZ3WEhZdUoxUnREd2ZkcUlrcnFaeW9ab3B4bWZPTWp6Yno5V3p5c3h4MDQ3OUN0Y0NCQ0xTaUpLVmtGY0VPNzZpLXd4TTk5SmNXYWFWdThuR0dIQ2d2cVNFclo?oc=5",
-      "source": "Financial Times",
-      "published": "2026-12-09T04:54:55+00:00",
+      "title": "’Something doesn't add up’: Congress isn’t even close to done with Jensen Huang",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZHA5MzF6M2twZ3lkYi1VemlFbVo0Nnd0Z1hYcWRfSGRkUGxBZWhQREJIa3c4UVQtZGYwYUE4b0hjVlV1T2tOdGw0Q0JTYTNRazhGTE5YVEkxRkV5ZmlIYWNvNGJMWEJXWDA0U0lDYmllU3FId0V4WWVMaEgtc2syX2dGSTlSSGJNdUxrS096QjlySmkycks3Y04ya2dYeHZqVWhLNXhEMHNjT0Rsa21FbFFhZHVONXNBS09vaUtvSnQ4QQ?oc=5",
+      "source": "Politico",
+      "published": "2026-12-09T09:45:00+00:00",
+      "lang": "en"
+     },
+     {
+      "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+      "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+      "source": "CNBC",
+      "published": "2026-12-09T08:47:35+00:00",
       "lang": "en",
-      "title_ko": "트럼프 보좌관 나탈리 하프, 연준에 이메일로 금리인하 요구"
-     },
-     {
-      "title": "[뉴스프레소] 뉴욕증시 기술주 반등에 상승… FOMC 금리인상은 기정사실, 관건은?",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWaElSVnVWWjBKd3dOSkJ6bHpGSmlxZ1JvaUZkVG4xODVLcnhoTGRHdUp0MFh1amFHTTJVbW01TjQ0XzJwb3E5MEF2ckpjOE5nMlhPN2RQUUlvZTNuYlBNelFEVEp0WWww0gFuQVVfeXFMTURnSkVBVmI0WTJCdDhuNTM4QzFiYmZEU0hnNWt2WW8xc3k5Nm1paW5Nd1Q2c2o4cHhmT0pxYXExenpzZGZhMWtiaHpVWW1GdEJZQjBIVXZHUmlYTkhZXy1iNHhKbEk3ekx5NW94d3c?oc=5",
-      "source": "머니투데이",
-      "published": "2026-12-09T04:39:48+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About Where the S&P 500 Is Headed Next",
-      "link": "https://www.fool.com/investing/2026/12/08/the-stock-market-just-flashed-a-warning-for-only-the-6th-time-in-156-years-and-history-is-clear-about-where-the-s-and-p-500-is-headed-next/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T04:35:01+00:00",
-      "lang": "en",
-      "title_ko": "주식시장은 156년 만에 6번째 경고를 발령했으며, S&P 500이 다음 어디로 향할지에 대한 역사는 분명합니다."
-     },
-     {
-      "title": "Asian stocks fall despite a rebound in technology shares on Wall Street",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-despite-rebound-043417214.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T04:34:17+00:00",
-      "lang": "en",
-      "title_ko": "월스트리트의 기술주 반등에도 불구하고 아시아 증시는 하락"
-     },
-     {
-      "title": "S&P 500 2027 Outlook: Morgan Stanley Sees 8,700, Wells Fargo Says Earnings Must Justify Stock Valuations",
-      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-2027-outlook-morgan-stanley-sees-8-700-wells-fargo-says-earnings-must-justify-stock-valuations/cN5jjZTR9vg?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T04:32:11+00:00",
-      "lang": "en",
-      "title_ko": "S&P 500 2027 전망: Morgan Stanley는 8,700을 보고 Wells Fargo는 수익이 주식 평가를 정당화해야 한다고 말합니다"
-     },
-     {
-      "title": "Is Flex (FLEX) Undervalued On Its AI And Automation Push?",
-      "link": "https://finance.yahoo.com/technology/ai/articles/flex-flex-undervalued-ai-automation-042503064.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-09T04:25:03+00:00",
-      "lang": "en",
-      "title_ko": "Flex(FLEX)는 AI 및 자동화 푸시 측면에서 과소평가되어 있습니까?"
-     },
-     {
-      "title": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbVNNZ0xXbUxsR1NITFlEdDBMRU1hdzczSXNJQTEzWTZsLVlyQTBlM0gzRm5BNHBXQ1JsdTc0VzVGcnE4amNUOWp3X3NwSzRKZ1hGU2JiRW4wZGxKWlBrRkhMNllkejV0RDFUb2RGZGhibjFUQlBzNnYwcTB4Z1dPV09mbjdZUkt5LUE?oc=5",
-      "source": "The New York Times",
-      "published": "2026-12-09T04:23:09+00:00",
-      "lang": "en",
-      "title_ko": "10월 미국 무역적자 급증, 트럼프 목표 무산"
+      "title_ko": "제이미 다이먼, 데이비드 솔로몬, 백악관 AI 보안 회의에 참석"
      }
     ],
     "keywords": [
-     {
-      "word": "fed",
-      "count": 13,
-      "ko": "연준"
-     },
      {
       "word": "nvidia",
       "count": 13,
@@ -6152,39 +6133,29 @@
       "ko": "중국"
      },
      {
-      "word": "trump",
-      "count": 8,
-      "ko": "트럼프"
-     },
-     {
-      "word": "rate",
-      "count": 7,
-      "ko": "금리"
-     },
-     {
       "word": "huang",
-      "count": 6,
+      "count": 8,
       "ko": null
+     },
+     {
+      "word": "fed",
+      "count": 7,
+      "ko": "연준"
      },
      {
       "word": "jensen",
-      "count": 6,
+      "count": 7,
       "ko": null
      },
      {
-      "word": "rates",
-      "count": 6,
-      "ko": "금리"
+      "word": "trump",
+      "count": 7,
+      "ko": "트럼프"
      },
      {
-      "word": "s&p",
+      "word": "street",
       "count": 6,
-      "ko": "S&P"
-     },
-     {
-      "word": "ceo",
-      "count": 5,
-      "ko": "CEO"
+      "ko": "월가"
      },
      {
       "word": "interest",
@@ -6192,22 +6163,37 @@
       "ko": null
      },
      {
-      "word": "nasdaq",
+      "word": "million",
       "count": 5,
-      "ko": "나스닥"
+      "ko": "백만달러"
      },
      {
-      "word": "decision",
+      "word": "rates",
+      "count": 5,
+      "ko": "금리"
+     },
+     {
+      "word": "wall",
+      "count": 5,
+      "ko": "월가"
+     },
+     {
+      "word": "ceo",
+      "count": 4,
+      "ko": "CEO"
+     },
+     {
+      "word": "kalshi",
       "count": 4,
       "ko": null
      },
      {
-      "word": "demand",
+      "word": "return",
       "count": 4,
       "ko": null
      },
      {
-      "word": "futures",
+      "word": "risk",
       "count": 4,
       "ko": null
      }
@@ -6217,8 +6203,8 @@
   },
   "calendar": {
    "status": "ok",
-   "attempted_at": "2026-12-09T07:00:40+00:00",
-   "last_success_at": "2026-12-09T07:00:40+00:00",
+   "attempted_at": "2026-12-09T11:53:11+00:00",
+   "last_success_at": "2026-12-09T11:53:11+00:00",
    "error": null,
    "data": {
     "today_et": "2026-12-09",

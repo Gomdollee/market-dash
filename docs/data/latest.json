@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-12T15:00:24+00:00",
+ "generated_at": "2026-12-12T18:43:06+00:00",
  "sections": {
   "fx": {
    "status": "ok",
-   "attempted_at": "2026-12-12T15:00:24+00:00",
-   "last_success_at": "2026-12-12T15:00:24+00:00",
+   "attempted_at": "2026-12-12T18:43:06+00:00",
+   "last_success_at": "2026-12-12T18:43:06+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-12",
@@ -21,8 +21,8 @@
   },
   "nasdaq": {
    "status": "ok",
-   "attempted_at": "2026-12-12T15:00:24+00:00",
-   "last_success_at": "2026-12-12T15:00:24+00:00",
+   "attempted_at": "2026-12-12T18:43:06+00:00",
+   "last_success_at": "2026-12-12T18:43:06+00:00",
    "error": null,
    "data": {
     "name": "나스닥 종합",
@@ -1722,13 +1722,13 @@
      "summary": "원화로 투자했다면 나스닥 지수는 +1.76%예요 (달러 기준 +1.09% + 환율 +0.67% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-12T15:00:40+00:00"
+    "fetched_at": "2026-12-12T18:43:20+00:00"
    }
   },
   "sp500": {
    "status": "ok",
-   "attempted_at": "2026-12-12T15:00:24+00:00",
-   "last_success_at": "2026-12-12T15:00:24+00:00",
+   "attempted_at": "2026-12-12T18:43:06+00:00",
+   "last_success_at": "2026-12-12T18:43:06+00:00",
    "error": null,
    "data": {
     "name": "S&P 500",
@@ -3276,13 +3276,13 @@
      "summary": "원화로 투자했다면 S&P 500 지수는 +0.95%예요 (달러 기준 +0.28% + 환율 +0.67% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-12T15:00:40+00:00"
+    "fetched_at": "2026-12-12T18:43:20+00:00"
    }
   },
   "gold": {
    "status": "ok",
-   "attempted_at": "2026-12-12T15:00:24+00:00",
-   "last_success_at": "2026-12-12T15:00:24+00:00",
+   "attempted_at": "2026-12-12T18:43:06+00:00",
+   "last_success_at": "2026-12-12T18:43:06+00:00",
    "error": null,
    "data": {
     "name": "국제 금값",
@@ -4717,13 +4717,13 @@
      "summary": "원화로 투자했다면 금 값은 +0.61%예요 (달러 기준 -0.06% + 환율 +0.67% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-12T15:00:40+00:00"
+    "fetched_at": "2026-12-12T18:43:20+00:00"
    }
   },
   "fear_greed": {
    "status": "ok",
-   "attempted_at": "2026-12-12T15:00:24+00:00",
-   "last_success_at": "2026-12-12T15:00:24+00:00",
+   "attempted_at": "2026-12-12T18:43:06+00:00",
+   "last_success_at": "2026-12-12T18:43:06+00:00",
    "error": null,
    "data": {
     "score": 24.46,
@@ -5126,8 +5126,8 @@
   },
   "vix": {
    "status": "ok",
-   "attempted_at": "2026-12-12T15:00:24+00:00",
-   "last_success_at": "2026-12-12T15:00:24+00:00",
+   "attempted_at": "2026-12-12T18:43:06+00:00",
+   "last_success_at": "2026-12-12T18:43:06+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-11",
@@ -5414,13 +5414,13 @@
      ]
     ],
     "live": false,
-    "fetched_at": "2026-12-12T15:00:40+00:00"
+    "fetched_at": "2026-12-12T18:43:20+00:00"
    }
   },
   "movers": {
    "status": "ok",
-   "attempted_at": "2026-12-12T15:00:24+00:00",
-   "last_success_at": "2026-12-12T15:00:24+00:00",
+   "attempted_at": "2026-12-12T18:43:06+00:00",
+   "last_success_at": "2026-12-12T18:43:06+00:00",
    "error": null,
    "data": {
     "universe": "나스닥-100",
@@ -5443,19 +5443,18 @@
       },
       "news": [
        {
-        "title": "Cathie Wood Sold Shopify and Bought This Beaten-Down Nuclear Stock",
-        "link": "https://247wallst.com/investing/2026/12/12/cathie-wood-sold-shopify-and-bought-this-beaten-down-nuclear-stock/?.tsrc=rss",
+        "title": "Shopify (SHOP) Jumps 10%, Is The Upside Already Priced In?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-jumps-10-upside-160742568.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T14:03:38+00:00",
+        "published": "2026-12-12T16:07:42+00:00",
         "lang": "en"
        },
        {
-        "title": "Shopify Stock Just Rallied More Than 20% in Under 3 Weeks. History Says What Its Other Fast Rallies Led To.",
-        "link": "https://www.fool.com/investing/2026/12/12/shopify-stock-just-rallied-more-than-20-in-under-3-weeks-history-says-what-its-other-fast-rallies-led-to/?.tsrc=rss",
+        "title": "Holiday Sales Surge Could Change The Case For Shopify Stock",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/holiday-sales-surge-could-change-151050345.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T10:03:02+00:00",
-        "lang": "en",
-        "title_ko": "Shopify 주가는 3주 만에 20% 이상 상승했습니다. 역사는 다른 빠른 집회가 어떤 결과를 가져왔는지 말해줍니다."
+        "published": "2026-12-12T15:10:50+00:00",
+        "lang": "en"
        }
       ]
      },
@@ -5475,17 +5474,17 @@
       },
       "news": [
        {
-        "title": "Broadcom’s AI Chips Beat by $600 Million. Nothing Else Moved the Needle",
-        "link": "https://www.tikr.com/blog/broadcom-ai-chips-beat-q4-earnings-arista?ref=yahoofinance&tlnk=yf-261212-43j57j56&.tsrc=rss",
+        "title": "Broadcom Is “a Net Beneficiary” of Any Nvidia Trouble, per an Analyst. Nvidia’s Mess Is Broadcom’s Opening",
+        "link": "https://www.tikr.com/blog/broadcom-net-beneficiary-nvidia-trouble-stonex?ref=yahoofinance&tlnk=yf-261212-7mhcxpm9&.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T12:38:36+00:00",
+        "published": "2026-12-12T17:36:22+00:00",
         "lang": "en"
        },
        {
-        "title": "Is xAI Broadcom’s Mystery Fifth AI Customer? Two Analysts Think So",
-        "link": "https://247wallst.com/investing/2026/12/12/is-xai-broadcoms-mystery-fifth-ai-customer-two-analysts-think-so/?.tsrc=rss",
+        "title": "Broadcom's AI Sales Just Surged 245%, Yet the Stock Is Still Down Over 30%. Here's the Exact Price I'd Pay to Buy It for 2027.",
+        "link": "https://www.fool.com/investing/2026/12/12/broadcom-s-ai-sales-just-surged-245-yet-the-stock-is-still-down-over-30-here-s-the-exact-price-i-d-pay-to-buy-it-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T12:32:24+00:00",
+        "published": "2026-12-12T17:20:02+00:00",
         "lang": "en"
        }
       ]
@@ -5533,17 +5532,17 @@
       },
       "news": [
        {
-        "title": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
+        "title": "Dow Jones Futures: Market Damaged With Oracle, Micron Due; Anthropic, Meta Lead 7 Strong Stocks",
         "link": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T13:44:20+00:00",
+        "published": "2026-12-12T18:34:21+00:00",
         "lang": "en"
        },
        {
-        "title": "“You Have to Be Thinking Two Years Out” on Memory, Says Amazon’s Devices Chief. Micron’s Pricing Power Lasts",
-        "link": "https://www.tikr.com/blog/amazon-panos-panay-memory-shortage-micron-pricing-power?ref=yahoofinance&tlnk=yf-261212-hxg6g7rc&.tsrc=rss",
+        "title": "Micron Is Up 187% in a Year. Bernstein Says That’s Enough",
+        "link": "https://www.tikr.com/blog/micron-is-up-193-in-a-year-bernstein-says-thats-enough?ref=yahoofinance&tlnk=yf-261212-h2cwf7x6&.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T12:51:21+00:00",
+        "published": "2026-12-12T17:53:30+00:00",
         "lang": "en"
        }
       ]
@@ -5564,19 +5563,18 @@
       },
       "news": [
        {
-        "title": "Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits?",
-        "link": "https://247wallst.com/investing/2026/12/12/meta-stock-rose-10-in-a-week-the-market-fell-time-to-take-profits/?.tsrc=rss",
+        "title": "There “Wasn’t Supposed to Be Any Interest Rate Sensitivity” to AI Spending. A Fed Hike Could Say Otherwise for Microsoft",
+        "link": "https://www.tikr.com/blog/there-wasnt-supposed-to-be-any-interest-rate-sensitivity-to-ai-spending-a-fed-hike-could-say-otherwise-for-microsoft?ref=yahoofinance&tlnk=yf-261212-qq96m8rx&.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T13:33:33+00:00",
+        "published": "2026-12-12T15:21:19+00:00",
         "lang": "en"
        },
        {
-        "title": "2 No-Brainer AI Stocks to Buy Hand Over Fist for 2027",
-        "link": "https://www.fool.com/investing/2026/12/12/2-no-brainer-ai-stocks-to-buy-hand-over-fist-for-2027/?.tsrc=rss",
+        "title": "Holiday Sales Surge Could Change The Case For Shopify Stock",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/holiday-sales-surge-could-change-151050345.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T11:05:02+00:00",
-        "lang": "en",
-        "title_ko": "2027년에 Hand Over Fist를 매수할 생각할 필요가 없는 AI 주식 2개"
+        "published": "2026-12-12T15:10:50+00:00",
+        "lang": "en"
        }
       ]
      }
@@ -5598,17 +5596,17 @@
       },
       "news": [
        {
+        "title": "Anthropic Is Joining the Nasdaq 100—and CoreWeave Is Getting the Boot",
+        "link": "https://finance.yahoo.com/m/7207d154-0ddf-3959-baa3-05c9b36198dc/anthropic-is-joining-the.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-12T16:18:00+00:00",
+        "lang": "en"
+       },
+       {
         "title": "CoreWeave Stock Gets Kicked Out of the Nasdaq-100 Just Six Months After Joining",
         "link": "https://247wallst.com/investing/2026/12/12/coreweave-stock-gets-kicked-out-of-the-nasdaq-100-just-six-months-after-joining/?.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2026-12-12T14:22:40+00:00",
-        "lang": "en"
-       },
-       {
-        "title": "Nvidia’s 10-Q Warning Is “Very, Very Bearish” for Neoclouds, per a Market Analyst. CoreWeave Holders Should Worry",
-        "link": "https://www.tikr.com/blog/nvidias-10-q-warning-is-very-very-bearish-for-neoclouds-per-a-market-analyst-coreweave-holders-should-worry?ref=yahoofinance&tlnk=yf-261212-ww2j9fp6&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-12T12:36:37+00:00",
         "lang": "en"
        }
       ]
@@ -5630,19 +5628,18 @@
       },
       "news": [
        {
+        "title": "Nebius Is Down 4% in a Year Despite 571% Revenue Growth. Is It Really “a Hyperscaler Model”?",
+        "link": "https://www.tikr.com/blog/nebius-is-down-4-in-a-year-despite-571-revenue-growth-is-it-really-a-hyperscaler-model?ref=yahoofinance&tlnk=yf-261212-x24vc85w&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-12T16:06:42+00:00",
+        "lang": "en"
+       },
+       {
         "title": "339% Upside for CoreWeave? Northland Thinks So, and Here’s How",
         "link": "https://www.tikr.com/blog/339-upside-for-coreweave-northland-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261212-34945vh2&.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2026-12-12T12:05:53+00:00",
         "lang": "en"
-       },
-       {
-        "title": "Elon Musk says U.S. debt crisis is \"already here.\" Bitcoin miners feel the heat",
-        "link": "https://www.thestreet.com/crypto/markets/elon-musk-says-u-s-debt-crisis-is-already-here-bitcoin-miners-feel-the-heat?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-11T23:34:33+00:00",
-        "lang": "en",
-        "title_ko": "엘론 머스크는 미국 부채 위기가 \"이미 닥쳤다\"고 말했다. 비트코인 채굴자들은 열기를 느낀다"
        }
       ]
      },
@@ -5654,11 +5651,11 @@
       "change_pct": -6.48,
       "volume": 29324500,
       "reason": {
-       "title": "Strategy (NASDAQ:MSTR) Is Down About 8% as Bitcoin Retreats Toward 47,000: How Much Leverage Is Behind That Move?",
-       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONU1tU0RnMWRwQmJXNkozZ3dCTVZmcE1XaG42cy15cFBtYnZpWlpRLUVYdjlyRnI1NTU5SWhXT0hicDZBdkM0Q05HcnlNNEhLWFNvOGpkdWMwU1pZdG5rVmtkZG90M0ZVVmhQcHpURnZtaW5HUVF4UmFUODFZbnJKbXZLTU1URDJSOGlnNnVYakdqMUhIZE85ejl5Z1gwTVZ2QXlESHc1RnlidTJNTEo3blBOc1l4OGliTU5wdm1ybzFIa3gwYmsxbUs3dmJ3QmZMSnRuR1Z3U213U193?oc=5",
-       "source": "Kalkine",
-       "published": "2026-12-11T17:36:00+00:00",
-       "lang": "en"
+       "title": "사바 캐피털, BNY 멜론 하이일드 스트래티지스 펀드 지분 6.73%로 확대",
+       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwMm9lTkZkb3JCc0pYR0R1NGxRMzRhUUYxaGpDNEdOTVE0bHMwM055WEVDSFRpQk1DY2JFQXZ6ZVRETDR3Z2toRzRZNklHYktZQ0lkQnozRk5YZk9FN0dBZEFmNkpDeUJDV3BYd0pEc3MxYVk?oc=5",
+       "source": "데이터투자",
+       "published": "2026-12-12T00:32:06+00:00",
+       "lang": "ko"
       },
       "news": [
        {
@@ -5749,26 +5746,20 @@
       "close": 127.53,
       "change_pct": 1.56,
       "volume": 272607300,
-      "reason": {
-       "title": "[시세] 엔비디아 1.4%·AMD 3.2% 올라",
-       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ibm9Nc3Z6S0VqVUdRb2xWSlVENnRveXI2d1ljVWJwaGtIbXpZTDd0bnZ2dTA1REtzNjFhZmhnMUJ0cEhOd0JiQXl3?oc=5",
-       "source": "코인리더스",
-       "published": "2026-12-11T21:32:07+00:00",
-       "lang": "ko"
-      },
+      "reason": null,
       "news": [
        {
-        "title": "Jensen Huang takes drastic steps to repair Nvidia's reputation",
-        "link": "https://www.thestreet.com/investing/nvidia-ai-chip-ownership-plan-china-proposal-congress?.tsrc=rss",
+        "title": "Forget 1% Tech Yields: 4 Stocks Quietly Collecting \"AI Rent\" From Data Centers in 2027.",
+        "link": "https://www.fool.com/investing/2026/12/12/forget-1-tech-yields-4-stocks-quietly-collecting-ai-rent-from-data-centers-in-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T14:33:00+00:00",
+        "published": "2026-12-12T18:24:02+00:00",
         "lang": "en"
        },
        {
-        "title": "Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027",
-        "link": "https://www.fool.com/investing/2026/12/12/prediction-this-artificial-intelligence-ai-stock-will-beat-nvidia-and-amd-in-2027/?.tsrc=rss",
+        "title": "Broadcom Is “a Net Beneficiary” of Any Nvidia Trouble, per an Analyst. Nvidia’s Mess Is Broadcom’s Opening",
+        "link": "https://www.tikr.com/blog/broadcom-net-beneficiary-nvidia-trouble-stonex?ref=yahoofinance&tlnk=yf-261212-7mhcxpm9&.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T14:26:01+00:00",
+        "published": "2026-12-12T17:36:22+00:00",
         "lang": "en"
        }
       ]
@@ -5789,17 +5780,17 @@
       },
       "news": [
        {
-        "title": "AI Agents Drive “5x the Amount of Bandwidth,” Says AT&T’s CEO. That’s AT&T’s Answer to Starlink",
-        "link": "https://www.tikr.com/blog/ai-agents-drive-5x-the-amount-of-bandwidth-says-atts-ceo-thats-atts-answer-to-starlink?ref=yahoofinance&tlnk=yf-261212-4fpq52hm&.tsrc=rss",
+        "title": "“The Bid That Carried This Stock for Six Weeks Is Gone”: Tesla Sinks 11% in a Month as SpaceX Talks End",
+        "link": "https://www.tikr.com/blog/the-bid-that-carried-this-stock-for-six-weeks-is-gone-tesla-sinks-11-in-a-month-as-spacex-talks-end?ref=yahoofinance&tlnk=yf-261212-6w225rw4&.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T14:05:44+00:00",
+        "published": "2026-12-12T17:19:13+00:00",
         "lang": "en"
        },
        {
-        "title": "OpenAI Could Be the Biggest IPO of 2027. Here's What the Anthropic and SpaceX IPOs Taught Me.",
-        "link": "https://www.fool.com/investing/2026/12/12/openai-could-be-the-biggest-ipo-of-2027-here-s-what-the-anthropic-and-spacex-ipos-taught-me/?.tsrc=rss",
+        "title": "Prediction: $100 a Week Invested in SpaceX Stock Will Be Worth This Much in 10 Years",
+        "link": "https://www.fool.com/investing/2026/12/12/prediction-100-a-week-invested-in-spacex-stock-will-be-worth-this-much-in-10-years/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T13:31:02+00:00",
+        "published": "2026-12-12T17:09:02+00:00",
         "lang": "en"
        }
       ]
@@ -5814,20 +5805,18 @@
       "reason": null,
       "news": [
        {
-        "title": "Spot NAND Cracked, but Sandisk’s CFO Still Says Price Floors “Give Us About 80% Gross Margin.” Finally, Visibility",
-        "link": "https://www.tikr.com/blog/spot-nand-cracked-but-sandisks-cfo-still-says-price-floors-give-us-about-80-gross-margin-finally-visibility?ref=yahoofinance&tlnk=yf-261212-rmmp462p&.tsrc=rss",
+        "title": "Here's What $1,000 Invested in Sandisk Could Be Worth by the End of 2030",
+        "link": "https://www.fool.com/investing/2026/12/12/what-usd1-000-invested-in-sandisk-could-be-worth-by-end-2030/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T05:27:40+00:00",
-        "lang": "en",
-        "title_ko": "Spot NAND에 문제가 발생했지만 Sandisk의 CFO는 여전히 가격 하한선이 \"총이익률 약 80%를 제공합니다\"라고 말합니다. 마지막으로 가시성"
+        "published": "2026-12-12T15:50:01+00:00",
+        "lang": "en"
        },
        {
-        "title": "Barclays’ $288 Target Says Sandisk’s Selloff Went Too Far",
-        "link": "https://www.tikr.com/blog/barclays-288-target-says-sandisks-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261211-pxmc7j9f&.tsrc=rss",
+        "title": "Buyers Make “a 10-Year, 15-Year Commitment” on Land and Power, Says Sandisk’s CEO. His Memory Contracts Should Hold Too",
+        "link": "https://www.tikr.com/blog/buyers-make-a-10-year-15-year-commitment-on-land-and-power-says-sandisks-ceo-his-memory-contracts-should-hold-too?ref=yahoofinance&tlnk=yf-261212-8w8x2vw4&.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-11T22:10:14+00:00",
-        "lang": "en",
-        "title_ko": "Barclays의 288달러 목표는 Sandisk의 매각이 너무 멀리 갔다고 말합니다."
+        "published": "2026-12-12T15:28:30+00:00",
+        "lang": "en"
        }
       ]
      },
@@ -5847,19 +5836,18 @@
       },
       "news": [
        {
-        "title": "Cathie Wood Sold Shopify and Bought This Beaten-Down Nuclear Stock",
-        "link": "https://247wallst.com/investing/2026/12/12/cathie-wood-sold-shopify-and-bought-this-beaten-down-nuclear-stock/?.tsrc=rss",
+        "title": "Shopify (SHOP) Jumps 10%, Is The Upside Already Priced In?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-jumps-10-upside-160742568.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T14:03:38+00:00",
+        "published": "2026-12-12T16:07:42+00:00",
         "lang": "en"
        },
        {
-        "title": "Shopify Stock Just Rallied More Than 20% in Under 3 Weeks. History Says What Its Other Fast Rallies Led To.",
-        "link": "https://www.fool.com/investing/2026/12/12/shopify-stock-just-rallied-more-than-20-in-under-3-weeks-history-says-what-its-other-fast-rallies-led-to/?.tsrc=rss",
+        "title": "Holiday Sales Surge Could Change The Case For Shopify Stock",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/holiday-sales-surge-could-change-151050345.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T10:03:02+00:00",
-        "lang": "en",
-        "title_ko": "Shopify 주가는 3주 만에 20% 이상 상승했습니다. 역사는 다른 빠른 집회가 어떤 결과를 가져왔는지 말해줍니다."
+        "published": "2026-12-12T15:10:50+00:00",
+        "lang": "en"
        }
       ]
      },
@@ -5873,31 +5861,30 @@
       "reason": null,
       "news": [
        {
+        "title": "Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design Demand",
+        "link": "https://www.marketbeat.com/instant-alerts/event-cadence-design-systems-enters-2027-with-record-backlog-as-ai-fuels-chip-design-demand-2026-12-12/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-12T15:12:22+00:00",
+        "lang": "en"
+       },
+       {
         "title": "Tesla’s Chip Fab Targets a First Test Chip “Around June.” Volume Production Still Waits for Late 2028",
         "link": "https://www.tikr.com/blog/teslas-chip-fab-targets-a-first-test-chip-around-june-volume-production-still-waits-for-late-2028?ref=yahoofinance&tlnk=yf-261212-fr5q2c8j&.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2026-12-12T12:05:35+00:00",
         "lang": "en"
-       },
-       {
-        "title": "Intel Stock Has Moved 7% or More in a Day 40 Times in 2026. Here's How Big a Position I Think Makes Sense.",
-        "link": "https://www.fool.com/investing/2026/12/12/intel-stock-has-moved-7-or-more-in-a-day-40-times-in-2026-here-s-how-big-a-position-i-think-makes-sense/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-12T09:01:02+00:00",
-        "lang": "en",
-        "title_ko": "인텔 주식은 2026년에 하루에 40번 이상 7% 이상 움직였습니다. 제가 생각하기에 얼마나 큰 포지션이 합리적이라고 생각하는지입니다."
        }
       ]
      }
     ],
     "live": false,
-    "fetched_at": "2026-12-12T15:00:40+00:00"
+    "fetched_at": "2026-12-12T18:43:20+00:00"
    }
   },
   "sectors": {
    "status": "ok",
-   "attempted_at": "2026-12-12T15:00:24+00:00",
-   "last_success_at": "2026-12-12T15:00:24+00:00",
+   "attempted_at": "2026-12-12T18:43:06+00:00",
+   "last_success_at": "2026-12-12T18:43:06+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-11",
@@ -6012,84 +5999,84 @@
      }
     ],
     "live": false,
-    "fetched_at": "2026-12-12T15:00:40+00:00"
+    "fetched_at": "2026-12-12T18:43:20+00:00"
    }
   },
   "news": {
    "status": "ok",
-   "attempted_at": "2026-12-12T15:00:24+00:00",
-   "last_success_at": "2026-12-12T15:00:24+00:00",
+   "attempted_at": "2026-12-12T18:43:06+00:00",
+   "last_success_at": "2026-12-12T18:43:06+00:00",
    "error": null,
    "data": {
     "items": [
      {
-      "title": "This Unstoppable Cybersecurity ETF Has Obliterated the S&P 500 in 2026, but Is It Still a Buy Heading Into 2027?",
-      "link": "https://www.fool.com/investing/2026/12/12/this-unstoppable-cybersecurity-etf-obliterated-s-and-p-500-in-2026-buy-heading-2027/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-12T14:26:01+00:00",
-      "lang": "en"
-     },
-     {
-      "title": "President Donald Trump's Tax Policy Lit a $7.5 Trillion Fire Under Wall Street, but an Unlikely Catalyst May Pull the Plug",
-      "link": "https://www.fool.com/investing/2026/12/12/donald-trump-tax-policy-lit-75-trillion-fire-under-wall-street-but-unlikely-catalyst-may-pull-the-plug/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-12T14:22:02+00:00",
-      "lang": "en"
-     },
-     {
-      "title": "BofA says 4 of 10 bear market warning signs are flashing red: Chart of the Day",
-      "link": "https://finance.yahoo.com/markets/article/bofa-says-4-of-10-bear-market-warning-signs-are-flashing-red-chart-of-the-day-140000241.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-12T14:00:00+00:00",
-      "lang": "en"
-     },
-     {
-      "title": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
+      "title": "Dow Jones Futures: Market Damaged With Oracle, Micron Due; Anthropic, Meta Lead 7 Strong Stocks",
       "link": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-12T13:44:20+00:00",
+      "published": "2026-12-12T18:34:21+00:00",
       "lang": "en"
      },
      {
-      "title": "16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTEhHYWVuUEVxYnZTX3VTNmxnTFNxcjFGNkVNNmZrb1RtOEFVanVjTk14ZWRjc040OU5iSjl6Uy1VUldHLVRSeDhMN0Y3Q0FvYTM2RkFyajdfSlYtSU9VMzNhWDlYWExoZnAwRzZBWnkzeUZNdjNkdWg5bHRpVkZ3azN3SzDSAYoBQVVfeXFMT1lYY0tvM2JxVVlZWlFvbGJmdVotVmJPemRUQXRiNnlpd2tacVhLeGN6S3pveF9EUTh5T0kxSUU0dTBZUFFXUFdYZ2tFd2FoNTBPcXB4WmNrU1RYekc1OGhSeTBHam1QS0VkeXdJRl9WOGgybEtrT2hhOGNXQ0VZYTg0ZVlDOC1VaG5n?oc=5",
+      "title": "Lightspeed Commerce (TSX:LSPD) Could Be 14% Undervalued Before Its Earnings Update",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/lightspeed-commerce-tsx-lspd-could-181114820.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-12T18:11:14+00:00",
+      "lang": "en"
+     },
+     {
+      "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+      "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
       "source": "CNBC",
-      "published": "2026-12-12T13:00:01+00:00",
+      "published": "2026-12-12T18:00:01+00:00",
       "lang": "en"
      },
      {
-      "title": "[뉴스프레소] 뉴욕증시 3% 급락… 엔스케일 자금조달 지연, 결국 터질 게 터졌다?",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4Rl9qUGh3RTQtblNMMHdTNjF3cTJaSHdlRUpHc1Y3SXp2eVlWSHlmcGxDRHlYem9IZUpuRFRjeDBrdHVpY0pVakJtcURqMEVWNjNSYWVjUmtrRVMxVDBNdFAwVFowRVhU0gFuQVVfeXFMTldhWElhR1E3b2FhYTBwdWRQblAwUGV6bms5T0RyYVk4RXBWYzU1Vm1CQWo2ZjdlS1FNWkhBZl9wWTFncG9OX2EtaF9GR3BiVFBjUzU0WHJSM2Ftc3VpXzBzazBwQkFhN2lwdGUxMGc?oc=5",
-      "source": "머니투데이",
-      "published": "2026-12-12T12:49:31+00:00",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPajJYOVRoQk5oazhOZUx2NkVTZUxRWVZ2MUV6TnVkdTBLS3dzUUlMNkNPSjE1c3dHb3VvZ3JCLW8xWVZjeGFxYjJvMnlidERSTGFlLVRiRFFVRkc2RGF1MXFOTlFIWFZYMTI1X2VmN0htb1BINkhybEhCWGhBR1ZId1NNNGxiM0k?oc=5",
+      "source": "TechCrunch",
+      "published": "2026-12-12T17:27:55+00:00",
+      "lang": "en"
+     },
+     {
+      "title": "The Democratic Blue Wave in November Raises a New Concern for the Trump Bull Market (and It Has Nothing to Do With the Debt Ceiling)",
+      "link": "https://www.fool.com/investing/2026/12/12/democratic-blue-wave-in-november-raises-new-concern-for-trump-bull-market-not-debt-ceiling/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-12T16:56:02+00:00",
+      "lang": "en"
+     },
+     {
+      "title": "Bear Market Worries Are Growing on Wall Street. Here's the 1 Portfolio Move History Says Is Key Right Now.",
+      "link": "https://www.fool.com/investing/2026/12/12/bear-market-worries-are-growing-on-wall-street-here-s-the-1-portfolio-move-history-says-is-key-right-now/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-12T16:20:02+00:00",
+      "lang": "en"
+     },
+     {
+      "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+      "link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+      "source": "CNBC",
+      "published": "2026-12-12T16:00:01+00:00",
+      "lang": "en"
+     },
+     {
+      "title": "코스피 한 주 3.38% 조정 5,064…뉴욕증시 2~3%대 약세",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxekVxc20zZWNPd21DSWVEQjRxVXhid0ZyUTlMT1BQa1VjaFhFNVhDYzlia09KNTZUVV83d0VwS0lnU01vOVp6ZUVCMVBKRkRIMk9RRGlaQUlTX2ZZVVV6U1o2cGFLUE43?oc=5",
+      "source": "CBC뉴스",
+      "published": "2026-12-12T15:41:56+00:00",
       "lang": "ko"
      },
      {
-      "title": "'엔스케일 쇼크' 나스닥 3%↓, 엔비디아 5%대 급락[뉴욕마감]",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vLXNpVzFaa2lJVWQ2V3RnWElwU2F1WEhxc1VxRUxNb2ZXdGxkUzNubEtaZjRqU2M3alltUTNqdzZHNTV6bFhPbGdMQ1pQZ2RPSlh0TTJqUkZWeXVHMFU4NnNLYTNET3Ny0gFuQVVfeXFMTVBmQ1QySzRiZDVoZjhDTDJYN0hKSXhXLWFpTkZTcGhJM0xUckxCd0FyT2UzdUdHa1JNdjJuY2ltNV9PeHJWSE56Sk5ucUE4ZDlNZTlYQTc0WlRoY0V3dVdWblozRXZlLXNxS2I1eHc?oc=5",
-      "source": "머니투데이",
-      "published": "2026-12-12T12:49:22+00:00",
+      "title": "[뉴욕증시 주간전망] 연준 금리 인상 후폭풍…오라클·마이크론 실적 주목",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OMXJpSXZXTWhYUzhkb1NKcnQ5SEdWZjJZa1VWWW02VUlIN2JXYlNrODNqLWlENld0d1o4dzdNWmpjbVNZSDd6ODBsLVBWTk0zYmRGYUZWZEk4TzJyODZ6QVZERW5CZktBcjgtb1FYWHc1YU5k0gF0QVVfeXFMTU4xcmlJdldNaFhTOGRvU0pydDlIR1ZmMllrVVZZbTZVSUg3YldiU2s4M2otaUQ2V3R3Wjh3N01aamNtU1lIN3o4MGwtUFZOTTNiZEZhRlZkSThPMnI4NnpBVkRFbkJmS0FyOC1vUVhYdzVhTmQ?oc=5",
+      "source": "더페어",
+      "published": "2026-12-12T15:20:01+00:00",
       "lang": "ko"
      },
      {
-      "title": "Why the largest used car auction in the U.S. isn't worried about Carvana",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mQlBKMFp1ZldQOWxSVjh3eWdENEZEejdjczh1NkhJMGRWZVZNc2pDdXlYS0lWMXBLN2hIUGFYMEl3MTJEajVqMm1GSVhmZUEyWWxILTFiakxaTmN4T1pRVVhFYlhMZ0pMN0VLMTJUTE9CdnRDcHFkRWh30gF_QVVfeXFMTlRiRXhqUnNDNWV2RldBS3F2WnkwejJmRi1kQXR5bzBzRGxnNGt6V3ZLZHE4LWFxRWpSNDlyYVd1Y09pZEowdF9haGhRRDF2Sml1WTVrTlFJYlNQVGF4WFpkRGJ2dVo2S1k4RjZjTldlU1ZxbUtqUFJrd19xZDhIUQ?oc=5",
-      "source": "CNBC",
-      "published": "2026-12-12T12:00:01+00:00",
-      "lang": "en"
-     },
-     {
-      "title": "‘Run for the hills’: New York City braces for another year of SantaCon",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5BSTR3V0JrSjNBNm9tMzd6NjFnUmFTVWpyWmMxcHoxbVBScktqakFUZ1RDYmZwTU5icGplRmZYNzRVQVdwVmo1eFl3akw3NkcwakpyWmdLd3pUV3Rza1AwZkhRT0JHbjBZRHgxUENmWFVFb2dtSWEtMnp3?oc=5",
-      "source": "The Guardian",
-      "published": "2026-12-12T12:00:00+00:00",
-      "lang": "en"
-     },
-     {
-      "title": "AI-fueled chaos marches into everyday life",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2R0UxczczajNLT0tEZlFQNXRQMkNHNWZINEJLV3FtdjJYQVpYLVhRaDJldFZnQ083S1A0bmxhWVN5cXVnRnkxNmxlSXNIcDh2UjZMdXhtSk5abi1kS2JZMzFDLUNQUnZXUGlB?oc=5",
-      "source": "Axios",
-      "published": "2026-12-12T11:31:23+00:00",
+      "title": "Cruise passengers erupt when entitled vacationer hoards prime poolside deck space",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUEdJbW5abThha25na2l4VFMtdGFKUkRMRGN6VWtPNGRCck95QjRYYmp1TTJ3ekcyaDNuR1hoSWJLWlJvSFpZalhpcFN4a2RZTm9yZmhaRU51b1hiRmxwenlfWVhnWk9SU1BIMFltTnlsN1lVY01xenFXQzA3NTFQUElYVXF4Tk1NXzBlY1I1Vjlpd0xQeUI4RlV0VGFZZUJvc2dROGVSUm1BVWfSAbABQVVfeXFMT2xIeGNXQ3BUbHhXTHYyaGxSelQzX0huQWotcDNtbHdDRm9la1R4WFJyb3NSQUdTSXBqQmdtSnVlTjF3cktuM0tYQTVnS1dGQUtCZ1BPMlJxcTdsQWZKaXFQbjhidUxpU0wtb2lHWjdJcDllRjZTUW53WmVxMDBZYS1nSXlzOWZRRHBnV1NUaG5EWlRyU0d1dDNUQ3FrekJMdHVkaHZ1NXFwSFBjd2hKU0w?oc=5",
+      "source": "Fox News",
+      "published": "2026-12-12T15:04:53+00:00",
       "lang": "en"
      }
     ],
@@ -6100,19 +6087,19 @@
       "ko": null
      },
      {
-      "word": "nvidia",
-      "count": 8,
-      "ko": "엔비디아"
-     },
-     {
-      "word": "s&p",
-      "count": 8,
-      "ko": "S&P"
-     },
-     {
       "word": "trump",
       "count": 8,
       "ko": "트럼프"
+     },
+     {
+      "word": "s&p",
+      "count": 7,
+      "ko": "S&P"
+     },
+     {
+      "word": "nvidia",
+      "count": 6,
+      "ko": "엔비디아"
      },
      {
       "word": "anthropic",
@@ -6120,9 +6107,14 @@
       "ko": "앤트로픽"
      },
      {
-      "word": "ceo",
+      "word": "china",
       "count": 5,
-      "ko": "CEO"
+      "ko": "중국"
+     },
+     {
+      "word": "chinese",
+      "count": 5,
+      "ko": null
      },
      {
       "word": "data",
@@ -6135,48 +6127,43 @@
       "ko": "연준"
      },
      {
-      "word": "jensen",
+      "word": "oil",
+      "count": 5,
+      "ko": "유가"
+     },
+     {
+      "word": "risks",
       "count": 5,
       "ko": null
      },
      {
-      "word": "bear",
+      "word": "bill",
       "count": 4,
       "ko": null
      },
      {
-      "word": "buy",
+      "word": "ceo",
       "count": 4,
-      "ko": "매수"
+      "ko": "CEO"
      },
      {
-      "word": "china",
-      "count": 4,
-      "ko": "중국"
-     },
-     {
-      "word": "chinese",
+      "word": "customers",
       "count": 4,
       "ko": null
      },
      {
-      "word": "million",
+      "word": "jensen",
       "count": 4,
-      "ko": "백만달러"
-     },
-     {
-      "word": "oil",
-      "count": 4,
-      "ko": "유가"
+      "ko": null
      }
     ],
-    "keyword_base_count": 117
+    "keyword_base_count": 119
    }
   },
   "calendar": {
    "status": "ok",
-   "attempted_at": "2026-12-12T15:00:24+00:00",
-   "last_success_at": "2026-12-12T15:00:24+00:00",
+   "attempted_at": "2026-12-12T18:43:06+00:00",
+   "last_success_at": "2026-12-12T18:43:06+00:00",
    "error": null,
    "data": {
     "today_et": "2026-12-12",

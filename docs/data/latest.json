@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-12T11:56:32+00:00",
+ "generated_at": "2026-12-12T15:00:24+00:00",
  "sections": {
   "fx": {
    "status": "ok",
-   "attempted_at": "2026-12-12T11:56:32+00:00",
-   "last_success_at": "2026-12-12T11:56:32+00:00",
+   "attempted_at": "2026-12-12T15:00:24+00:00",
+   "last_success_at": "2026-12-12T15:00:24+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-12",
@@ -21,8 +21,8 @@
   },
   "nasdaq": {
    "status": "ok",
-   "attempted_at": "2026-12-12T11:56:32+00:00",
-   "last_success_at": "2026-12-12T11:56:32+00:00",
+   "attempted_at": "2026-12-12T15:00:24+00:00",
+   "last_success_at": "2026-12-12T15:00:24+00:00",
    "error": null,
    "data": {
     "name": "나스닥 종합",
@@ -1722,13 +1722,13 @@
      "summary": "원화로 투자했다면 나스닥 지수는 +1.76%예요 (달러 기준 +1.09% + 환율 +0.67% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-12T11:56:48+00:00"
+    "fetched_at": "2026-12-12T15:00:40+00:00"
    }
   },
   "sp500": {
    "status": "ok",
-   "attempted_at": "2026-12-12T11:56:32+00:00",
-   "last_success_at": "2026-12-12T11:56:32+00:00",
+   "attempted_at": "2026-12-12T15:00:24+00:00",
+   "last_success_at": "2026-12-12T15:00:24+00:00",
    "error": null,
    "data": {
     "name": "S&P 500",
@@ -3276,13 +3276,13 @@
      "summary": "원화로 투자했다면 S&P 500 지수는 +0.95%예요 (달러 기준 +0.28% + 환율 +0.67% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-12T11:56:48+00:00"
+    "fetched_at": "2026-12-12T15:00:40+00:00"
    }
   },
   "gold": {
    "status": "ok",
-   "attempted_at": "2026-12-12T11:56:32+00:00",
-   "last_success_at": "2026-12-12T11:56:32+00:00",
+   "attempted_at": "2026-12-12T15:00:24+00:00",
+   "last_success_at": "2026-12-12T15:00:24+00:00",
    "error": null,
    "data": {
     "name": "국제 금값",
@@ -4717,13 +4717,13 @@
      "summary": "원화로 투자했다면 금 값은 +0.61%예요 (달러 기준 -0.06% + 환율 +0.67% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-12T11:56:48+00:00"
+    "fetched_at": "2026-12-12T15:00:40+00:00"
    }
   },
   "fear_greed": {
    "status": "ok",
-   "attempted_at": "2026-12-12T11:56:32+00:00",
-   "last_success_at": "2026-12-12T11:56:32+00:00",
+   "attempted_at": "2026-12-12T15:00:24+00:00",
+   "last_success_at": "2026-12-12T15:00:24+00:00",
    "error": null,
    "data": {
     "score": 24.46,
@@ -5126,8 +5126,8 @@
   },
   "vix": {
    "status": "ok",
-   "attempted_at": "2026-12-12T11:56:32+00:00",
-   "last_success_at": "2026-12-12T11:56:32+00:00",
+   "attempted_at": "2026-12-12T15:00:24+00:00",
+   "last_success_at": "2026-12-12T15:00:24+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-11",
@@ -5414,13 +5414,13 @@
      ]
     ],
     "live": false,
-    "fetched_at": "2026-12-12T11:56:48+00:00"
+    "fetched_at": "2026-12-12T15:00:40+00:00"
    }
   },
   "movers": {
    "status": "ok",
-   "attempted_at": "2026-12-12T11:56:32+00:00",
-   "last_success_at": "2026-12-12T11:56:32+00:00",
+   "attempted_at": "2026-12-12T15:00:24+00:00",
+   "last_success_at": "2026-12-12T15:00:24+00:00",
    "error": null,
    "data": {
     "universe": "나스닥-100",
@@ -5443,20 +5443,19 @@
       },
       "news": [
        {
+        "title": "Cathie Wood Sold Shopify and Bought This Beaten-Down Nuclear Stock",
+        "link": "https://247wallst.com/investing/2026/12/12/cathie-wood-sold-shopify-and-bought-this-beaten-down-nuclear-stock/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-12T14:03:38+00:00",
+        "lang": "en"
+       },
+       {
         "title": "Shopify Stock Just Rallied More Than 20% in Under 3 Weeks. History Says What Its Other Fast Rallies Led To.",
         "link": "https://www.fool.com/investing/2026/12/12/shopify-stock-just-rallied-more-than-20-in-under-3-weeks-history-says-what-its-other-fast-rallies-led-to/?.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2026-12-12T10:03:02+00:00",
         "lang": "en",
         "title_ko": "Shopify 주가는 3주 만에 20% 이상 상승했습니다. 역사는 다른 빠른 집회가 어떤 결과를 가져왔는지 말해줍니다."
-       },
-       {
-        "title": "Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-just-scored-major-021909517.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-12T02:19:09+00:00",
-        "lang": "en",
-        "title_ko": "Shopify(SHOP)는 이 쌍둥이 촉매제를 통해 큰 승리를 거두었습니다."
        }
       ]
      },
@@ -5476,20 +5475,18 @@
       },
       "news": [
        {
-        "title": "“Look Who’s Laughing Now,” Says Broadcom’s Chip Chief. Custom Chips Now Give Broadcom Pricing Power",
-        "link": "https://www.tikr.com/blog/look-whos-laughing-now-says-broadcoms-chip-chief-custom-chips-now-give-broadcom-pricing-power?ref=yahoofinance&tlnk=yf-261212-23qvcmhj&.tsrc=rss",
+        "title": "Broadcom’s AI Chips Beat by $600 Million. Nothing Else Moved the Needle",
+        "link": "https://www.tikr.com/blog/broadcom-ai-chips-beat-q4-earnings-arista?ref=yahoofinance&tlnk=yf-261212-43j57j56&.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T10:05:39+00:00",
-        "lang": "en",
-        "title_ko": "Broadcom의 칩 책임자는 \"지금 누가 웃고 있는지 보세요\"라고 말합니다. 이제 맞춤형 칩으로 Broadcom 가격 결정권 제공"
+        "published": "2026-12-12T12:38:36+00:00",
+        "lang": "en"
        },
        {
-        "title": "Broadcom (AVGO) Shares Soar. Investors Cheer Over 3 Reasons",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-shares-soar-investors-023705008.html?.tsrc=rss",
+        "title": "Is xAI Broadcom’s Mystery Fifth AI Customer? Two Analysts Think So",
+        "link": "https://247wallst.com/investing/2026/12/12/is-xai-broadcoms-mystery-fifth-ai-customer-two-analysts-think-so/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T02:37:05+00:00",
-        "lang": "en",
-        "title_ko": "브로드컴(AVGO) 주가 급등. 투자자들이 환호하는 3가지 이유"
+        "published": "2026-12-12T12:32:24+00:00",
+        "lang": "en"
        }
       ]
      },
@@ -5536,20 +5533,18 @@
       },
       "news": [
        {
-        "title": "Micron Just Grabbed the Lead in Automotive Memory. Are the Cyclical Fears Overdone?",
-        "link": "https://www.fool.com/investing/2026/12/12/micron-just-grabbed-the-lead-in-automotive-chips-are-the-cyclical-fears-overdone/?.tsrc=rss",
+        "title": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
+        "link": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T06:20:02+00:00",
-        "lang": "en",
-        "title_ko": "마이크론이 자동차 메모리 부문 선두를 차지했습니다. 순환적 두려움은 지나친 것인가?"
+        "published": "2026-12-12T13:44:20+00:00",
+        "lang": "en"
        },
        {
-        "title": "Investing.com’s stocks to watch in the week ahead: December 14–18, 2026",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-watch-week-033415943.html?.tsrc=rss",
+        "title": "“You Have to Be Thinking Two Years Out” on Memory, Says Amazon’s Devices Chief. Micron’s Pricing Power Lasts",
+        "link": "https://www.tikr.com/blog/amazon-panos-panay-memory-shortage-micron-pricing-power?ref=yahoofinance&tlnk=yf-261212-hxg6g7rc&.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T03:34:15+00:00",
-        "lang": "en",
-        "title_ko": "이번 주 주목해야 할 Investing.com 주식: 2026년 12월 14~18일"
+        "published": "2026-12-12T12:51:21+00:00",
+        "lang": "en"
        }
       ]
      },
@@ -5569,20 +5564,19 @@
       },
       "news": [
        {
+        "title": "Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits?",
+        "link": "https://247wallst.com/investing/2026/12/12/meta-stock-rose-10-in-a-week-the-market-fell-time-to-take-profits/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-12T13:33:33+00:00",
+        "lang": "en"
+       },
+       {
         "title": "2 No-Brainer AI Stocks to Buy Hand Over Fist for 2027",
         "link": "https://www.fool.com/investing/2026/12/12/2-no-brainer-ai-stocks-to-buy-hand-over-fist-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2026-12-12T11:05:02+00:00",
         "lang": "en",
         "title_ko": "2027년에 Hand Over Fist를 매수할 생각할 필요가 없는 AI 주식 2개"
-       },
-       {
-        "title": "Opinion: “The Best Days of the AI Trade Are Now in the Rearview Mirror.” Nvidia Holders, Brace Yourselves",
-        "link": "https://www.tikr.com/blog/opinion-the-best-days-of-the-ai-trade-are-now-in-the-rearview-mirror-nvidia-holders-brace-yourselves?ref=yahoofinance&tlnk=yf-261212-xxm2gm7g&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-12T08:36:09+00:00",
-        "lang": "en",
-        "title_ko": "의견: “AI 거래의 전성기는 이제 백미러에 있습니다.” Nvidia 보유자 여러분, 힘내세요"
        }
       ]
      }
@@ -5596,28 +5590,26 @@
       "change_pct": -7.24,
       "volume": 54056800,
       "reason": {
-       "title": "코어위브, 하루 6.41% 하락…2028년 조정 흑자 전망",
-       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GblJ3TU5Zd3JlQXZ5MjFaLS1Ec1R2WlM4ZmdQVFNDQ0JZejRMSVpHd3FZSXRMN0FVdVZONFR6czktX1F2RWVKc0VQZENaM1E5aWhqYkViczlwS1nSAVtBVV95cUxNRm5Sd01OWXdyZUF2eTIxWi0tRHNUdlpTOGZnUFRTQ0NCWXo0TElaR3dxWUl0TDdBVXVWTjRUenM5LV9RdkVlSnNFUGRDWjNROWloamJFYnM5cEtZ?oc=5",
-       "source": "토큰포스트",
-       "published": "2026-12-11T13:13:20+00:00",
+       "title": "[美특징주]코어위브, 95억달러 자금 조달에 숨통…번스타인 \"내년까지 충당가능 수준\"",
+       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTXNFYUthRUxkM0JDY0RVY2Yzb0lIUl9yazItU0lUc0NrS1ozZ0tld2tvcy04RW9HVldkMTJfM2RCSF94aEw5QnF1d2ZxelE0aGxvN0FHOHpGemJYZUsybFNSUUc0cUUzNkFMRFdYVGpPUDZBZVZrQnpKR2dCNi0wdg?oc=5",
+       "source": "이데일리",
+       "published": "2026-12-11T11:31:32+00:00",
        "lang": "ko"
       },
       "news": [
        {
-        "title": "Anthropic to join Nasdaq 100 as CoreWeave drops out in annual reshuffle",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html?.tsrc=rss",
+        "title": "CoreWeave Stock Gets Kicked Out of the Nasdaq-100 Just Six Months After Joining",
+        "link": "https://247wallst.com/investing/2026/12/12/coreweave-stock-gets-kicked-out-of-the-nasdaq-100-just-six-months-after-joining/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T07:36:07+00:00",
-        "lang": "en",
-        "title_ko": "CoreWeave가 연례 개편에서 탈락함에 따라 Anthropic은 Nasdaq 100에 합류합니다."
+        "published": "2026-12-12T14:22:40+00:00",
+        "lang": "en"
        },
        {
-        "title": "Jim Cramer Sounds Alarm on Data Center Stocks as AI Boom Hits Power and Financing Wall: ‘Can’t Live With Em and Can’t Live Without Them’",
-        "link": "https://finance.yahoo.com/technology/ai/articles/jim-cramer-sounds-alarm-data-223005913.html?.tsrc=rss",
+        "title": "Nvidia’s 10-Q Warning Is “Very, Very Bearish” for Neoclouds, per a Market Analyst. CoreWeave Holders Should Worry",
+        "link": "https://www.tikr.com/blog/nvidias-10-q-warning-is-very-very-bearish-for-neoclouds-per-a-market-analyst-coreweave-holders-should-worry?ref=yahoofinance&tlnk=yf-261212-ww2j9fp6&.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-11T22:30:05+00:00",
-        "lang": "en",
-        "title_ko": "Jim Cramer는 AI 붐이 전력 및 자금 조달의 벽에 부딪히면서 데이터 센터 주식에 경종을 울립니다: '그것과 함께 살 수 없고 그들 없이는 살 수 없습니다'"
+        "published": "2026-12-12T12:36:37+00:00",
+        "lang": "en"
        }
       ]
      },
@@ -5638,20 +5630,19 @@
       },
       "news": [
        {
+        "title": "339% Upside for CoreWeave? Northland Thinks So, and Here’s How",
+        "link": "https://www.tikr.com/blog/339-upside-for-coreweave-northland-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261212-34945vh2&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-12T12:05:53+00:00",
+        "lang": "en"
+       },
+       {
         "title": "Elon Musk says U.S. debt crisis is \"already here.\" Bitcoin miners feel the heat",
         "link": "https://www.thestreet.com/crypto/markets/elon-musk-says-u-s-debt-crisis-is-already-here-bitcoin-miners-feel-the-heat?.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2026-12-11T23:34:33+00:00",
         "lang": "en",
         "title_ko": "엘론 머스크는 미국 부채 위기가 \"이미 닥쳤다\"고 말했다. 비트코인 채굴자들은 열기를 느낀다"
-       },
-       {
-        "title": "As Cloudflare Teams Up With Nebius, Here’s How You Should Play NET Stock Now",
-        "link": "https://www.barchart.com/story/news/9249490/as-cloudflare-teams-up-with-nebius-heres-how-you-should-play-net-stock-now?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-11T20:37:55+00:00",
-        "lang": "en",
-        "title_ko": "Cloudflare가 Nebius와 협력함에 따라 지금 NET Stock을 플레이하는 방법은 다음과 같습니다."
        }
       ]
      },
@@ -5663,11 +5654,11 @@
       "change_pct": -6.48,
       "volume": 29324500,
       "reason": {
-       "title": "세일러의 비트코인 기계가 고장 난 걸까? 시장 폭락 속에 MSTR 주가 8% 급락",
-       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNm9TczlDeWNtODk5LVFwQW9LcWlCQ0F5N21oaWZ4SFJfdUU4U0QtMm5Gc1Z5UFJObVZTQ1FMaHJRTHV1QUxINUE4V2p2TW9mb2I2MjBXVE1oVEUwZXJZUlBPakxZVUozR21aT3hod2RtNnRTRFVjSlJpeU4wRWZKNnZjMDdKM0hqdlZpWW5oYk9Ed0hFR3U4dEJGOFc4T1dwc1JfTF80bzZSOG9XUGRBR1JaaUtMTU1WMk5mNmZYQ2RaWGpMN0JMMkFB?oc=5",
-       "source": "Bitcoin News",
-       "published": "2026-12-11T17:46:45+00:00",
-       "lang": "ko"
+       "title": "Strategy (NASDAQ:MSTR) Is Down About 8% as Bitcoin Retreats Toward 47,000: How Much Leverage Is Behind That Move?",
+       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONU1tU0RnMWRwQmJXNkozZ3dCTVZmcE1XaG42cy15cFBtYnZpWlpRLUVYdjlyRnI1NTU5SWhXT0hicDZBdkM0Q05HcnlNNEhLWFNvOGpkdWMwU1pZdG5rVmtkZG90M0ZVVmhQcHpURnZtaW5HUVF4UmFUODFZbnJKbXZLTU1URDJSOGlnNnVYakdqMUhIZE85ejl5Z1gwTVZ2QXlESHc1RnlidTJNTEo3blBOc1l4OGliTU5wdm1ybzFIa3gwYmsxbUs3dmJ3QmZMSnRuR1Z3U213U193?oc=5",
+       "source": "Kalkine",
+       "published": "2026-12-11T17:36:00+00:00",
+       "lang": "en"
       },
       "news": [
        {
@@ -5767,20 +5758,18 @@
       },
       "news": [
        {
-        "title": "2 Vanguard Index Funds to Buy Now to Beat the S&P 500 in 2027",
-        "link": "https://www.fool.com/investing/2026/12/12/2-vanguard-index-funds-to-buy-now-to-beat-the-sp-500-in-2027/?.tsrc=rss",
+        "title": "Jensen Huang takes drastic steps to repair Nvidia's reputation",
+        "link": "https://www.thestreet.com/investing/nvidia-ai-chip-ownership-plan-china-proposal-congress?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T11:38:01+00:00",
-        "lang": "en",
-        "title_ko": "2027년 S&P 500을 이기기 위해 지금 구매해야 할 뱅가드 인덱스 펀드 2개"
+        "published": "2026-12-12T14:33:00+00:00",
+        "lang": "en"
        },
        {
-        "title": "Alice Huang remained involved in Megaspeed after stepping down - Reuters",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/alice-huang-remained-involved-megaspeed-105411298.html?.tsrc=rss",
+        "title": "Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027",
+        "link": "https://www.fool.com/investing/2026/12/12/prediction-this-artificial-intelligence-ai-stock-will-beat-nvidia-and-amd-in-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T10:54:11+00:00",
-        "lang": "en",
-        "title_ko": "Alice Huang은 사임 후에도 Megaspeed에 계속 참여했습니다. - Reuters"
+        "published": "2026-12-12T14:26:01+00:00",
+        "lang": "en"
        }
       ]
      },
@@ -5800,20 +5789,18 @@
       },
       "news": [
        {
-        "title": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
-        "link": "https://www.fool.com/investing/2026/12/11/elon-musk-broke-his-silence-on-the-failed-tesla-spacex-merger-with-a-9-word-joke-shareholders-of-both-stocks-shouldn-t-laugh-it-off/?.tsrc=rss",
+        "title": "AI Agents Drive “5x the Amount of Bandwidth,” Says AT&T’s CEO. That’s AT&T’s Answer to Starlink",
+        "link": "https://www.tikr.com/blog/ai-agents-drive-5x-the-amount-of-bandwidth-says-atts-ceo-thats-atts-answer-to-starlink?ref=yahoofinance&tlnk=yf-261212-4fpq52hm&.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T03:35:02+00:00",
-        "lang": "en",
-        "title_ko": "Elon Musk는 9단어 농담으로 실패한 Tesla-SpaceX 합병에 대한 침묵을 깨뜨렸습니다. 두 주식의 주주들은 웃으면 안 된다."
+        "published": "2026-12-12T14:05:44+00:00",
+        "lang": "en"
        },
        {
-        "title": "How Could SpaceX (SPCX) Change Air Travel With Real Time Launch Data?",
-        "link": "https://finance.yahoo.com/technology/articles/could-spacex-spcx-change-air-031716052.html?.tsrc=rss",
+        "title": "OpenAI Could Be the Biggest IPO of 2027. Here's What the Anthropic and SpaceX IPOs Taught Me.",
+        "link": "https://www.fool.com/investing/2026/12/12/openai-could-be-the-biggest-ipo-of-2027-here-s-what-the-anthropic-and-spacex-ipos-taught-me/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T03:17:16+00:00",
-        "lang": "en",
-        "title_ko": "SpaceX(SPCX)가 실시간 발사 데이터로 항공 여행을 어떻게 바꿀 수 있습니까?"
+        "published": "2026-12-12T13:31:02+00:00",
+        "lang": "en"
        }
       ]
      },
@@ -5860,20 +5847,19 @@
       },
       "news": [
        {
+        "title": "Cathie Wood Sold Shopify and Bought This Beaten-Down Nuclear Stock",
+        "link": "https://247wallst.com/investing/2026/12/12/cathie-wood-sold-shopify-and-bought-this-beaten-down-nuclear-stock/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-12T14:03:38+00:00",
+        "lang": "en"
+       },
+       {
         "title": "Shopify Stock Just Rallied More Than 20% in Under 3 Weeks. History Says What Its Other Fast Rallies Led To.",
         "link": "https://www.fool.com/investing/2026/12/12/shopify-stock-just-rallied-more-than-20-in-under-3-weeks-history-says-what-its-other-fast-rallies-led-to/?.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2026-12-12T10:03:02+00:00",
         "lang": "en",
         "title_ko": "Shopify 주가는 3주 만에 20% 이상 상승했습니다. 역사는 다른 빠른 집회가 어떤 결과를 가져왔는지 말해줍니다."
-       },
-       {
-        "title": "Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-just-scored-major-021909517.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-12T02:19:09+00:00",
-        "lang": "en",
-        "title_ko": "Shopify(SHOP)는 이 쌍둥이 촉매제를 통해 큰 승리를 거두었습니다."
        }
       ]
      },
@@ -5887,32 +5873,31 @@
       "reason": null,
       "news": [
        {
+        "title": "Tesla’s Chip Fab Targets a First Test Chip “Around June.” Volume Production Still Waits for Late 2028",
+        "link": "https://www.tikr.com/blog/teslas-chip-fab-targets-a-first-test-chip-around-june-volume-production-still-waits-for-late-2028?ref=yahoofinance&tlnk=yf-261212-fr5q2c8j&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-12T12:05:35+00:00",
+        "lang": "en"
+       },
+       {
         "title": "Intel Stock Has Moved 7% or More in a Day 40 Times in 2026. Here's How Big a Position I Think Makes Sense.",
         "link": "https://www.fool.com/investing/2026/12/12/intel-stock-has-moved-7-or-more-in-a-day-40-times-in-2026-here-s-how-big-a-position-i-think-makes-sense/?.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2026-12-12T09:01:02+00:00",
         "lang": "en",
         "title_ko": "인텔 주식은 2026년에 하루에 40번 이상 7% 이상 움직였습니다. 제가 생각하기에 얼마나 큰 포지션이 합리적이라고 생각하는지입니다."
-       },
-       {
-        "title": "Intel (INTC) Stock Gets Fair Value Trim As Analysts Split On AI And PC Risks",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-stock-gets-fair-001546226.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-12T00:15:46+00:00",
-        "lang": "en",
-        "title_ko": "분석가들이 AI와 PC 위험을 분리함에 따라 Intel(INTC) 주식의 공정 가치가 조정되었습니다."
        }
       ]
      }
     ],
     "live": false,
-    "fetched_at": "2026-12-12T11:56:48+00:00"
+    "fetched_at": "2026-12-12T15:00:40+00:00"
    }
   },
   "sectors": {
    "status": "ok",
-   "attempted_at": "2026-12-12T11:56:32+00:00",
-   "last_success_at": "2026-12-12T11:56:32+00:00",
+   "attempted_at": "2026-12-12T15:00:24+00:00",
+   "last_success_at": "2026-12-12T15:00:24+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-11",
@@ -6027,101 +6012,88 @@
      }
     ],
     "live": false,
-    "fetched_at": "2026-12-12T11:56:48+00:00"
+    "fetched_at": "2026-12-12T15:00:40+00:00"
    }
   },
   "news": {
    "status": "ok",
-   "attempted_at": "2026-12-12T11:56:32+00:00",
-   "last_success_at": "2026-12-12T11:56:32+00:00",
+   "attempted_at": "2026-12-12T15:00:24+00:00",
+   "last_success_at": "2026-12-12T15:00:24+00:00",
    "error": null,
    "data": {
     "items": [
      {
-      "title": "2 Vanguard Index Funds to Buy Now to Beat the S&P 500 in 2027",
-      "link": "https://www.fool.com/investing/2026/12/12/2-vanguard-index-funds-to-buy-now-to-beat-the-sp-500-in-2027/?.tsrc=rss",
+      "title": "This Unstoppable Cybersecurity ETF Has Obliterated the S&P 500 in 2026, but Is It Still a Buy Heading Into 2027?",
+      "link": "https://www.fool.com/investing/2026/12/12/this-unstoppable-cybersecurity-etf-obliterated-s-and-p-500-in-2026-buy-heading-2027/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-12T11:38:01+00:00",
-      "lang": "en",
-      "title_ko": "2027년 S&P 500을 이기기 위해 지금 구매해야 할 뱅가드 인덱스 펀드 2개"
+      "published": "2026-12-12T14:26:01+00:00",
+      "lang": "en"
      },
      {
-      "title": "European stocks risk lagging U.S. equities in 2027 as AI trade recovers",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/european-stocks-risk-lagging-u-113403934.html?.tsrc=rss",
+      "title": "President Donald Trump's Tax Policy Lit a $7.5 Trillion Fire Under Wall Street, but an Unlikely Catalyst May Pull the Plug",
+      "link": "https://www.fool.com/investing/2026/12/12/donald-trump-tax-policy-lit-75-trillion-fire-under-wall-street-but-unlikely-catalyst-may-pull-the-plug/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-12T11:34:03+00:00",
-      "lang": "en",
-      "title_ko": "AI 거래가 회복되면서 2027년 유럽 주식은 미국 주식보다 뒤처질 위험이 있습니다."
+      "published": "2026-12-12T14:22:02+00:00",
+      "lang": "en"
      },
      {
-      "title": "3 High-Yield 'Dogs of the S&P 500' Paying Over 5% Entering 2027: Which Dividends Are Actually Safe?",
-      "link": "https://www.fool.com/investing/2026/12/12/3-high-yield-dogs-of-the-s-and-p-500-paying-over-5-entering-2027-which-dividends-are-actually-safe/?.tsrc=rss",
+      "title": "BofA says 4 of 10 bear market warning signs are flashing red: Chart of the Day",
+      "link": "https://finance.yahoo.com/markets/article/bofa-says-4-of-10-bear-market-warning-signs-are-flashing-red-chart-of-the-day-140000241.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-12T11:26:02+00:00",
-      "lang": "en",
-      "title_ko": "2027년에 5% 이상을 지불하는 고수익 'S&P 500의 개' 3개: 어떤 배당금이 실제로 안전한가요?"
+      "published": "2026-12-12T14:00:00+00:00",
+      "lang": "en"
      },
      {
-      "title": "The Warning Signs Flashing Red About America’s Unprecedented Bet on AI",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOejU0cTZidzZwQmswWnF6Mm5PV3NtenV2QmtVbzB3LVpyeXZDMmpFcVJzYlljeXBXWW9aT1o2M0hJYXNscnRUdnQ0TG5pa0twcHpBNnRvalJicGdLUWdJVG41bUo3MWpvZXhyX3NIdXJHZjlOaXVLYUFpakRNdHY2T3Q5YmZ0TG1vMGxFaEpJOGNOSWR4Y3JNZVpubUFfb2xlTG1IUWZXb29tamc?oc=5",
-      "source": "WSJ",
-      "published": "2026-12-12T11:19:43+00:00",
-      "lang": "en",
-      "title_ko": "AI에 대한 미국의 전례 없는 베팅에 대한 경고 신호가 빨간색으로 깜박입니다."
-     },
-     {
-      "title": "Should You Buy Mastercard Stock With $10,000 in December?",
-      "link": "https://www.fool.com/investing/2026/12/12/should-you-buy-mastercard-stock-with-usd10-000-in-december/?.tsrc=rss",
+      "title": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
+      "link": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-12T11:18:01+00:00",
-      "lang": "en",
-      "title_ko": "12월에 마스터카드 주식을 10,000달러로 매수해야 할까요?"
+      "published": "2026-12-12T13:44:20+00:00",
+      "lang": "en"
      },
      {
-      "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-12T08:59:46+00:00",
-      "lang": "en",
-      "title_ko": "OpenAI, Anthropic과 보조를 맞추기 위해 GPT-6.3 Astra 공개"
-     },
-     {
-      "title": "Trump orders accelerated effort to use AI to protect against cyberattacks",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWWFxY3FCZ0otTkx6SThpV1huc1g1Y0xQQWphb3NSWndQZFNEY08tbERIZlIxRFgyUWJoOEJoLXBmV05nNDJpd0NGLUUwVjNyWmtUYTRDV2VMUm9rM2cxc2ZvdWJfZ1R5b3E1SDRrTTA3NF9MYmZUNl95RGJja1N5ZUJxRWVHTEJZTGFXTG41S3lfRnFjNnhkSXpuNXRIRmdWQjJKVUN4aDV5NDRtX1pHVGg4d2t0dw?oc=5",
-      "source": "The Washington Post",
-      "published": "2026-12-12T07:05:00+00:00",
-      "lang": "en",
-      "title_ko": "트럼프, 사이버 공격으로부터 보호하기 위해 AI 활용 가속화 노력 명령"
-     },
-     {
-      "title": "뉴욕증시 11일 마감, 나스닥 1.09% 반등…다우는 4만 8,993.88",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NdlNFbmxUU1R5N0xTS1QwWFpEN0ZJV3lsWmhjUHBJNUp4Ym5xY2IxMl8wRFB5OWdDMFF6NWRCaFFXUnlHdFVkdm9mWHEzQmJjYjdac29WTVA3QlRlak1OcmRVZUZndw?oc=5",
-      "source": "제민일보",
-      "published": "2026-12-12T06:28:48+00:00",
-      "lang": "ko"
+      "title": "16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTEhHYWVuUEVxYnZTX3VTNmxnTFNxcjFGNkVNNmZrb1RtOEFVanVjTk14ZWRjc040OU5iSjl6Uy1VUldHLVRSeDhMN0Y3Q0FvYTM2RkFyajdfSlYtSU9VMzNhWDlYWExoZnAwRzZBWnkzeUZNdjNkdWg5bHRpVkZ3azN3SzDSAYoBQVVfeXFMT1lYY0tvM2JxVVlZWlFvbGJmdVotVmJPemRUQXRiNnlpd2tacVhLeGN6S3pveF9EUTh5T0kxSUU0dTBZUFFXUFdYZ2tFd2FoNTBPcXB4WmNrU1RYekc1OGhSeTBHam1QS0VkeXdJRl9WOGgybEtrT2hhOGNXQ0VZYTg0ZVlDOC1VaG5n?oc=5",
+      "source": "CNBC",
+      "published": "2026-12-12T13:00:01+00:00",
+      "lang": "en"
      },
      {
       "title": "[뉴스프레소] 뉴욕증시 3% 급락… 엔스케일 자금조달 지연, 결국 터질 게 터졌다?",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4Rl9qUGh3RTQtblNMMHdTNjF3cTJaSHdlRUpHc1Y3SXp2eVlWSHlmcGxDRHlYem9IZUpuRFRjeDBrdHVpY0pVakJtcURqMEVWNjNSYWVjUmtrRVMxVDBNdFAwVFowRVhU0gFuQVVfeXFMTldhWElhR1E3b2FhYTBwdWRQblAwUGV6bms5T0RyYVk4RXBWYzU1Vm1CQWo2ZjdlS1FNWkhBZl9wWTFncG9OX2EtaF9GR3BiVFBjUzU0WHJSM2Ftc3VpXzBzazBwQkFhN2lwdGUxMGc?oc=5",
       "source": "머니투데이",
-      "published": "2026-12-12T05:00:25+00:00",
+      "published": "2026-12-12T12:49:31+00:00",
       "lang": "ko"
      },
      {
-      "title": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSkc1cTNBWWo5aHk5U2g1Z2pmVGhVWXppRjJFczJXNVRBNVc3d2tUSTBkaGFXQ2hkeDk4T2lpTklyTm1tTzdkQ295NHd6dDNHTjNBR2pHUWFrMU5PdjhhN1NfdEJ4QVlocU9KaTBSV0JVbEdJdTNVVzVBWDd1ZEc2YU1ERExpYWwwRjhDbFFGZ2xsWmRaTm1LWU5CM1BVTGs?oc=5",
-      "source": "WSJ",
-      "published": "2026-12-12T04:39:00+00:00",
-      "lang": "en",
-      "title_ko": "SoftBank는 가능한 Alice Huang Link를 통해 데이터 센터 스타트업을 매각했습니다."
+      "title": "'엔스케일 쇼크' 나스닥 3%↓, 엔비디아 5%대 급락[뉴욕마감]",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vLXNpVzFaa2lJVWQ2V3RnWElwU2F1WEhxc1VxRUxNb2ZXdGxkUzNubEtaZjRqU2M3alltUTNqdzZHNTV6bFhPbGdMQ1pQZ2RPSlh0TTJqUkZWeXVHMFU4NnNLYTNET3Ny0gFuQVVfeXFMTVBmQ1QySzRiZDVoZjhDTDJYN0hKSXhXLWFpTkZTcGhJM0xUckxCd0FyT2UzdUdHa1JNdjJuY2ltNV9PeHJWSE56Sk5ucUE4ZDlNZTlYQTc0WlRoY0V3dVdWblozRXZlLXNxS2I1eHc?oc=5",
+      "source": "머니투데이",
+      "published": "2026-12-12T12:49:22+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "Why the largest used car auction in the U.S. isn't worried about Carvana",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mQlBKMFp1ZldQOWxSVjh3eWdENEZEejdjczh1NkhJMGRWZVZNc2pDdXlYS0lWMXBLN2hIUGFYMEl3MTJEajVqMm1GSVhmZUEyWWxILTFiakxaTmN4T1pRVVhFYlhMZ0pMN0VLMTJUTE9CdnRDcHFkRWh30gF_QVVfeXFMTlRiRXhqUnNDNWV2RldBS3F2WnkwejJmRi1kQXR5bzBzRGxnNGt6V3ZLZHE4LWFxRWpSNDlyYVd1Y09pZEowdF9haGhRRDF2Sml1WTVrTlFJYlNQVGF4WFpkRGJ2dVo2S1k4RjZjTldlU1ZxbUtqUFJrd19xZDhIUQ?oc=5",
+      "source": "CNBC",
+      "published": "2026-12-12T12:00:01+00:00",
+      "lang": "en"
+     },
+     {
+      "title": "‘Run for the hills’: New York City braces for another year of SantaCon",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5BSTR3V0JrSjNBNm9tMzd6NjFnUmFTVWpyWmMxcHoxbVBScktqakFUZ1RDYmZwTU5icGplRmZYNzRVQVdwVmo1eFl3akw3NkcwakpyWmdLd3pUV3Rza1AwZkhRT0JHbjBZRHgxUENmWFVFb2dtSWEtMnp3?oc=5",
+      "source": "The Guardian",
+      "published": "2026-12-12T12:00:00+00:00",
+      "lang": "en"
+     },
+     {
+      "title": "AI-fueled chaos marches into everyday life",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2R0UxczczajNLT0tEZlFQNXRQMkNHNWZINEJLV3FtdjJYQVpYLVhRaDJldFZnQ083S1A0bmxhWVN5cXVnRnkxNmxlSXNIcDh2UjZMdXhtSk5abi1kS2JZMzFDLUNQUnZXUGlB?oc=5",
+      "source": "Axios",
+      "published": "2026-12-12T11:31:23+00:00",
+      "lang": "en"
      }
     ],
     "keywords": [
-     {
-      "word": "trump",
-      "count": 10,
-      "ko": "트럼프"
-     },
      {
       "word": "huang",
       "count": 9,
@@ -6129,18 +6101,18 @@
      },
      {
       "word": "nvidia",
-      "count": 9,
+      "count": 8,
       "ko": "엔비디아"
      },
      {
-      "word": "fed",
-      "count": 6,
-      "ko": "연준"
+      "word": "s&p",
+      "count": 8,
+      "ko": "S&P"
      },
      {
-      "word": "million",
-      "count": 6,
-      "ko": "백만달러"
+      "word": "trump",
+      "count": 8,
+      "ko": "트럼프"
      },
      {
       "word": "anthropic",
@@ -6153,9 +6125,14 @@
       "ko": "CEO"
      },
      {
-      "word": "chinese",
+      "word": "data",
       "count": 5,
-      "ko": null
+      "ko": "데이터/지표"
+     },
+     {
+      "word": "fed",
+      "count": 5,
+      "ko": "연준"
      },
      {
       "word": "jensen",
@@ -6163,43 +6140,43 @@
       "ko": null
      },
      {
-      "word": "rate",
-      "count": 5,
-      "ko": "금리"
+      "word": "bear",
+      "count": 4,
+      "ko": null
+     },
+     {
+      "word": "buy",
+      "count": 4,
+      "ko": "매수"
+     },
+     {
+      "word": "china",
+      "count": 4,
+      "ko": "중국"
+     },
+     {
+      "word": "chinese",
+      "count": 4,
+      "ko": null
+     },
+     {
+      "word": "million",
+      "count": 4,
+      "ko": "백만달러"
      },
      {
       "word": "oil",
       "count": 4,
       "ko": "유가"
-     },
-     {
-      "word": "push",
-      "count": 4,
-      "ko": null
-     },
-     {
-      "word": "s&p",
-      "count": 4,
-      "ko": "S&P"
-     },
-     {
-      "word": "accounts",
-      "count": 3,
-      "ko": null
-     },
-     {
-      "word": "almost",
-      "count": 3,
-      "ko": null
      }
     ],
-    "keyword_base_count": 114
+    "keyword_base_count": 117
    }
   },
   "calendar": {
    "status": "ok",
-   "attempted_at": "2026-12-12T11:56:32+00:00",
-   "last_success_at": "2026-12-12T11:56:32+00:00",
+   "attempted_at": "2026-12-12T15:00:24+00:00",
+   "last_success_at": "2026-12-12T15:00:24+00:00",
    "error": null,
    "data": {
     "today_et": "2026-12-12",

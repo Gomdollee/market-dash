@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-13T09:45:22+00:00",
+ "generated_at": "2026-12-13T13:45:24+00:00",
  "sections": {
   "fx": {
    "status": "ok",
-   "attempted_at": "2026-12-13T09:45:22+00:00",
-   "last_success_at": "2026-12-13T09:45:22+00:00",
+   "attempted_at": "2026-12-13T13:45:24+00:00",
+   "last_success_at": "2026-12-13T13:45:24+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-13",
@@ -21,8 +21,8 @@
   },
   "nasdaq": {
    "status": "ok",
-   "attempted_at": "2026-12-13T09:45:22+00:00",
-   "last_success_at": "2026-12-13T09:45:22+00:00",
+   "attempted_at": "2026-12-13T13:45:24+00:00",
+   "last_success_at": "2026-12-13T13:45:24+00:00",
    "error": null,
    "data": {
     "name": "나스닥 종합",
@@ -1722,13 +1722,13 @@
      "summary": "원화로 투자했다면 나스닥 지수는 +1.76%예요 (달러 기준 +1.09% + 환율 +0.67% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-13T09:45:39+00:00"
+    "fetched_at": "2026-12-13T13:45:41+00:00"
    }
   },
   "sp500": {
    "status": "ok",
-   "attempted_at": "2026-12-13T09:45:22+00:00",
-   "last_success_at": "2026-12-13T09:45:22+00:00",
+   "attempted_at": "2026-12-13T13:45:24+00:00",
+   "last_success_at": "2026-12-13T13:45:24+00:00",
    "error": null,
    "data": {
     "name": "S&P 500",
@@ -3276,13 +3276,13 @@
      "summary": "원화로 투자했다면 S&P 500 지수는 +0.95%예요 (달러 기준 +0.28% + 환율 +0.67% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-13T09:45:39+00:00"
+    "fetched_at": "2026-12-13T13:45:41+00:00"
    }
   },
   "gold": {
    "status": "ok",
-   "attempted_at": "2026-12-13T09:45:22+00:00",
-   "last_success_at": "2026-12-13T09:45:22+00:00",
+   "attempted_at": "2026-12-13T13:45:24+00:00",
+   "last_success_at": "2026-12-13T13:45:24+00:00",
    "error": null,
    "data": {
     "name": "국제 금값",
@@ -4717,13 +4717,13 @@
      "summary": "원화로 투자했다면 금 값은 +0.61%예요 (달러 기준 -0.06% + 환율 +0.67% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-13T09:45:39+00:00"
+    "fetched_at": "2026-12-13T13:45:41+00:00"
    }
   },
   "fear_greed": {
    "status": "ok",
-   "attempted_at": "2026-12-13T09:45:22+00:00",
-   "last_success_at": "2026-12-13T09:45:22+00:00",
+   "attempted_at": "2026-12-13T13:45:24+00:00",
+   "last_success_at": "2026-12-13T13:45:24+00:00",
    "error": null,
    "data": {
     "score": 24.46,
@@ -5126,8 +5126,8 @@
   },
   "vix": {
    "status": "ok",
-   "attempted_at": "2026-12-13T09:45:22+00:00",
-   "last_success_at": "2026-12-13T09:45:22+00:00",
+   "attempted_at": "2026-12-13T13:45:24+00:00",
+   "last_success_at": "2026-12-13T13:45:24+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-11",
@@ -5414,13 +5414,13 @@
      ]
     ],
     "live": false,
-    "fetched_at": "2026-12-13T09:45:39+00:00"
+    "fetched_at": "2026-12-13T13:45:41+00:00"
    }
   },
   "movers": {
    "status": "ok",
-   "attempted_at": "2026-12-13T09:45:22+00:00",
-   "last_success_at": "2026-12-13T09:45:22+00:00",
+   "attempted_at": "2026-12-13T13:45:24+00:00",
+   "last_success_at": "2026-12-13T13:45:24+00:00",
    "error": null,
    "data": {
     "universe": "나스닥-100",
@@ -5474,17 +5474,17 @@
       },
       "news": [
        {
+        "title": "Nvidia “Has Its Problems Right Now. Broadcom Does Not,” per Stephanie Link. Is It Time to Switch?",
+        "link": "https://www.tikr.com/blog/nvidia-has-its-problems-right-now-broadcom-does-not-per-stephanie-link-is-it-time-to-switch?ref=yahoofinance&tlnk=yf-261213-fgv55hrq&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-13T09:50:36+00:00",
+        "lang": "en"
+       },
+       {
         "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks",
         "link": "https://stocktwits.com/news-articles/markets/equity/nvda-amd-avgo-stocks-in-focus-us-closes-3-china-ai-chip-loopholes/cN5tKjAR9zM?.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2026-12-13T08:30:50+00:00",
-        "lang": "en"
-       },
-       {
-        "title": "“For Every Nvidia, You Have a Broadcom,” per Stephanie Link. Broadcom Holders Get the Steadier Half of AI",
-        "link": "https://www.tikr.com/blog/for-every-nvidia-you-have-a-broadcom-per-stephanie-link-broadcom-holders-get-the-steadier-half-of-ai?ref=yahoofinance&tlnk=yf-261213-xqmxwv6m&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-13T07:52:02+00:00",
         "lang": "en"
        }
       ]
@@ -5524,25 +5524,25 @@
       "change_pct": 6.62,
       "volume": 43327400,
       "reason": {
-       "title": "[뉴욕 특징주]마이크론, 피지컬 AI용 D램 승부수…LPDDR6 샘플 출하에 6.6% 급등",
-       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NVFYtQXVJMGUyYmtmekh1cDJHWkVtaEZBSGdiVTRyTW9VVFBlZzl0aVpES1pFd2QtOHB0V1AzTXg4M191M0JyZ3NNNmR1QUx1SjBDLVNQMTFVdkVORzZZdkQwZjNSN09RcFE?oc=5",
-       "source": "https://www.moneystorm.kr/",
-       "published": "2026-12-11T23:41:40+00:00",
+       "title": "[美증시 특징주] 마이크론 6% 급등…브로드컴 훈풍+자사주 매입 기대감",
+       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tOU5sZTBpakdVSUZ6aHN6V0RRWko0YUttaXQzWEFKVlhuMlNicVFodEpEdzdDU1ZKWlBLN3hKNDB3YjhXUnZxZ0dPb0I0RkJpbWRnUdIBWEFVX3lxTFBWeldSNTQ4bkdsYnZFTFhJd3FBSFNnNWRyMDdJYlUtcG9xWUZiX0F0NHh3aTQxRkdQak8zY2FaZDliTEdxN21Pb01EaDBnOEtQbklaVW5kalg?oc=5",
+       "source": "미디어펜",
+       "published": "2026-12-11T22:08:21+00:00",
        "lang": "ko"
       },
       "news": [
        {
-        "title": "5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled",
-        "link": "https://finance.yahoo.com/technology/ai/articles/5-big-analyst-ai-moves-093002603.html?.tsrc=rss",
+        "title": "Dow Jones Futures Due For Damaged Market With Oracle, Micron Earnings Ahead",
+        "link": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-due-for.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-13T09:30:02+00:00",
+        "published": "2026-12-13T13:32:04+00:00",
         "lang": "en"
        },
        {
-        "title": "Will Micron Be the Next Memory Stock to Split Its Shares?",
-        "link": "https://www.fool.com/investing/2026/12/12/will-micron-be-the-next-memory-stock-to-split-its-shares/?.tsrc=rss",
+        "title": "Lead Times for HBM Are “Lengthening, Not Shortening”, per Stephanie Aliaga. Bernstein’s Memory Peak Call Ignores That",
+        "link": "https://www.tikr.com/blog/lead-times-for-hbm-are-lengthening-not-shortening-per-stephanie-aliaga-bernsteins-memory-peak-call-ignores-that?ref=yahoofinance&tlnk=yf-261213-6c47f66v&.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-13T00:28:02+00:00",
+        "published": "2026-12-13T13:08:04+00:00",
         "lang": "en"
        }
       ]
@@ -5563,17 +5563,17 @@
       },
       "news": [
        {
-        "title": "AI Capex Is “Running Into a Lot of Its Own Frications,” per a CNBC Guest. Nvidia Sells Into It",
-        "link": "https://www.tikr.com/blog/ai-capex-is-running-into-a-lot-of-its-own-frications-per-a-cnbc-guest-nvidia-sells-into-it?ref=yahoofinance&tlnk=yf-261213-f77rrh8m&.tsrc=rss",
+        "title": "Dow Jones Futures Due For Damaged Market With Oracle, Micron Earnings Ahead",
+        "link": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-due-for.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-13T08:36:04+00:00",
+        "published": "2026-12-13T13:32:04+00:00",
         "lang": "en"
        },
        {
-        "title": "There “Wasn’t Supposed to Be Any Interest Rate Sensitivity” to AI Spending. A Fed Hike Could Say Otherwise for Microsoft",
-        "link": "https://www.tikr.com/blog/there-wasnt-supposed-to-be-any-interest-rate-sensitivity-to-ai-spending-a-fed-hike-could-say-otherwise-for-microsoft?ref=yahoofinance&tlnk=yf-261212-qq96m8rx&.tsrc=rss",
+        "title": "Prediction: Meta Stock Could Have More Room to Run Despite Its Recent Rally",
+        "link": "https://247wallst.com/investing/2026/12/13/prediction-meta-stock-could-have-more-room-to-run-despite-its-recent-rally/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T15:21:19+00:00",
+        "published": "2026-12-13T12:47:49+00:00",
         "lang": "en"
        }
       ]
@@ -5596,17 +5596,17 @@
       },
       "news": [
        {
-        "title": "Oracle Could Be “a Contagion for the Rest” of AI if Funding Tightens, per a Market Analyst. CoreWeave Is Next",
-        "link": "https://www.tikr.com/blog/oracle-could-be-a-contagion-for-the-rest-of-ai-if-funding-tightens-per-a-market-analyst-coreweave-is-next?ref=yahoofinance&tlnk=yf-261212-gqgg4mjx&.tsrc=rss",
+        "title": "Opinion: AI Business Will “Move to the Bigger Companies,” per Alex Kantrowitz. Amazon, Alphabet and Microsoft Take the Spoils",
+        "link": "https://www.tikr.com/blog/opinion-ai-business-will-move-to-the-bigger-companies-per-alex-kantrowitz-amazon-alphabet-and-microsoft-take-the-spoils?ref=yahoofinance&tlnk=yf-261213-mrj2jc2j&.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-13T00:35:30+00:00",
+        "published": "2026-12-13T13:21:04+00:00",
         "lang": "en"
        },
        {
-        "title": "CoreWeave Stock: Bears Are Focused on Funding. Bulls See Something Bigger.",
-        "link": "https://www.barchart.com/story/news/9257366/coreweave-stock-bears-are-focused-on-funding-bulls-see-something-bigger?.tsrc=rss",
+        "title": "Nvidia Looks “a Little Bit Less Generous” With Financial Support, per a Closing Bell Guest. CoreWeave Feels It First",
+        "link": "https://www.tikr.com/blog/nvidia-looks-a-little-bit-less-generous-with-financial-support-per-a-closing-bell-guest-coreweave-feels-it-first?ref=yahoofinance&tlnk=yf-261213-gf3jjc29&.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T16:30:02+00:00",
+        "published": "2026-12-13T11:33:01+00:00",
         "lang": "en"
        }
       ]
@@ -5619,26 +5619,25 @@
       "change_pct": -6.58,
       "volume": 25072300,
       "reason": {
-       "title": "Nebius Group (NASDAQ:NBIS) Stock Falls 6.6% - Time to Sell?",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjFFZkNFcEx3cDljQXdKV0ZjZHFDX0tyaGtDMFdVVHgxZS01NVZHN3J5WWQ4QW1RbmhPZ1NtMHBGczVTSUNrejIzVVlVdjNKU1Z2UWJjRWFGOWVMRnN2czh3VXJVWHljR1VOZjhvWUxCdUNFc2IwdDU3VmxsUXY5QlRseThrQVN2bjdUZjJCSHZtMkVieHNCVGFxenRjeFZpdWRZMHM2VmVPVDlBUkpJOG9R?oc=5",
-       "source": "MarketBeat",
-       "published": "2026-12-11T22:23:53+00:00",
-       "lang": "en",
-       "title_ko": "Nebius Group (NASDAQ:NBIS) 주가 6.6% 하락 - 매도 시점?"
+       "title": "네비우스, 개장 초 4.77% 하락…브로드컴은 5.16% 상승",
+       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lZVladzlWQkZZRkh1Z1lSZUM0M0YwNUZMeUJnUkRySldKaUVGeTZIei02NDhEQ0ljVHdTQmJxcV9iaHgxeUUxUXVvNlUyQlNjeFRnUFRYdjQ3M0XSAVtBVV95cUxOZWVZWnc5VkJGWUZIdWdZUmVDNDNGMDVGTHlCZ1JEckpXSmlFRnk2SHotNjQ4RENJY1R3U0JicXFfYmh4MXlFMVF1bzZVMkJTY3hUZ1BUWHY0NzNF?oc=5",
+       "source": "토큰포스트",
+       "published": "2026-12-11T03:16:21+00:00",
+       "lang": "ko"
       },
       "news": [
+       {
+        "title": "“SpaceX Is Fully Financed, the Goog Is Fully Financed,” Says Chamath Palihapitiya. The Neoclouds Aren’t",
+        "link": "https://www.tikr.com/blog/spacex-is-fully-financed-the-goog-is-fully-financed-says-chamath-palihapitiya-the-neoclouds-arent?ref=yahoofinance&tlnk=yf-261213-q4mrhmw6&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-13T13:07:11+00:00",
+        "lang": "en"
+       },
        {
         "title": "“No More Jensen Put” for AI. Put Differently: Neoclouds Just Lost Their Safety Net",
         "link": "https://www.tikr.com/blog/no-more-jensen-put-for-ai-put-differently-neoclouds-just-lost-their-safety-net?ref=yahoofinance&tlnk=yf-261212-7qxq6733&.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2026-12-12T20:36:19+00:00",
-        "lang": "en"
-       },
-       {
-        "title": "Nebius Is Down 4% in a Year Despite 571% Revenue Growth. Is It Really “a Hyperscaler Model”?",
-        "link": "https://www.tikr.com/blog/nebius-is-down-4-in-a-year-despite-571-revenue-growth-is-it-really-a-hyperscaler-model?ref=yahoofinance&tlnk=yf-261212-x24vc85w&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-12T16:06:42+00:00",
         "lang": "en"
        }
       ]
@@ -5748,17 +5747,17 @@
       "reason": null,
       "news": [
        {
-        "title": "AI Capex Is “Running Into a Lot of Its Own Frications,” per a CNBC Guest. Nvidia Sells Into It",
-        "link": "https://www.tikr.com/blog/ai-capex-is-running-into-a-lot-of-its-own-frications-per-a-cnbc-guest-nvidia-sells-into-it?ref=yahoofinance&tlnk=yf-261213-f77rrh8m&.tsrc=rss",
+        "title": "Warren Buffett's Final Scorecard: $1,000 Became $61 Million",
+        "link": "https://www.fool.com/investing/2026/12/13/warren-buffett-final-scorecard-usd1000-became-usd61-million/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-13T08:36:04+00:00",
+        "published": "2026-12-13T13:13:01+00:00",
         "lang": "en"
        },
        {
-        "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks",
-        "link": "https://stocktwits.com/news-articles/markets/equity/nvda-amd-avgo-stocks-in-focus-us-closes-3-china-ai-chip-loopholes/cN5tKjAR9zM?.tsrc=rss",
+        "title": "Opinion: Chips Will “Beat the S&P 500” Over Any 2 to 5 Years, per Adam Parker. Time to Buy Nvidia?",
+        "link": "https://www.tikr.com/blog/opinion-chips-will-beat-the-sp-500-over-any-2-to-5-years-per-adam-parker-time-to-buy-nvidia?ref=yahoofinance&tlnk=yf-261213-98c2xgwj&.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-13T08:30:50+00:00",
+        "published": "2026-12-13T13:06:08+00:00",
         "lang": "en"
        }
       ]
@@ -5779,17 +5778,17 @@
       },
       "news": [
        {
-        "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027?",
-        "link": "https://www.fool.com/investing/2026/12/13/spacex-anthropic-or-nvidia-which-is-the-best-artificial-intelligence-ai-stock-to-buy-for-2027/?.tsrc=rss",
+        "title": "“SpaceX Is Fully Financed, the Goog Is Fully Financed,” Says Chamath Palihapitiya. The Neoclouds Aren’t",
+        "link": "https://www.tikr.com/blog/spacex-is-fully-financed-the-goog-is-fully-financed-says-chamath-palihapitiya-the-neoclouds-arent?ref=yahoofinance&tlnk=yf-261213-q4mrhmw6&.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-13T07:47:01+00:00",
+        "published": "2026-12-13T13:07:11+00:00",
         "lang": "en"
        },
        {
-        "title": "Daily Mail owner takes stakes in TikTok and SpaceX",
-        "link": "https://uk.finance.yahoo.com/news/daily-mail-owner-takes-stakes-070000064.html?.tsrc=rss",
+        "title": "The FCC Just Approved 1 Million SpaceX AI Satellites. Here's What It Means for Rocket Lab and AST SpaceMobile.",
+        "link": "https://www.fool.com/investing/2026/12/13/the-fcc-just-approved-1-million-spacex-ai-satellites-heres-what-it-means-for-rocket-lab-and-ast-spacemobile/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-13T07:00:00+00:00",
+        "published": "2026-12-13T12:43:02+00:00",
         "lang": "en"
        }
       ]
@@ -5810,17 +5809,17 @@
       },
       "news": [
        {
-        "title": "Sandisk (SNDK) Stock Sees Modest Fair Value Cut As Analysts Debate AI Demand",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-stock-sees-modest-080757355.html?.tsrc=rss",
+        "title": "Sandisk Is “Building Some Inventory” for Data Center SSDs, Says Its CFO. Is That a Warning or a Head Start?",
+        "link": "https://www.tikr.com/blog/sandisk-is-building-some-inventory-for-data-center-ssds-says-its-cfo-is-that-a-warning-or-a-head-start?ref=yahoofinance&tlnk=yf-261213-5qmx6238&.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-13T08:07:57+00:00",
+        "published": "2026-12-13T12:52:26+00:00",
         "lang": "en"
        },
        {
-        "title": "Sandisk Sees Strong AI Data Center Demand as Consumer Market Softens",
-        "link": "https://www.marketbeat.com/instant-alerts/event-sandisk-sees-strong-ai-data-center-demand-as-consumer-market-softens-2026-12-12/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "title": "SLC NAND “Could Start to Drive Maybe Tens of Exabytes” of Demand, Says Sandisk’s CEO. Flash Supply Could Get Tighter",
+        "link": "https://www.tikr.com/blog/slc-nand-could-start-to-drive-maybe-tens-of-exabytes-of-demand-says-sandisks-ceo-flash-supply-could-get-tighter?ref=yahoofinance&tlnk=yf-261213-pm6m3xj2&.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T21:12:07+00:00",
+        "published": "2026-12-13T12:06:38+00:00",
         "lang": "en"
        }
       ]
@@ -5889,13 +5888,13 @@
      }
     ],
     "live": false,
-    "fetched_at": "2026-12-13T09:45:39+00:00"
+    "fetched_at": "2026-12-13T13:45:41+00:00"
    }
   },
   "sectors": {
    "status": "ok",
-   "attempted_at": "2026-12-13T09:45:22+00:00",
-   "last_success_at": "2026-12-13T09:45:22+00:00",
+   "attempted_at": "2026-12-13T13:45:24+00:00",
+   "last_success_at": "2026-12-13T13:45:24+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-11",
@@ -6010,102 +6009,117 @@
      }
     ],
     "live": false,
-    "fetched_at": "2026-12-13T09:45:39+00:00"
+    "fetched_at": "2026-12-13T13:45:41+00:00"
    }
   },
   "news": {
    "status": "ok",
-   "attempted_at": "2026-12-13T09:45:22+00:00",
-   "last_success_at": "2026-12-13T09:45:22+00:00",
+   "attempted_at": "2026-12-13T13:45:24+00:00",
+   "last_success_at": "2026-12-13T13:45:24+00:00",
    "error": null,
    "data": {
     "items": [
      {
-      "title": "Are Chinese Stocks a Bargain or a Value Trap? January Brings Two Tests",
-      "link": "https://beincrypto.com/china-record-stock-gap-standing-still/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "title": "Dow Jones Futures Due For Damaged Market With Oracle, Micron Earnings Ahead",
+      "link": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-due-for.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-13T09:38:35+00:00",
+      "published": "2026-12-13T13:32:04+00:00",
       "lang": "en"
      },
      {
-      "title": "Democrats Will Officially Retake the House and Senate in 3 Weeks: History Says This Is a Worst-Case Scenario for Wall Street, but This Isn't the Full Story",
-      "link": "https://www.fool.com/investing/2026/12/13/democrats-officially-retake-house-and-senate-in-3-weeks-history-says-worst-case-scenario-for-wall-street-but-isnt-full-story/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-13T09:22:02+00:00",
+      "title": "After SpaceX-Tesla Merger Talks Fail, Musk’s Biggest Fans Are Feeling Betrayed",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR0ZSWVJhdzk1bk5tZ1hzcTJyMmoyRTNRQndxdk9zdWI5UHNlVWlUYm5TWG4yNFI0cDhkaHVxMS1vcnBnX21FaWR5TUJvTWNqcU04XzhQYjRQSW55a0cxM3B1VEU4NFAtOW5Yd3V4Q3EyV1A4UzNxTW1SVGFQLUcwcXFHZW9BLUZnNjFn?oc=5",
+      "source": "WSJ",
+      "published": "2026-12-13T13:31:53+00:00",
       "lang": "en"
      },
      {
-      "title": "메타 주가 일주일 새 9.9% 급등…S&P500 하락장 뚫고 코인베이스도 강세",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiWmY5V2xmZkdVM0h5YjZBd002T1ZCMVRmTHNmLUNQUm9SRW9DdDh5S1o5Y1BCamNVRUVBRE9zSUkwUjJfVzV2OHd1aE5iaHh0NEJGMG96dHdYZEpKWkQ2emNuXzg2ODA?oc=5",
-      "source": "제민일보",
-      "published": "2026-12-13T09:09:00+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "“반도체 아니에요”…요즘 월가가 찜한 ‘개밥’, 실적발표 후 28% 폭등 [매일뉴욕]",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44UjJCcmU0VkRWbFh5ckhIZjg5U21CaXFYdkEtNDBSVjBrWXk4NnhMOWVHZTA3QWhrQmJyMmcxb1k4MW5TejVMY0xBd2ExX0JfVmc?oc=5",
-      "source": "매일경제",
-      "published": "2026-12-13T08:27:56+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "Wall Street Sees the S&P 500 Near 8,600 by the End of 2027. Earnings Have to Do the Heavy Lifting.",
-      "link": "https://www.fool.com/investing/2026/12/13/wall-street-sees-the-s-and-p-500-near-8600-by-the-end-of-2027-earnings-have-to-do-the-heavy-lifting/?.tsrc=rss",
+      "title": "I'm Not Worried About the Nasdaq Sell-Off. Here's the Stock With a 22-Year Dividend Streak I'd Buy Instead.",
+      "link": "https://www.fool.com/investing/2026/12/13/im-not-worried-about-the-nasdaq-sell-off-heres-the-stock-with-a-22-year-dividend-streak-i-buy-instead/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-13T08:20:02+00:00",
+      "published": "2026-12-13T13:27:01+00:00",
       "lang": "en"
      },
      {
-      "title": "뉴욕증시 조정 속 주목받는 5개 종목…에어비앤비·GE·래티스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GeDA1UHY0WURzVkJFdTlUckFkUEhMMFV6UFc1aUxDZWstOGp6SVRNR2ZUN21fc3ZMQUhOSlRPM2MwTkJqN2NpeTYzRGZtZmlFc3B1QUFhYWFtYi1IWWgtMVlMRlRoQU1xZGRMQ0RtaELSAXRBVV95cUxOYk9zOUtkNEdjWjVRb05DRk44eWplNnhQRl8yS1dFdkdTNy1UNGZ6NXZ3UzlSd2FFWldSa09xX2dkc0JCQU50bU12dm5OVDVGRFZPb19nOW1BN2IyVlRneWR0N2lNRldZWm9INlQ0cUxuLXZhUA?oc=5",
-      "source": "더페어",
-      "published": "2026-12-13T08:01:34+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "Is the S&P 500 Heading Into a Bear Market? Bank of America's 10-Point Checklist Weighs In",
-      "link": "https://beincrypto.com/bofa-bear-market-warning-signs-flashing/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "title": "Opinion: AI Business Will “Move to the Bigger Companies,” per Alex Kantrowitz. Amazon, Alphabet and Microsoft Take the Spoils",
+      "link": "https://www.tikr.com/blog/opinion-ai-business-will-move-to-the-bigger-companies-per-alex-kantrowitz-amazon-alphabet-and-microsoft-take-the-spoils?ref=yahoofinance&tlnk=yf-261213-mrj2jc2j&.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-13T08:00:00+00:00",
+      "published": "2026-12-13T13:21:04+00:00",
       "lang": "en"
      },
      {
-      "title": "[주간증시전망] 또다시 '5천피' 방어전···저가 매수세·마이크론 실적 '관건'",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04UHlQc3ptdC1xYXVCRjhYMUFsZ0hoSFBnZDBFT3l4NDF3Nkw1eWFSNUNHYUtUV2c1dWluYm1uZjMxVHh5SGM2REZ6NUljRTVMVHotbDlLd3VpSnAwMnFsblFaUEE4X0Vub0E?oc=5",
-      "source": "서울파이낸스",
-      "published": "2026-12-13T08:00:00+00:00",
+      "title": "Anthropic's Latest Wall Street Backers See a Future Far Beyond Claude Code",
+      "link": "https://www.marketbeat.com/articles/anthropics-latest-wall-street-backers-see-a-future-far-beyond-claude-code/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-13T13:15:00+00:00",
+      "lang": "en"
+     },
+     {
+      "title": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV3VGS05yQ2dXZVkxQUpibU52Rm16cVBYWkhkbzNyRjRIUWdORklaeUpaQm5HTUNoUzhvU2pWanI4VWY4TUJHbTZKcnF2M0FxLUpNY0UwN2I2S19YTkxuNWotUk9mNVc1M3BZMTYwS2hyMVJWSTVqZzlWMktFbHBEblc2Q0x2M2JFMzhIRkZxV0gzeTVfTGE5SUE3RHRuV3dpSzZMRDl2OA?oc=5",
+      "source": "AP News",
+      "published": "2026-12-13T12:51:00+00:00",
+      "lang": "en"
+     },
+     {
+      "title": "코스피, AI 불안 넘을까.. 삼성전자·SK하이닉스 반등 시험대 > 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MUEtkTGtldHYtRmczU0VNODNYaUM4SHE4MXpQQTBZRldadHg2WTVjNWROTzd3aDFIZTZBQ21YT1FNbVd6YmdoTmkzUHY2eDlBRnYtdm10Unp6U2p2MGNJeWQzUnhvR01IRVY4NA?oc=5",
+      "source": "지데일리",
+      "published": "2026-12-13T11:50:00+00:00",
       "lang": "ko"
      },
      {
-      "title": "美 반도체주 반등에 코스피 회복 기대···오라클·마이크론 실적 분수령",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uRFdGXzU1T3l4ODlUdFVmM3VDRDlXVkZrSGRnMW15cnpyTFdXS3FMNWdQT1paTkxuMDJJeUtYRU1ZcU43LTlVclFXMFZ1RmJ4VEVmMU0zTWMwUHVKSUE2NzJfVmVPUkpwdXY1NUVfUlhhRFl1eFHSAXZBVV95cUxNbkRXRl81NU95eDg5VHRVZjN1Q0Q5V1ZGa0hkZzFteXJ6ckxXV0txTDVnUE9aWk5MbjAySXlLWEVNWXFONy05VXJRVzBWdUZieFRFZjFNM01jMFB1SklBNjcyX1ZlT1JKcHV2NTVFX1JYYURZdXhR?oc=5",
-      "source": "시사저널e",
-      "published": "2026-12-13T07:52:18+00:00",
+      "title": "“CEO가 주식 팔았다”는 뉴스, 정말 탈출 신호일까요? 📉 AI주가 30~50% 빠지는 사이 경영진 매도 소식까지 겹치면서 불안하셨던 분 많으시죠. MarketBeat 애널리스트 토마스 휴즈는 이 매도 대부분이 세금을 내기 위해 미리 정해 둔 ‘10b5-1 계획’에 따른 기계적 매도라",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE82RUhzd2s1OUFrSGNzRENJY2x2Q1BYLTJYMUtVNkxLRXgteUJSU1RpREF6VGJOYzJKX2gw?oc=5",
+      "source": "Howl.Link",
+      "published": "2026-12-13T11:21:55+00:00",
       "lang": "ko"
      },
      {
-      "title": "금리 오르는데 은행주 20% 추락…“경기 침체·증시 하락 경고등”",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWdlIyU0VUNDFUSlFyLUhUM2xJaVR1SUZ1WmZfNHUxVTRKWkJBRl9seVA5YkZDZDh4V1E1Z0dxTndPVkpUNkRTUTk4Y1A0Q2FRMmFxSzJpNl9lM3NTaDJ2YU53?oc=5",
-      "source": "미주중앙일보",
-      "published": "2026-12-13T06:56:00+00:00",
+      "title": "A mother braces for AI doomsday. Can she prepare her kids?",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdDRZZXZ2NFhqVHBvS3JEcVVfQWgyRWV1ZDlVa0VYY243Qy1pUENZcERsd0JySnFiN3liRHZhWnduUWFWQlcza1NuVTZUWXhCZkZ3dERzMWZsTEhSVV9FS1lvb0xDdjBUeENHT1lSM3gwbVF2UmZyQTdwalg0eDRkN1RUN3I4MnVLRVRwbHY4U19tb2Nhb2hLRm5CLVJRandWRFE?oc=5",
+      "source": "The Washington Post",
+      "published": "2026-12-13T11:03:17+00:00",
+      "lang": "en"
+     },
+     {
+      "title": "[월가 영수증] 어펌 주가 8% 뛰었다…RBC 목표가 96달러",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9aQnJ3aEdWVDcxaDYwS19oSDR4S0wxb3RjX3UxUEppaUd4Z3RLXzZOYjRycTJ3V1p2MXdERkRtdWFzZGJrQ3llaEdB?oc=5",
+      "source": "코인리더스",
+      "published": "2026-12-13T10:02:59+00:00",
       "lang": "ko"
      }
     ],
     "keywords": [
+     {
+      "word": "million",
+      "count": 8,
+      "ko": "백만달러"
+     },
+     {
+      "word": "s&p",
+      "count": 8,
+      "ko": "S&P"
+     },
      {
       "word": "fed",
       "count": 7,
       "ko": "연준"
      },
      {
-      "word": "china",
-      "count": 6,
-      "ko": "중국"
+      "word": "trump",
+      "count": 7,
+      "ko": "트럼프"
      },
      {
-      "word": "chinese",
+      "word": "wall",
+      "count": 7,
+      "ko": "월가"
+     },
+     {
+      "word": "bitcoin",
       "count": 6,
-      "ko": null
+      "ko": "비트코인"
      },
      {
       "word": "huang",
@@ -6113,29 +6127,19 @@
       "ko": null
      },
      {
-      "word": "million",
-      "count": 6,
-      "ko": "백만달러"
-     },
-     {
-      "word": "trump",
-      "count": 6,
-      "ko": "트럼프"
-     },
-     {
-      "word": "wall",
+      "word": "street",
       "count": 6,
       "ko": "월가"
      },
      {
-      "word": "bitcoin",
+      "word": "china",
       "count": 5,
-      "ko": "비트코인"
+      "ko": "중국"
      },
      {
-      "word": "ceo",
+      "word": "chinese",
       "count": 5,
-      "ko": "CEO"
+      "ko": null
      },
      {
       "word": "data",
@@ -6143,29 +6147,24 @@
       "ko": "데이터/지표"
      },
      {
-      "word": "street",
-      "count": 5,
-      "ko": "월가"
-     },
-     {
-      "word": "bill",
-      "count": 4,
-      "ko": null
-     },
-     {
-      "word": "buffett",
-      "count": 4,
-      "ko": "버핏"
-     },
-     {
       "word": "end",
-      "count": 4,
+      "count": 5,
       "ko": null
      },
      {
-      "word": "jensen",
+      "word": "nvidia",
+      "count": 5,
+      "ko": "엔비디아"
+     },
+     {
+      "word": "rate",
+      "count": 5,
+      "ko": "금리"
+     },
+     {
+      "word": "anthropic",
       "count": 4,
-      "ko": null
+      "ko": "앤트로픽"
      }
     ],
     "keyword_base_count": 118
@@ -6173,8 +6172,8 @@
   },
   "calendar": {
    "status": "ok",
-   "attempted_at": "2026-12-13T09:45:22+00:00",
-   "last_success_at": "2026-12-13T09:45:22+00:00",
+   "attempted_at": "2026-12-13T13:45:24+00:00",
+   "last_success_at": "2026-12-13T13:45:24+00:00",
    "error": null,
    "data": {
     "today_et": "2026-12-13",

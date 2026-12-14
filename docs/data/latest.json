@@ -1,28 +1,28 @@
 {
- "generated_at": "2026-12-13T18:11:18+00:00",
+ "generated_at": "2026-12-14T10:08:31+00:00",
  "sections": {
   "fx": {
    "status": "ok",
-   "attempted_at": "2026-12-13T18:11:18+00:00",
-   "last_success_at": "2026-12-13T18:11:18+00:00",
+   "attempted_at": "2026-12-14T10:08:31+00:00",
+   "last_success_at": "2026-12-14T10:08:31+00:00",
    "error": null,
    "data": {
-    "as_of": "2026-12-13",
-    "rate": 1324.97,
+    "as_of": "2026-12-14",
+    "rate": 1326.8,
     "prev_rate": 1325.91,
     "prev_date": "2026-12-11",
-    "change_pct": -0.07,
+    "change_pct": 0.07,
     "summary": [
-     "환율이 0.9원 내렸어요 (1달러 = 1,325원).",
-     "달러가 싸지면, 미국 주식을 원화로 따진 가치는 줄어들어요."
+     "환율이 0.9원 올랐어요 (1달러 = 1,327원).",
+     "달러가 비싸지면, 미국 주식을 원화로 따진 가치는 늘어나요."
     ],
     "source": "Yahoo Finance"
    }
   },
   "nasdaq": {
    "status": "ok",
-   "attempted_at": "2026-12-13T18:11:18+00:00",
-   "last_success_at": "2026-12-13T18:11:18+00:00",
+   "attempted_at": "2026-12-14T10:08:31+00:00",
+   "last_success_at": "2026-12-14T10:08:31+00:00",
    "error": null,
    "data": {
     "name": "나스닥 종합",
@@ -1722,13 +1722,13 @@
      "summary": "원화로 투자했다면 나스닥 지수는 +1.76%예요 (달러 기준 +1.09% + 환율 +0.67% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-13T18:11:35+00:00"
+    "fetched_at": "2026-12-14T10:08:50+00:00"
    }
   },
   "sp500": {
    "status": "ok",
-   "attempted_at": "2026-12-13T18:11:18+00:00",
-   "last_success_at": "2026-12-13T18:11:18+00:00",
+   "attempted_at": "2026-12-14T10:08:31+00:00",
+   "last_success_at": "2026-12-14T10:08:31+00:00",
    "error": null,
    "data": {
     "name": "S&P 500",
@@ -3276,24 +3276,24 @@
      "summary": "원화로 투자했다면 S&P 500 지수는 +0.95%예요 (달러 기준 +0.28% + 환율 +0.67% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-13T18:11:35+00:00"
+    "fetched_at": "2026-12-14T10:08:50+00:00"
    }
   },
   "gold": {
    "status": "ok",
-   "attempted_at": "2026-12-13T18:11:18+00:00",
-   "last_success_at": "2026-12-13T18:11:18+00:00",
+   "attempted_at": "2026-12-14T10:08:31+00:00",
+   "last_success_at": "2026-12-14T10:08:31+00:00",
    "error": null,
    "data": {
     "name": "국제 금값",
     "short": "금",
     "kind": "commodity",
     "gold_krw": {
-     "per_don": 598463,
-     "per_gram": 159590
+     "per_don": 593602,
+     "per_gram": 158294
     },
     "five_year": {
-     "since": "2021-12-11",
+     "since": "2021-12-14",
      "weekly": [
       [
        "2021-12-17",
@@ -4338,6 +4338,10 @@
       [
        "2026-12-11",
        3743.7
+      ],
+      [
+       "2026-12-14",
+       3710.8
       ]
      ],
      "drawdowns": [
@@ -4410,9 +4414,9 @@
        "ongoing": true,
        "recovered": null,
        "current": {
-        "date": "2026-12-11",
-        "value": 3743.7,
-        "from_end_pct": 6.49
+        "date": "2026-12-14",
+        "value": 3710.8,
+        "from_end_pct": 5.56
        }
       },
       {
@@ -4684,54 +4688,54 @@
      "data_since": "2000-08-30"
     },
     "zone": {
-     "label": "약세장",
-     "desc": "20% 이상 떨어지면 '약세장(베어마켓)'이라고 불러요. 경기 걱정이 큰 시기예요."
+     "label": "깊은 약세장",
+     "desc": "역사적으로도 드문 큰 하락이에요."
     },
     "summary": [
-     "금 값은 지난 거래일에 0.06% 내렸어요.",
-     "최고점보다 29.6% 낮은 '약세장' 상태예요.",
-     "'깊은 약세장' 단계(-30%)까지 0.4%p 더 떨어지면 도달해요."
+     "금 값은 지난 거래일에 0.88% 내렸어요.",
+     "최고점보다 30.2% 낮은 '깊은 약세장' 상태예요.",
+     "'역사적 폭락' 단계(-40%)까지 9.8%p 더 떨어지면 도달해요."
     ],
     "symbol": "GC=F",
-    "as_of": "2026-12-11",
-    "prev_date": "2026-12-10",
-    "close": 3743.7,
-    "prev_close": 3745.8,
-    "change_pct": -0.06,
+    "as_of": "2026-12-14",
+    "prev_date": "2026-12-11",
+    "close": 3710.8,
+    "prev_close": 3743.7,
+    "change_pct": -0.88,
     "peak": {
      "value": 5318.4,
      "date": "2026-01-29"
     },
-    "drawdown_pct": -29.61,
+    "drawdown_pct": -30.23,
     "gauge": {
-     "prev_line": -20.0,
-     "next_line": -30.0,
-     "remaining_pp": 0.39,
-     "progress": 0.9609
+     "prev_line": -30.0,
+     "next_line": -40.0,
+     "remaining_pp": 9.77,
+     "progress": 0.0227
     },
     "krw": {
-     "change_pct": 0.61,
-     "fx_change_pct": 0.67,
-     "fx_now": 1325.91,
-     "fx_prev": 1317.1,
-     "summary": "원화로 투자했다면 금 값은 +0.61%예요 (달러 기준 -0.06% + 환율 +0.67% 효과)."
+     "change_pct": -0.81,
+     "fx_change_pct": 0.07,
+     "fx_now": 1326.8,
+     "fx_prev": 1325.91,
+     "summary": "원화로 투자했다면 금 값은 -0.81%예요 (달러 기준 -0.88% + 환율 +0.07% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-13T18:11:35+00:00"
+    "fetched_at": "2026-12-14T10:08:50+00:00"
    }
   },
   "fear_greed": {
    "status": "ok",
-   "attempted_at": "2026-12-13T18:11:18+00:00",
-   "last_success_at": "2026-12-13T18:11:18+00:00",
+   "attempted_at": "2026-12-14T10:08:31+00:00",
+   "last_success_at": "2026-12-14T10:08:31+00:00",
    "error": null,
    "data": {
     "score": 24.46,
-    "as_of": "2026-12-11T23:59:50+00:00",
-    "prev_close": 24.11,
-    "week_ago": 33.66,
-    "month_ago": 35.94,
-    "year_ago": 43.74,
+    "as_of": "2026-12-14T09:48:31+00:00",
+    "prev_close": 24.46,
+    "week_ago": 31.29,
+    "month_ago": 37.37,
+    "year_ago": 39.29,
     "zone": {
      "label": "극단적 공포",
      "desc": "다들 겁먹고 팔고 있어요. 역사적으로는 이럴 때가 싸게 살 기회였던 적도 많아요.",
@@ -4741,10 +4745,6 @@
      "투자자 심리는 100점 만점에 24점, '극단적 공포' 상태예요."
     ],
     "history": [
-     [
-      "2026-07-31",
-      39.57
-     ],
      [
       "2026-08-03",
       46.14
@@ -5120,38 +5120,34 @@
      [
       "2026-12-11",
       24.46
+     ],
+     [
+      "2026-12-14",
+      24.46
      ]
     ]
    }
   },
   "vix": {
    "status": "ok",
-   "attempted_at": "2026-12-13T18:11:18+00:00",
-   "last_success_at": "2026-12-13T18:11:18+00:00",
+   "attempted_at": "2026-12-14T10:08:31+00:00",
+   "last_success_at": "2026-12-14T10:08:31+00:00",
    "error": null,
    "data": {
-    "as_of": "2026-12-11",
-    "close": 23.25,
-    "prev_close": 26.23,
-    "change": -2.98,
-    "change_pct": -11.36,
+    "as_of": "2026-12-14",
+    "close": 22.87,
+    "prev_close": 23.25,
+    "change": -0.38,
+    "change_pct": -1.63,
     "zone": {
      "label": "불안",
      "desc": "평소보다 크게 출렁일 거라고 보는 사람이 많아요.",
      "level": 2
     },
     "summary": [
-     "공포지수(VIX)는 23.2, '불안' 수준이에요."
+     "공포지수(VIX)는 22.9, '불안' 수준이에요."
     ],
     "history": [
-     [
-      "2026-09-10",
-      17.84
-     ],
-     [
-      "2026-09-11",
-      15.84
-     ],
      [
       "2026-09-14",
       17.1
@@ -5411,16 +5407,20 @@
      [
       "2026-12-11",
       23.25
+     ],
+     [
+      "2026-12-14",
+      22.87
      ]
     ],
     "live": false,
-    "fetched_at": "2026-12-13T18:11:35+00:00"
+    "fetched_at": "2026-12-14T10:08:50+00:00"
    }
   },
   "movers": {
    "status": "ok",
-   "attempted_at": "2026-12-13T18:11:18+00:00",
-   "last_success_at": "2026-12-13T18:11:18+00:00",
+   "attempted_at": "2026-12-14T10:08:31+00:00",
+   "last_success_at": "2026-12-14T10:08:31+00:00",
    "error": null,
    "data": {
     "universe": "나스닥-100",
@@ -5443,20 +5443,20 @@
       },
       "news": [
        {
-        "title": "Shopify (SHOP) Jumps 10%, Is The Upside Already Priced In?",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-jumps-10-upside-160742568.html?.tsrc=rss",
+        "title": "Is Shopify Stock a Buy After Its Biggest 1-Day Gain Since August?",
+        "link": "https://www.fool.com/investing/2026/12/13/is-shopify-stock-a-buy-after-its-biggest-1-day-gain-since-august/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T16:07:42+00:00",
+        "published": "2026-12-14T03:46:02+00:00",
         "lang": "en",
-        "title_ko": "Shopify(SHOP) 10% 상승, 상승 여력은 이미 가격에 반영되어 있나요?"
+        "title_ko": "Shopify 주식은 8월 이후 최대 일일 상승세를 보인 후 매수인가요?"
        },
        {
-        "title": "Holiday Sales Surge Could Change The Case For Shopify Stock",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/holiday-sales-surge-could-change-151050345.html?.tsrc=rss",
+        "title": "Shopify (SHOP) Gets Investors Excited For 2 Reasons",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-gets-investors-excited-030221191.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T15:10:50+00:00",
+        "published": "2026-12-14T03:02:21+00:00",
         "lang": "en",
-        "title_ko": "휴일 판매 급증으로 Shopify 주식의 사례가 바뀔 수 있음"
+        "title_ko": "Shopify(SHOP)가 투자자들을 흥분시키는 두 가지 이유"
        }
       ]
      },
@@ -5476,20 +5476,20 @@
       },
       "news": [
        {
-        "title": "Nvidia investors may be walking into a dangerous trap",
-        "link": "https://finance.yahoo.com/markets/stocks/article/nvidia-investors-may-be-walking-into-a-dangerous-trap-170000698.html?.tsrc=rss",
+        "title": "Will Broadcom Stock Rejoin the $2 Trillion Club in 2027?",
+        "link": "https://www.fool.com/investing/2026/12/14/will-broadcom-stock-rejoin-the-usd2-trillion-club-in-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-13T17:00:00+00:00",
+        "published": "2026-12-14T09:35:02+00:00",
         "lang": "en",
-        "title_ko": "Nvidia 투자자들이 위험한 함정에 빠져들고 있을 수 있습니다."
+        "title_ko": "Broadcom 주식이 2027년에 2조 달러 클럽에 다시 합류하게 될까요?"
        },
        {
-        "title": "Is Broadcom Stock a Buy Right Now?",
-        "link": "https://www.fool.com/investing/2026/12/13/is-broadcom-stock-a-buy-right-now/?.tsrc=rss",
+        "title": "Forget Microsoft: Broadcom Has 10 Gigawatts Riding on “the WeWork of AI”",
+        "link": "https://www.tikr.com/blog/forget-microsoft-broadcom-has-10-gigawatts-riding-on-the-wework-of-ai?ref=yahoofinance&tlnk=yf-261214-j83m75g9&.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-13T16:52:02+00:00",
+        "published": "2026-12-14T09:28:28+00:00",
         "lang": "en",
-        "title_ko": "Broadcom 주식을 지금 매수할 수 있나요?"
+        "title_ko": "Microsoft는 잊어버리세요: Broadcom은 \"AI의 WeWork\"를 기반으로 10기가와트를 보유하고 있습니다."
        }
       ]
      },
@@ -5536,20 +5536,20 @@
       },
       "news": [
        {
-        "title": "“More DRAM per Server, More NAND per Server.” Units May Be Down, But Micron and Sandisk Still Win",
-        "link": "https://www.tikr.com/blog/more-dram-per-server-more-nand-per-server-units-may-be-down-but-micron-and-sandisk-still-win?ref=yahoofinance&tlnk=yf-261213-rwf2gq34&.tsrc=rss",
+        "title": "Oracle, Micron Results, Anthropic IPO Lockup Expiry To Keep Tech Investors Busy As Holidays Approach",
+        "link": "https://stocktwits.com/news-articles/markets/equity/oracle-micron-results-anthropic-ipo-lockup-expiry-to-keep-tech-investors-busy-as-holidays-approach/cN5vnZfR9C8?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-13T16:06:51+00:00",
+        "published": "2026-12-14T07:50:24+00:00",
         "lang": "en",
-        "title_ko": "“서버당 더 많은 DRAM, 서버당 더 많은 NAND.” 단위는 다운될 수 있지만 Micron과 Sandisk는 여전히 승리합니다"
+        "title_ko": "Oracle, Micron Results, Anthropic IPO 잠금 만료로 휴일이 다가옴에 따라 기술 투자자들이 바쁘게 지내게 됩니다."
        },
        {
-        "title": "Micron Could Buy Back $150 Billion of Its Own Stock by the End of 2027. Should You Buy the Stock Before It Does?",
-        "link": "https://www.fool.com/investing/2026/12/13/micron-could-buy-back-150-billion-own-stock-end-2027-should-you-buy-stock-before/?.tsrc=rss",
+        "title": "Dow Jones Futures Rise In Battered Market. Oracle, Micron Earnings Ahead.",
+        "link": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-rise-in.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-13T14:26:02+00:00",
+        "published": "2026-12-14T04:05:48+00:00",
         "lang": "en",
-        "title_ko": "마이크론은 2027년 말까지 1,500억 달러 규모의 자사주를 매입할 수 있습니다. 매입되기 전에 주식을 매입해야 할까요?"
+        "title_ko": "다우존스 선물은 무너진 시장에서 상승했습니다. 오라클, 마이크론의 수익이 예상됩니다."
        }
       ]
      },
@@ -5561,28 +5561,28 @@
       "change_pct": 5.85,
       "volume": 22256400,
       "reason": {
-       "title": "Meta Soars 5% on JPMorgan’s Top 2027 Pick: Analyst Expects 2027 to Mark “Peak Burn”",
-       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWEZYT3NIMmxiSWZTWndCZzU3ZHZUV3NtS0ZLWl9paE9YVHJUTnpfNUlXVnZvWU5MZDNkUnBwRFJQQjBXSHM3alZhRmdNLWNUSkhhM0sxY3h1Y091QjdiZEt2Y3BVUnpQLWVaVDVaenRhSG1iWjhnU3pxY0FLV3MtQVlvRTlmUXdlYkZENG9aOTk1aG5KUllfdjlOUnZiVkFsUW1DSFJzcTFFT0U?oc=5",
-       "source": "TIKR.com",
-       "published": "2026-12-11T20:30:20+00:00",
+       "title": "[美특징주]메타, AI 에이전트 흥행·JP모간 최선호주 선정에 주가 5%↑",
+       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSVJDS3hIMGF5cmxXcDkzYXkxMy1nQ1RNSmticC1IeTMweGhtN0c0SXplOVZ4bmx3ZUdXTnZTdXBTbzBVYlJHMXBremw4MmVodUxreFdRVW8ydjhoX1FBUWZORVNySnpxcl9IZi1rcmdkQWVRdE5yNG0xcmZBSDFDTw?oc=5",
+       "source": "이데일리",
+       "published": "2026-12-11T20:13:05+00:00",
        "lang": "ko"
       },
       "news": [
        {
-        "title": "Anthropic's Dario Amodei says $348B titans Jensen Huang and Mark Zuckerberg don't truly understand AI",
-        "link": "https://finance.yahoo.com/technology/ai/articles/anthropics-dario-amodei-says-348b-180000878.html?.tsrc=rss",
+        "title": "Microsoft Fixes Azure Outage That Disrupted Instagram, WhatsApp And Flights In India",
+        "link": "https://stocktwits.com/news-articles/markets/equity/microsoft-fixes-azure-outage-that-disrupted-instagram-whats-app-and-flights-in-india/cN5vYu4R9CM?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-13T18:00:00+00:00",
+        "published": "2026-12-14T09:13:21+00:00",
         "lang": "en",
-        "title_ko": "Anthropic의 Dario Amodei는 3,480억 달러 규모의 거대 기업인 Jensen Huang과 Mark Zuckerberg가 AI를 진정으로 이해하지 못한다고 말했습니다."
+        "title_ko": "Microsoft, 인도에서 Instagram, WhatsApp 및 항공편을 중단시킨 Azure 중단 문제 해결"
        },
        {
-        "title": "Alphabet vs. Meta Platforms: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
-        "link": "https://www.fool.com/coverage/better-buy/2026/12/13/alphabet-vs-meta-platforms-which-artificial-intelligence-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+        "title": "Meta outage: Facebook, Instagram, WhatsApp and other services down for users worldwide",
+        "link": "https://www.independent.co.uk/tech/facebook-whatsapp-instagram-meta-down-latest-updates-b3102018.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-13T16:33:41+00:00",
+        "published": "2026-12-14T06:24:50+00:00",
         "lang": "en",
-        "title_ko": "알파벳 대 메타 플랫폼: 2027년에는 어느 인공지능 주식이 더 나은 매수인가?"
+        "title_ko": "메타 중단: 전 세계 사용자를 위한 Facebook, Instagram, WhatsApp 및 기타 서비스 중단"
        }
       ]
      }
@@ -5596,28 +5596,28 @@
       "change_pct": -7.24,
       "volume": 54056800,
       "reason": {
-       "title": "[美특징주]코어위브, 95억달러 자금 조달에 숨통…번스타인 \"내년까지 충당가능 수준\"",
-       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTXNFYUthRUxkM0JDY0RVY2Yzb0lIUl9yazItU0lUc0NrS1ozZ0tld2tvcy04RW9HVldkMTJfM2RCSF94aEw5QnF1d2ZxelE0aGxvN0FHOHpGemJYZUsybFNSUUc0cUUzNkFMRFdYVGpPUDZBZVZrQnpKR2dCNi0wdg?oc=5",
-       "source": "이데일리",
-       "published": "2026-12-11T11:31:32+00:00",
+       "title": "[미국 특징주] 앤스로픽, 나스닥100 입성...코어위브·덱스컴 제외",
+       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBOcVBNMEZyb2tvSHVsSFVuU0ZYbDhkNVQxcDF2Z2MtLXFiRkgtelF6cTlNUWYtSUhnbnYzdmpGWVRUdEN3OENaTF9rMDYxbFU2SHlBOVYyOV9KV0Jz?oc=5",
+       "source": "뉴스핌",
+       "published": "2026-12-14T04:49:00+00:00",
        "lang": "ko"
       },
       "news": [
        {
-        "title": "Opinion: AI Borrowers Will Pay “11%, 12%, 13%, 14%, 15%,” per Chamath Palihapitiya. CoreWeave’s Bonds Already Do",
-        "link": "https://www.tikr.com/blog/opinion-ai-borrowers-will-pay-11-12-13-14-15-per-chamath-palihapitiya-coreweaves-bonds-already-do?ref=yahoofinance&tlnk=yf-261213-r28f366q&.tsrc=rss",
+        "title": "Tom Lee Reveals 7 Picks For 2027 — Sees An AI ‘Demand Shock Ahead’ Amid CoreWeave And Oracle Funding Concerns",
+        "link": "https://stocktwits.com/news-articles/markets/equity/tom-lee-7-picks-2027-ai-demand-shock-coreweave-oracle-funding-concerns/cN5vNdZR9Ck?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-13T17:20:59+00:00",
+        "published": "2026-12-14T06:56:16+00:00",
         "lang": "en",
-        "title_ko": "의견: AI 차용자는 Chamath Palihapitiya당 \"11%, 12%, 13%, 14%, 15%\"를 지불할 것입니다. CoreWeave의 채권은 이미 그렇습니다"
+        "title_ko": "Tom Lee, 2027년 7가지 추천 공개 — CoreWeave 및 Oracle 자금 조달 문제 속에서 AI '수요 충격' 예상"
        },
        {
-        "title": "AI’s Leverage Sits “Outside of the Banking System This Time,” per Danny Moses. That Spares JPMorgan, Not CoreWeave",
-        "link": "https://www.tikr.com/blog/ais-leverage-sits-outside-of-the-banking-system-this-time-per-danny-moses-that-spares-jpmorgan-not-coreweave?ref=yahoofinance&tlnk=yf-261213-jv4gc37f&.tsrc=rss",
+        "title": "NBIS Remains Only Neocloud In Nasdaq-100 After CoreWeave Booted Out In Rebalancing",
+        "link": "https://stocktwits.com/news-articles/markets/equity/nbis-remains-only-neocloud-in-nasdaq-100-after-core-weave-booted-out-in-rebalancing/cN5vlddR9CL?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-13T14:50:51+00:00",
+        "published": "2026-12-14T05:40:56+00:00",
         "lang": "en",
-        "title_ko": "Danny Moses는 AI의 레버리지가 \"이번에는 은행 시스템 외부\"에 있다고 말합니다. CoreWeave가 아닌 JPMorgan을 아끼는 것"
+        "title_ko": "CoreWeave가 재조정으로 부팅된 후 NBIS는 Nasdaq-100에서 Neocloud로만 남아 있습니다."
        }
       ]
      },
@@ -5628,15 +5628,16 @@
       "close": 84.29,
       "change_pct": -6.58,
       "volume": 25072300,
-      "reason": {
-       "title": "Nebius Group (NASDAQ:NBIS) Stock Falls 6.6% - Time to Sell?",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjFFZkNFcEx3cDljQXdKV0ZjZHFDX0tyaGtDMFdVVHgxZS01NVZHN3J5WWQ4QW1RbmhPZ1NtMHBGczVTSUNrejIzVVlVdjNKU1Z2UWJjRWFGOWVMRnN2czh3VXJVWHljR1VOZjhvWUxCdUNFc2IwdDU3VmxsUXY5QlRseThrQVN2bjdUZjJCSHZtMkVieHNCVGFxenRjeFZpdWRZMHM2VmVPVDlBUkpJOG9R?oc=5",
-       "source": "MarketBeat",
-       "published": "2026-12-11T22:23:53+00:00",
-       "lang": "en",
-       "title_ko": "Nebius Group (NASDAQ:NBIS) 주가 6.6% 하락 - 매도 시점?"
-      },
+      "reason": null,
       "news": [
+       {
+        "title": "CoreWeave, IREN and Nebius Slump After Nvidia Flags Neocloud Funding Delays. Time to Buy?",
+        "link": "https://www.tikr.com/blog/coreweave-iren-and-nebius-slump-after-nvidia-flags-neocloud-funding-delays-time-to-buy?ref=yahoofinance&tlnk=yf-261213-chm4fj3p&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-14T04:15:14+00:00",
+        "lang": "en",
+        "title_ko": "Nvidia가 Neocloud 자금 조달 지연을 표시한 후 CoreWeave, IREN 및 Nebius가 부진합니다. 구매할 시간인가요?"
+       },
        {
         "title": "Nebius Group (NBIS) Draws Investigation Over $40 Billion AI Cloud Revenue Claims",
         "link": "https://finance.yahoo.com/technology/ai/articles/nebius-group-nbis-draws-investigation-140533522.html?.tsrc=rss",
@@ -5644,14 +5645,6 @@
         "published": "2026-12-13T14:05:33+00:00",
         "lang": "en",
         "title_ko": "Nebius Group(NBIS), 400억 달러 이상의 AI 클라우드 수익 청구에 대한 조사 실시"
-       },
-       {
-        "title": "“SpaceX Is Fully Financed, the Goog Is Fully Financed,” Says Chamath Palihapitiya. The Neoclouds Aren’t",
-        "link": "https://www.tikr.com/blog/spacex-is-fully-financed-the-goog-is-fully-financed-says-chamath-palihapitiya-the-neoclouds-arent?ref=yahoofinance&tlnk=yf-261213-q4mrhmw6&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-13T13:07:11+00:00",
-        "lang": "en",
-        "title_ko": "Chamath Palihapitiya는 \"SpaceX는 충분한 자금을 조달했고 Goog도 충분한 자금을 조달했습니다.\"라고 말합니다. 네오클라우드는 그렇지 않습니다"
        }
       ]
      },
@@ -5671,20 +5664,20 @@
       },
       "news": [
        {
-        "title": "Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them",
-        "link": "https://www.fool.com/investing/2026/12/12/strategy-s-853-000-bitcoins-are-worth-37-less-than-what-it-paid-for-them/?.tsrc=rss",
+        "title": "PwC Middle East and Strategy& add three financial services specialists",
+        "link": "https://www.internationalaccountingbulletin.com/news/pwc-middle-east-and-strategy-add-three-financial-services-specialists/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T20:54:02+00:00",
+        "published": "2026-12-14T09:34:27+00:00",
         "lang": "en",
-        "title_ko": "Strategy의 853,000 비트코인은 지불한 금액보다 37% 낮은 가치가 있습니다"
+        "title_ko": "PwC Middle East and Strategy& 금융 서비스 전문가 3명 추가"
        },
        {
-        "title": "Bitcoin Drop Has The Bull Case Changed For Strategy Stock (MSTR)?",
-        "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-drop-bull-case-changed-101316523.html?.tsrc=rss",
+        "title": "TD Cowen cuts 2027 Bitcoin forecast to $104,038, slashes Strategy and Strive targets",
+        "link": "https://99bitcoins.com/news/td-cowen-cuts-2027-bitcoin-forecast-104k/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T10:13:16+00:00",
+        "published": "2026-12-14T08:09:30+00:00",
         "lang": "en",
-        "title_ko": "비트코인 하락으로 인해 전략 주식(MSTR)의 상승세가 바뀌었나요?"
+        "title_ko": "TD Cowen은 2027년 비트코인 ​​예측을 104,038달러로 낮추고 Strategy 및 Strive 목표를 삭감했습니다."
        }
       ]
      },
@@ -5695,14 +5688,7 @@
       "close": 170.04,
       "change_pct": -5.8,
       "volume": 4710000,
-      "reason": {
-       "title": "Is Diamondback Energy Inc (FANG) a Bargain After 5.8% Drop? GF Value Says Undervalued",
-       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRG41dzd5OHNrWWx5M0Vna29PWEM4ZklWODFiQy1VX0NLSHRNTmJ3T3FMbFlZUHZKR3U0bXZTTE91QlJVRnBOU0dhbXp6QUlpVFVaVW96cDFBYThzWEZxeDJobW1yV0JPSG8zeFVWVUpEV1Y0TVVQcTg1Q0pUekZKZWlNU29MR1E4NWNyUHY2NzFqUlJnQ1ROMDNkMmVrLVJmNFJlOTg3c2h2ZVRaWDAwazZkNUhCMkFOZzZr?oc=5",
-       "source": "GuruFocus",
-       "published": "2026-12-11T23:32:55+00:00",
-       "lang": "en",
-       "title_ko": "Diamondback Energy Inc(FANG)는 5.8% 하락 후 할인됩니까? GF 가치는 저평가됐다고 말한다"
-      },
+      "reason": null,
       "news": [
        {
         "title": "Dell, Nvidia, Chevron, United, GameStop, and More Stocks That Explain Today’s Market",
@@ -5759,29 +5745,29 @@
       "change_pct": 1.56,
       "volume": 272607300,
       "reason": {
-       "title": "NVIDIA (NASDAQ:NVDA) Stock Jumps 1.6% - Still a Buy?",
-       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOGhhcmNMYS1WZHRkUDVtZUxDeUh4TmdmbTl5MW5yODhhNkRsNUI0QzBTb0VHeUNGb2ZTdFgtbTVfSVo0SGhsUHhjWW1Vb2NDVGNIZTQyV0k1ZmlKY0N1MGtSSzJQR0J4eEp0NWMyYkZxQlRyY01fWWxLZUhpV2daS01GdkV4cUNXa2RMT1FzaE9NQ3h1UGhFMmwxdmdUeGFSY0EwaUJIM1Y?oc=5",
-       "source": "MarketBeat",
-       "published": "2026-12-11T22:23:51+00:00",
+       "title": "Nvidia Stock (NVDA) Rises 1.6% as Chip Stocks Rebound (Dec 11)",
+       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeVdkalpuZXVncnF6eTEtY2t0ZUl0SG10Q0NCbmlVd0RlRFZIU19fZ0twZHBabzd3dXRodHd3R1c1eFU0Rk1QelJvV0pRanhHRXJJQm12YzlMckl6U0o4bFZVT3FrdS1iSERmaWVVQ0tMNkpEdE9NZnJDN1p5NFRTQw?oc=5",
+       "source": "Gotrade",
+       "published": "2026-12-14T03:00:00+00:00",
        "lang": "en",
-       "title_ko": "NVIDIA(NASDAQ:NVDA) 주가 1.6% 상승 - 아직도 매수인가요?"
+       "title_ko": "엔비디아 주식(NVDA)은 칩 주식 반등으로 1.6% 상승합니다(12월 11일)"
       },
       "news": [
        {
-        "title": "“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays",
-        "link": "https://www.tikr.com/blog/92-of-the-earnings-growth-comes-through-20-names-per-rick-rieder-nvidia-carries-the-index-microsoft-pays?ref=yahoofinance&tlnk=yf-261213-q46p386x&.tsrc=rss",
+        "title": "Market Chatter: Nvidia Chip Probe Draws Scrutiny to Alice Huang's Continued Role at Megaspeed",
+        "link": "https://finance.yahoo.com/technology/articles/market-chatter-nvidia-chip-probe-091954999.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-13T17:20:49+00:00",
+        "published": "2026-12-14T09:19:54+00:00",
         "lang": "en",
-        "title_ko": "Rick Rieder에 따르면 \"수익 성장의 92%\"는 20개의 이름을 통해 이루어집니다. Nvidia가 지수를 보유합니다. 마이크로소프트가 지불한다"
+        "title_ko": "시장 잡담: Nvidia 칩 조사로 Megaspeed에서 Alice Huang의 지속적인 역할에 대한 조사가 이루어졌습니다."
        },
        {
-        "title": "Nvidia investors may be walking into a dangerous trap",
-        "link": "https://finance.yahoo.com/markets/stocks/article/nvidia-investors-may-be-walking-into-a-dangerous-trap-170000698.html?.tsrc=rss",
+        "title": "Nvidia Investors Who Bought at the Peak Need an 84% Gain to Break Even. Here's What It Would Take.",
+        "link": "https://www.fool.com/investing/2026/12/14/nvidia-investors-who-bought-peak-need-84-gain-to-break-even-what-it-would-take/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-13T17:00:00+00:00",
+        "published": "2026-12-14T09:10:02+00:00",
         "lang": "en",
-        "title_ko": "Nvidia 투자자들이 위험한 함정에 빠져들고 있을 수 있습니다."
+        "title_ko": "정점에 매수한 Nvidia 투자자는 손익분기점에 도달하려면 84%의 이익이 필요합니다. 여기에 필요한 것이 있습니다."
        }
       ]
      },
@@ -5793,28 +5779,28 @@
       "change_pct": 3.98,
       "volume": 220444400,
       "reason": {
-       "title": "기술주 주도로 나스닥 1% 상승; 마이크론 6% 이상 급등, 스페이스X 4% 상승",
-       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaG1lbHFjUmw5SHUtdUh6bmNFM3hkNW50YTZ3M1ZPUndTTzJsVGgzMmlGeFlrLWtkQXdZYTZnS3ZXY0NncC1ucWtjQ3ZOZEtTU2hQd3pWMkwwUTR3X0N0VEtWd29ZTzdENUdia3dnQzhCM3BEZUdaMnk4WGtDUGotQ0RUS0I2NGFnQjlseUVkZW42MXhLQU1iSHRhaC1sTXBhUTdKVUU4SG5EVm9LUDJyZEhDUVVRRXlhTjgtSg?oc=5",
-       "source": "TradingKey",
-       "published": "2026-12-11T04:12:00+00:00",
+       "title": "특징주, 에이치브이엠-스페이스X(SpaceX) 테마 상승세에 5.0% ↑",
+       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DQWdXUEw1TWJwWk0yTGt3UEo3RklZSkR2cVNsVHFjTkhRVzFmSVpDTWJHNVpZNHc3Y0RRUVNhRWluVWtyMzNaZHJVMjlYa2RSWEE?oc=5",
+       "source": "매일경제 마켓",
+       "published": "2026-12-14T00:16:37+00:00",
        "lang": "ko"
       },
       "news": [
        {
-        "title": "Elon Musk puts Apple, Google and Microsoft under a new spotlight",
-        "link": "https://www.thestreet.com/technology/elon-musk-puts-apple-google-and-microsoft-under-a-new-spotlight?.tsrc=rss",
+        "title": "Billionaire Philippe Laffont Sells Alphabet Stock and Buys an AI Stock That Could Soar 450% in 2027, According to a Wall Street Analyst",
+        "link": "https://www.fool.com/investing/2026/12/14/philippe-laffont-sell-alphabet-buy-ai-stock-soar-450/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-13T17:47:00+00:00",
+        "published": "2026-12-14T09:50:01+00:00",
         "lang": "en",
-        "title_ko": "Elon Musk는 Apple, Google 및 Microsoft를 새로운 주목을 받고 있습니다."
+        "title_ko": "월스트리트 분석가에 따르면 억만장자 Philippe Laffont는 알파벳 주식을 팔고 2027년에 450% 급등할 수 있는 AI 주식을 구입합니다."
        },
        {
-        "title": "Prediction: Tesla and SpaceX Restart Merger Talks After June 12, 2027",
-        "link": "https://www.fool.com/investing/2026/12/13/prediction-tesla-spacex-restart-merger-talks-after-june-12-2027/?.tsrc=rss",
+        "title": "Is SpaceX a Millionaire-Maker Stock?",
+        "link": "https://www.fool.com/investing/2026/12/14/is-spacex-a-millionaire-maker-stock/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-13T16:52:02+00:00",
+        "published": "2026-12-14T05:20:02+00:00",
         "lang": "en",
-        "title_ko": "예측: Tesla와 SpaceX는 2027년 6월 12일 이후 합병 협상을 재개합니다."
+        "title_ko": "SpaceX는 백만장자 주식인가요?"
        }
       ]
      },
@@ -5828,20 +5814,20 @@
       "reason": null,
       "news": [
        {
-        "title": "Sandisk’s CEO Reports “1,700% Year-Over-Year Growth” in Data Center. Memory Peak? Not Here",
-        "link": "https://www.tikr.com/blog/sandisks-ceo-reports-1700-year-over-year-growth-in-data-center-memory-peak-not-here?ref=yahoofinance&tlnk=yf-261213-mjg682gm&.tsrc=rss",
+        "title": "NAND Contracts Could Be A Game Changer For Sandisk Stock (SNDK)",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/nand-contracts-could-game-changer-042339956.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-13T17:10:56+00:00",
+        "published": "2026-12-14T04:23:39+00:00",
         "lang": "en",
-        "title_ko": "Sandisk의 CEO는 데이터 센터에서 \"전년 대비 1,700% 성장\"을 보고했습니다. 메모리 피크? 여기가 아니야"
+        "title_ko": "NAND 계약은 Sandisk 주식(SNDK)의 게임 체인저가 될 수 있습니다."
        },
        {
-        "title": "“More DRAM per Server, More NAND per Server.” Units May Be Down, But Micron and Sandisk Still Win",
-        "link": "https://www.tikr.com/blog/more-dram-per-server-more-nand-per-server-units-may-be-down-but-micron-and-sandisk-still-win?ref=yahoofinance&tlnk=yf-261213-rwf2gq34&.tsrc=rss",
+        "title": "MU, SNDK, SKHY In Focus: Memory Stocks Could Rally 40% Even As Chip Prices Cool, JPMorgan Reportedly Says – BofA Sees $2 Trillion Market",
+        "link": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-in-focus-memory-stocks-could-rally-40-even-as-chip-prices-cool-jp-morgan-reportedly-says-bof-a-sees-2-trillion-market/cN5vK9zR9C9?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-13T16:06:51+00:00",
+        "published": "2026-12-14T03:54:45+00:00",
         "lang": "en",
-        "title_ko": "“서버당 더 많은 DRAM, 서버당 더 많은 NAND.” 단위는 다운될 수 있지만 Micron과 Sandisk는 여전히 승리합니다"
+        "title_ko": "MU, SNDK, SKHY 초점: 칩 가격이 냉각되더라도 메모리 주식은 40% 상승할 수 있다고 JPMorgan은 보도한 바에 따르면 BofA는 2조 달러 규모의 시장을 보고 있습니다."
        }
       ]
      },
@@ -5861,20 +5847,20 @@
       },
       "news": [
        {
-        "title": "Shopify (SHOP) Jumps 10%, Is The Upside Already Priced In?",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-jumps-10-upside-160742568.html?.tsrc=rss",
+        "title": "Is Shopify Stock a Buy After Its Biggest 1-Day Gain Since August?",
+        "link": "https://www.fool.com/investing/2026/12/13/is-shopify-stock-a-buy-after-its-biggest-1-day-gain-since-august/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T16:07:42+00:00",
+        "published": "2026-12-14T03:46:02+00:00",
         "lang": "en",
-        "title_ko": "Shopify(SHOP) 10% 상승, 상승 여력은 이미 가격에 반영되어 있나요?"
+        "title_ko": "Shopify 주식은 8월 이후 최대 일일 상승세를 보인 후 매수인가요?"
        },
        {
-        "title": "Holiday Sales Surge Could Change The Case For Shopify Stock",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/holiday-sales-surge-could-change-151050345.html?.tsrc=rss",
+        "title": "Shopify (SHOP) Gets Investors Excited For 2 Reasons",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-gets-investors-excited-030221191.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T15:10:50+00:00",
+        "published": "2026-12-14T03:02:21+00:00",
         "lang": "en",
-        "title_ko": "휴일 판매 급증으로 Shopify 주식의 사례가 바뀔 수 있음"
+        "title_ko": "Shopify(SHOP)가 투자자들을 흥분시키는 두 가지 이유"
        }
       ]
      },
@@ -5886,41 +5872,41 @@
       "change_pct": 2.57,
       "volume": 80176400,
       "reason": {
-       "title": "Intel (NASDAQ:INTC) Shares Climb 2.7% - Here's What Happened",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb1lCTllpZ3dGWkJVYjJvWGhBSXlSU1haUkZKRkJKd3k4TlQ0UmpkYWdCa242Mzgzcmx1SkFmSUFUMC1CZXU3RDZ1RzJvVHdkbE1WQ19kclBlTkxjbE1oWW9aZ1JJYXFLTDhVR3R1d0VQc2JZR2Rzam0yRFBSbkVMSXBxMlpWUkRHc2ZUZTljTExfc0hldnQ1SjJwZTJ1aV9YMTh3VW9oa0oyaEtlV2ltUFd6aw?oc=5",
-       "source": "MarketBeat",
-       "published": "2026-12-11T22:23:50+00:00",
+       "title": "INTC, AMD, AVGO: Chip Stocks Jump Premarket After Nvidia's Blowout Report",
+       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQUU4dTZXYndUX2YwZlZ6VmR6d3JoV2dDbE1XR1FKS0p2YTZScmlIclZkTUxxb0paRW00TEgwVlE1Qk5hT3BnM3J4eVZqVDBpZ3o1blFiYTQ5M2t3OTlJU3pud01kVlJYQzFVaF82a2xfWXRfM2R2MzBVRDczX0pnRkpPZ3dpam03QlhibkliRnQ3NWhJU25VM0d1bVlvSm02bjJaV2pjZlJwTUpVVnZCMHRxYjFFd2Q2RXRNOFl3ZkItc0llS0JKR2dVN1VORDg?oc=5",
+       "source": "Stocktwits",
+       "published": "2026-12-13T12:31:00+00:00",
        "lang": "en",
-       "title_ko": "Intel(NASDAQ:INTC) 주가 2.7% 상승 - 일어난 일은 다음과 같습니다."
+       "title_ko": "INTC, AMD, AVGO: Nvidia의 폭발 보고서 이후 칩 주식이 프리마켓 상승"
       },
       "news": [
        {
-        "title": "Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design Demand",
-        "link": "https://www.marketbeat.com/instant-alerts/event-cadence-design-systems-enters-2027-with-record-backlog-as-ai-fuels-chip-design-demand-2026-12-12/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "title": "What Is Intel (INTC) Telling Investors About Alleged Government Pressure?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-telling-investors-alleged-042245318.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T15:12:22+00:00",
+        "published": "2026-12-14T04:22:45+00:00",
         "lang": "en",
-        "title_ko": "Cadence Design Systems는 AI가 칩 설계 수요를 촉진하면서 기록적인 백로그로 2027년을 맞이합니다."
+        "title_ko": "인텔(INTC)은 정부 압력이 의심되는 것에 대해 투자자에게 무엇을 말하고 있습니까?"
        },
        {
-        "title": "Tesla’s Chip Fab Targets a First Test Chip “Around June.” Volume Production Still Waits for Late 2028",
-        "link": "https://www.tikr.com/blog/teslas-chip-fab-targets-a-first-test-chip-around-june-volume-production-still-waits-for-late-2028?ref=yahoofinance&tlnk=yf-261212-fr5q2c8j&.tsrc=rss",
+        "title": "Apple vs. Intel: Here's What Revenue Trends Tell Investors About These Tech Giants",
+        "link": "https://www.fool.com/coverage/charts/2026/12/13/apple-vs-intel-here-s-what-revenue-trends-tell-investors-about-these-tech-giants/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-12T12:05:35+00:00",
+        "published": "2026-12-14T02:06:30+00:00",
         "lang": "en",
-        "title_ko": "Tesla의 칩 Fab은 \"6월 경\"에 첫 번째 테스트 칩을 목표로 합니다. 대량 생산은 여전히 ​​2028년 후반을 기다리고 있습니다"
+        "title_ko": "Apple 대 Intel: 수익 추세를 통해 투자자들에게 이러한 거대 기술 기업에 대해 알려주는 내용은 다음과 같습니다."
        }
       ]
      }
     ],
     "live": false,
-    "fetched_at": "2026-12-13T18:11:35+00:00"
+    "fetched_at": "2026-12-14T10:08:50+00:00"
    }
   },
   "sectors": {
    "status": "ok",
-   "attempted_at": "2026-12-13T18:11:18+00:00",
-   "last_success_at": "2026-12-13T18:11:18+00:00",
+   "attempted_at": "2026-12-14T10:08:31+00:00",
+   "last_success_at": "2026-12-14T10:08:31+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-11",
@@ -6035,91 +6021,92 @@
      }
     ],
     "live": false,
-    "fetched_at": "2026-12-13T18:11:35+00:00"
+    "fetched_at": "2026-12-14T10:08:50+00:00"
    }
   },
   "news": {
    "status": "ok",
-   "attempted_at": "2026-12-13T18:11:18+00:00",
-   "last_success_at": "2026-12-13T18:11:18+00:00",
+   "attempted_at": "2026-12-14T10:08:31+00:00",
+   "last_success_at": "2026-12-14T10:08:31+00:00",
    "error": null,
    "data": {
     "items": [
      {
-      "title": "A family agrees the end is close. How to prepare isn’t so clear.",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdDRZZXZ2NFhqVHBvS3JEcVVfQWgyRWV1ZDlVa0VYY243Qy1pUENZcERsd0JySnFiN3liRHZhWnduUWFWQlcza1NuVTZUWXhCZkZ3dERzMWZsTEhSVV9FS1lvb0xDdjBUeENHT1lSM3gwbVF2UmZyQTdwalg0eDRkN1RUN3I4MnVLRVRwbHY4U19tb2Nhb2hLRm5CLVJRandWRFE?oc=5",
-      "source": "The Washington Post",
-      "published": "2026-12-13T17:40:57+00:00",
-      "lang": "en",
-      "title_ko": "한 가족은 끝이 가까웠다는 데 동의합니다. 어떻게 준비해야 할지 명확하지 않습니다."
-     },
-     {
-      "title": "Dorman Products Beat the S&P 500 After Jim Cramer Passed on the Stock",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/dorman-products-beat-p-500-172107174.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-13T17:21:07+00:00",
-      "lang": "en",
-      "title_ko": "Dorman Products는 Jim Cramer가 주식을 인수한 후 S&P 500을 이겼습니다."
-     },
-     {
-      "title": "“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays",
-      "link": "https://www.tikr.com/blog/92-of-the-earnings-growth-comes-through-20-names-per-rick-rieder-nvidia-carries-the-index-microsoft-pays?ref=yahoofinance&tlnk=yf-261213-q46p386x&.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-13T17:20:49+00:00",
-      "lang": "en",
-      "title_ko": "Rick Rieder에 따르면 \"수익 성장의 92%\"는 20개의 이름을 통해 이루어집니다. Nvidia가 지수를 보유합니다. 마이크로소프트가 지불한다"
-     },
-     {
-      "title": "The 3 Best Healthcare Stocks to Own if the AI Bubble Keeps Deflating",
-      "link": "https://www.fool.com/investing/2026/12/13/best-healthcare-stocks-own-if-ai-bubble-keeps-deflating-lly-abbv-vrtx/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-13T17:20:01+00:00",
-      "lang": "en",
-      "title_ko": "AI 버블이 계속 줄어들면 소유할 수 있는 최고의 헬스케어 주식 3가지"
-     },
-     {
-      "title": "Procter & Gamble Hit a 52-Week High in December. Is It Still a Buy?",
-      "link": "https://www.fool.com/investing/2026/12/13/procter-and-gamble-hit-a-52-week-high-in-december-is-it-still-a-buy/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-13T17:20:01+00:00",
-      "lang": "en",
-      "title_ko": "Procter & Gamble은 12월에 52주 최고치를 기록했습니다. 아직도 매수인가요?"
-     },
-     {
-      "title": "What is quishing? Watch out for this holiday season scam",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3lIOUNKVXJST1J2eHlKUEpTVW9iOHIyZmtSTjZoY3RMTzJ1X1dmZDJKQ1pNRUYtaUVrdDlBUTdOTTNaa1AwOTN2bHRWYk9BNHd0RGRseVpOYXZYMXNya2hRSk5OX2pqNUdILVNYWklac0VDZ3JaNmxCdDVfczFDdnVNc1liZmRqVlVKVVpaRmx0S2Y1eHNha2xvT1RSWDhVcUpiUWE2RQ?oc=5",
-      "source": "USA Today",
-      "published": "2026-12-13T17:17:00+00:00",
-      "lang": "en",
-      "title_ko": "퀴싱이란 무엇입니까? 이번 연휴 사기를 조심하세요"
-     },
-     {
-      "title": "The rise and fall of Uncle Nearest: inside the alleged fraud of the billion-dollar whiskey brand",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMWtVSGI3alVjVkpFcHB5cGFzOHNvWlh6Umx1WTJseUhMelpSejh2UnAzcDJucDQxUUEyS2lFZ2hTSXJsM2JVcEFmckZZTE1vMDhQeGJ6VEpmVmtfVWh2bHNxLVltRVNhSjhWYWdVOWtaLXBHNFVGaDJfSHhSWGtJUjhYRURXbnc?oc=5",
-      "source": "The Guardian",
-      "published": "2026-12-13T15:37:00+00:00",
-      "lang": "en",
-      "title_ko": "가장 가까운 삼촌의 흥망성쇠: 수십억 달러 규모의 위스키 브랜드 사기 혐의 내부"
-     },
-     {
-      "title": "마이크론·브로드컴 날았다…폭락장 맞은 국내 반도체주, 저가 매수 기회 올까",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5EVmNOUWY3VjNFNThnM0NkdzMxY29wOUtIeDF1c3piR2FzUTRZdVJRUXh1OU5Nb3hoZjdPUVp0eUx0Q1RsSmhJMm5KT2pMcFhMTFdvY2x6bDd3ajJ3R1FlLUh2UFRIMzdZU3U4TzNKOGdHWWtKekNr0gF3QVVfeXFMTkRWY05RZjdWM0U1OGczQ2R3MzFjb3A5S0h4MXVzemJHYXNRNFl1UlFReHU5Tk1veGhmN09RWnR5THRDVGxKaEkybkpPakxwWExMV29jbHpsN3dqMndHUWUtSHZQVEgzN1lTdThPM0o4Z0dZa0p6Q2s?oc=5",
-      "source": "핀포인트뉴스",
-      "published": "2026-12-13T15:09:47+00:00",
+      "title": "[서학개미 레이더] BP 주가, 북해 최대 4.8조에 털었다…자본 경쟁 밀려",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1BdmNvUWNROFlNNlZXWXJyS2dteE1hRUt3V2ttRlBjRGJhZFZqVVhnWHNVUGtfc1FLdGVrX29ZNDVhWUdaWkItaTdB?oc=5",
+      "source": "코인리더스",
+      "published": "2026-12-14T10:02:45+00:00",
       "lang": "ko"
      },
      {
-      "title": "美 연준, 내년 금리 4.6% 전망…저신용 회사채 금리 격차 14%p 돌파",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fblFqOGFaQTVCY1FiMjJYbmtlamtLVzZVLTVIenJ2YlF0Mmp4RWh4R2pjVGhSLWQ0aFI4OGpPYzZ6dDdEM3N1bmJVU3FjUkdOSVN5ZkNXYjV6TmFUZzRVVjdhN1N4S01qX3doN2daUzLSAXRBVV95cUxNdGRlM3A3X3hGWUVZZmJmV3ZEZEpOWEdqNEdzaklhNUxZcGExU3cyNFgzaUFBblM0eDNTN3ZiQ25kSzdselFONWpsc0tsX09ZY0VxUkpsUVljU0VIY3dtWHlOQVh0bmtSNkMzNDZKV3l1MVhfMQ?oc=5",
-      "source": "더페어",
-      "published": "2026-12-13T15:00:00+00:00",
-      "lang": "ko"
+      "title": "Billionaire Philippe Laffont Sells Alphabet Stock and Buys an AI Stock That Could Soar 450% in 2027, According to a Wall Street Analyst",
+      "link": "https://www.fool.com/investing/2026/12/14/philippe-laffont-sell-alphabet-buy-ai-stock-soar-450/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T09:50:01+00:00",
+      "lang": "en",
+      "title_ko": "월스트리트 분석가에 따르면 억만장자 Philippe Laffont는 알파벳 주식을 팔고 2027년에 450% 급등할 수 있는 AI 주식을 구입합니다."
      },
      {
-      "title": "앤트로픽, 나스닥100 편입 앞두고 369억 달러 보호예수 해제…매물 부담 변수",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QM2NjSXhIQ1hwUl9SNWh2OEhCbENfZ2xHWGZQa2JsSGR3dVEwdFlyZjRoWk9halpQWnpWRTBkMnJSRzdRRGxYYTBELWtaV2NVdFRaVURZMGdXU2NTQnp0eFduQXlVY1NPUFVUZ2VrV1_SAXRBVV95cUxNVGNNeWx3SDVZVDNsUnRFSUNWcVd3eWN6UTRZTElsdV84STNaaEdobE9FaHFsM3pMRDVoWlYyTTRuNzFuR2ZVWXNNZG1waWFQNmpVSFl4UDR4RGJCY1RDbkJjazhpN2tVcjBRWnhPNGVuc3p0Sg?oc=5",
-      "source": "더페어",
-      "published": "2026-12-13T15:00:00+00:00",
+      "title": "Oracle to report; G20 summit to begin - what’s moving markets",
+      "link": "https://finance.yahoo.com/markets/articles/oracle-report-g20-summit-begin-093716478.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T09:37:16+00:00",
+      "lang": "en",
+      "title_ko": "보고할 오라클; G20 정상회담 시작 - 시장을 움직이는 요인"
+     },
+     {
+      "title": "What do Q3 earnings calls reveal about U.S. corporate health?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/q3-earnings-calls-reveal-u-093213328.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T09:32:13+00:00",
+      "lang": "en",
+      "title_ko": "3분기 실적 발표는 미국 기업의 건전성에 대해 무엇을 알려줍니까?"
+     },
+     {
+      "title": "Fed Chair Kevin Warsh Just Put Wall Street on Notice, and Things May Get Ugly for the Stock Market in 2027",
+      "link": "https://www.fool.com/investing/2026/12/14/fed-chair-kevin-warsh-just-put-wall-street-on-notice-things-get-ugly-for-stock-market-in-2027/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T09:26:01+00:00",
+      "lang": "en",
+      "title_ko": "케빈 워시 연준 의장이 월스트리트에 통보를 했고, 2027년 주식 시장 상황이 좋지 않을 수도 있습니다."
+     },
+     {
+      "title": "Oil rebounds from 4-month lows on continued attacks in Middle East",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-14T09:00:48+00:00",
+      "lang": "en",
+      "title_ko": "중동 지역 공격 지속으로 유가 4개월 만에 최저치에서 반등"
+     },
+     {
+      "title": "Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdVJmeHNVSlB6Y2U2U3M5eDFMOU9yS3pod0ZwVlVQLXNUNTJhODZNZERrQVExeXN3ZE5lUVJOZFdNc1dXUl9zVDRCNkNSb2hHbGFROUhSaHh1UFJacmhHVTM4SDJGTGVHSUdmeVQ2MmJIOFBQaG83MFl3MGJ1VHM0ckp0NTYyazlrTnFlcVBTTkVKMzJfM1hmNEh2NDhFa3diWWNlTjFOZVJMXzVEdWF6aWU4RERsU2gyNGcwaVI1UDY?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-14T08:52:08+00:00",
+      "lang": "en",
+      "title_ko": "수천 명의 사용자가 중단된 후 Meta의 Instagram, Facebook, WhatsApp이 복구되었습니다."
+     },
+     {
+      "title": "Asia Stocks Set for Tight Range as AI Fears Linger: Markets Wrap",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGJWaFlfSjlQMFEyUGNXM0tjTl9td1BVNUxaem1HUUN3dEt2QzVkbUEzUXRobFc0eUxTeWVYcVNydjdLSkRLWVFEX01NdjgwQXh1SHBqc21iOHlwOHRneWw5UEpfLTVBME15Tnd3dm1Ic1pqaUhmWGpqUU9lQkdiV2hoRWhFS0xVN3RkYjItTGpfamw4?oc=5",
+      "source": "Bloomberg.com",
+      "published": "2026-12-14T08:38:24+00:00",
+      "lang": "en",
+      "title_ko": "AI의 우려로 인해 아시아 주식은 타이트한 범위로 설정됨: 시장 랩"
+     },
+     {
+      "title": "New Nissan Skyline Breaks Cover With GT-R Design Cues And Manual Gearbox",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95SjVaZC1ucFRUM0NPTGxWTjdkWU1pUXZ2M25yMjRIM204ajVReFpadzA0VHhubW1UYTBRWlVKRDhqY0ZoanduMHptNERyQjBpLUowSzdrNGxoR0daNVdzOG1LTVlhZnV5bGE1N1NfYlk1RmF1Y1UwUmFR?oc=5",
+      "source": "Motor1.com",
+      "published": "2026-12-14T08:17:00+00:00",
+      "lang": "en",
+      "title_ko": "GT-R 디자인 큐와 수동 변속기로 새로운 닛산 스카이라인 공개"
+     },
+     {
+      "title": "현지시간 11일 뉴욕증시 3대지수 혼조로 마감 [투자 노하우]",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1TY3RxdHl1REtmUXppVGN3VTFEMVVBRWNDNGtEMnBCenRRQ1hBc2xpS19XSWZLbnlNdVNNMS1EVEdWYmZ2RkRQUXVfX1BMeXQ5bEM40gFYQVVfeXFMTXJrTmFfdURBaEx5T1ZmVS1uMmphRU5tQXVWTVZwRHFaNU5odmtZdWo1Ym1fU0pJRjlTTjhnaFBuSXNxai16Z1JaMFFvMkpnWTRTNFB1VDA5Ng?oc=5",
+      "source": "SBS Biz",
+      "published": "2026-12-14T07:41:00+00:00",
       "lang": "ko"
      }
     ],
@@ -6140,19 +6127,24 @@
       "ko": "트럼프"
      },
      {
-      "word": "million",
+      "word": "china",
       "count": 7,
-      "ko": "백만달러"
-     },
-     {
-      "word": "huang",
-      "count": 6,
-      "ko": null
+      "ko": "중국"
      },
      {
       "word": "nvidia",
-      "count": 6,
+      "count": 7,
       "ko": "엔비디아"
+     },
+     {
+      "word": "rise",
+      "count": 7,
+      "ko": null
+     },
+     {
+      "word": "futures",
+      "count": 6,
+      "ko": null
      },
      {
       "word": "wall",
@@ -6160,19 +6152,9 @@
       "ko": "월가"
      },
      {
-      "word": "bitcoin",
+      "word": "s&p",
       "count": 5,
-      "ko": "비트코인"
-     },
-     {
-      "word": "china",
-      "count": 5,
-      "ko": "중국"
-     },
-     {
-      "word": "jensen",
-      "count": 5,
-      "ko": null
+      "ko": "S&P"
      },
      {
       "word": "street",
@@ -6180,9 +6162,14 @@
       "ko": "월가"
      },
      {
-      "word": "ceo",
+      "word": "asia",
       "count": 4,
-      "ko": "CEO"
+      "ko": null
+     },
+     {
+      "word": "billion",
+      "count": 4,
+      "ko": "10억달러"
      },
      {
       "word": "chinese",
@@ -6190,26 +6177,26 @@
       "ko": null
      },
      {
-      "word": "end",
+      "word": "credit",
       "count": 4,
       "ko": null
      },
      {
-      "word": "high",
+      "word": "earnings",
       "count": 4,
-      "ko": null
+      "ko": "실적"
      }
     ],
-    "keyword_base_count": 119
+    "keyword_base_count": 120
    }
   },
   "calendar": {
    "status": "ok",
-   "attempted_at": "2026-12-13T18:11:18+00:00",
-   "last_success_at": "2026-12-13T18:11:18+00:00",
+   "attempted_at": "2026-12-14T10:08:31+00:00",
+   "last_success_at": "2026-12-14T10:08:31+00:00",
    "error": null,
    "data": {
-    "today_et": "2026-12-13",
+    "today_et": "2026-12-14",
     "start": "2026-12-01",
     "end": "2027-02-28",
     "events": [

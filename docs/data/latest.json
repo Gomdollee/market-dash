@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-20T05:31:14+00:00",
+ "generated_at": "2026-12-20T09:38:40+00:00",
  "sections": {
   "fx": {
    "status": "ok",
-   "attempted_at": "2026-12-20T05:31:14+00:00",
-   "last_success_at": "2026-12-20T05:31:14+00:00",
+   "attempted_at": "2026-12-20T09:38:40+00:00",
+   "last_success_at": "2026-12-20T09:38:40+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-20",
@@ -21,8 +21,8 @@
   },
   "nasdaq": {
    "status": "ok",
-   "attempted_at": "2026-12-20T05:31:14+00:00",
-   "last_success_at": "2026-12-20T05:31:14+00:00",
+   "attempted_at": "2026-12-20T09:38:40+00:00",
+   "last_success_at": "2026-12-20T09:38:40+00:00",
    "error": null,
    "data": {
     "name": "나스닥 종합",
@@ -1737,13 +1737,13 @@
      "summary": "원화로 투자했다면 나스닥 지수는 +0.83%예요 (달러 기준 +1.92% + 환율 -1.06% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-20T05:31:29+00:00"
+    "fetched_at": "2026-12-20T09:39:00+00:00"
    }
   },
   "sp500": {
    "status": "ok",
-   "attempted_at": "2026-12-20T05:31:14+00:00",
-   "last_success_at": "2026-12-20T05:31:14+00:00",
+   "attempted_at": "2026-12-20T09:38:40+00:00",
+   "last_success_at": "2026-12-20T09:38:40+00:00",
    "error": null,
    "data": {
     "name": "S&P 500",
@@ -3291,13 +3291,13 @@
      "summary": "원화로 투자했다면 S&P 500 지수는 +0.38%예요 (달러 기준 +1.46% + 환율 -1.06% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-20T05:31:29+00:00"
+    "fetched_at": "2026-12-20T09:39:00+00:00"
    }
   },
   "gold": {
    "status": "ok",
-   "attempted_at": "2026-12-20T05:31:14+00:00",
-   "last_success_at": "2026-12-20T05:31:14+00:00",
+   "attempted_at": "2026-12-20T09:38:40+00:00",
+   "last_success_at": "2026-12-20T09:38:40+00:00",
    "error": null,
    "data": {
     "name": "국제 금값",
@@ -4732,13 +4732,13 @@
      "summary": "원화로 투자했다면 금 값은 -2.57%예요 (달러 기준 -1.52% + 환율 -1.06% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-20T05:31:29+00:00"
+    "fetched_at": "2026-12-20T09:39:00+00:00"
    }
   },
   "fear_greed": {
    "status": "ok",
-   "attempted_at": "2026-12-20T05:31:14+00:00",
-   "last_success_at": "2026-12-20T05:31:14+00:00",
+   "attempted_at": "2026-12-20T09:38:40+00:00",
+   "last_success_at": "2026-12-20T09:38:40+00:00",
    "error": null,
    "data": {
     "score": 40.43,
@@ -5141,8 +5141,8 @@
   },
   "vix": {
    "status": "ok",
-   "attempted_at": "2026-12-20T05:31:14+00:00",
-   "last_success_at": "2026-12-20T05:31:14+00:00",
+   "attempted_at": "2026-12-20T09:38:40+00:00",
+   "last_success_at": "2026-12-20T09:38:40+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-18",
@@ -5429,13 +5429,13 @@
      ]
     ],
     "live": false,
-    "fetched_at": "2026-12-20T05:31:29+00:00"
+    "fetched_at": "2026-12-20T09:39:00+00:00"
    }
   },
   "movers": {
    "status": "ok",
-   "attempted_at": "2026-12-20T05:31:14+00:00",
-   "last_success_at": "2026-12-20T05:31:14+00:00",
+   "attempted_at": "2026-12-20T09:38:40+00:00",
+   "last_success_at": "2026-12-20T09:38:40+00:00",
    "error": null,
    "data": {
     "universe": "나스닥-100",
@@ -5450,12 +5450,11 @@
       "change_pct": 9.25,
       "volume": 13330100,
       "reason": {
-       "title": "AppLovin Jumps 7.0% After Needham Maintains Buy",
-       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR3h4YS1NUFJTNF9xZWJXOThIWTRXeURSLXg2eURrRzZtMG92YkRDYzJtRk13MTJMOS1vZ01DaF9NZTJPVEZ3UzMzblMwSWJwZ1g5bE1kZndDdWRpZWRHNUVHOC1waTZwUzFXbkZRMkFSYWZ5RHpZQk5salJ0bGdMMGh30gGCAUFVX3lxTE9HeHhhLU1QUlM0X3FlYlc5OEhZNFd5RFIteDZ5RGtHNm0wb3ZiRENjMm1GTXcxMkw5LW9nTUNoX01lMk9URndTMzNuUzBJYnBnWDlsTWRmd0N1ZGllZEc1RUc4LXBpNnBTMVduRlEyQVJhZnlEellCTmxqUnRsZ0wwaHc?oc=5",
-       "source": "AlphaStreet",
-       "published": "2026-12-18T18:28:05+00:00",
-       "lang": "en",
-       "title_ko": "Needham이 매수를 유지한 후 AppLovin은 7.0% 상승"
+       "title": "[美증시 특징주] AI 광고플랫폼 앱러빈 9% 급등…애드테크 크리테오 인수 효과",
+       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vTkppa0RQcGRnLUd3ak1Db1FTYXgyLXpvUlZudVF5QXY5MVlrZ1RyM0ItZzVodDNfazdiN3ZNMGREUTFiSXE4Z0ZXUjc5RVJENWwtRtIBWEFVX3lxTE1VZDFONnNQVExvM3Mwd1k5Y3Q1QWhUVVRPM1dKV3BMMG5EM2lHaGdZQ1JIX3RvbWJsUUtKTGJ4cmIzZUlzZk5VSDc5LWdOcXNfR1RTdVpfZlM?oc=5",
+       "source": "미디어펜",
+       "published": "2026-12-18T21:18:25+00:00",
+       "lang": "ko"
       },
       "news": [
        {
@@ -5517,12 +5516,12 @@
       "change_pct": 6.32,
       "volume": 3297300,
       "reason": {
-       "title": "Axon Enterprise, Inc. (AXON) Latest Press Releases & Corporate News",
-       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzVmctblZOUEtWWFJ2Vkxxd2xnZzBmTHNrcGFTd2ZTLVJobEpOSGRPTkpFVmJoVHNuQzhFejZPQ0ZwbXVHcC1qT2FPTlktYi1ZUWxsa203eWE3YndCUWZNX2lB?oc=5",
-       "source": "Yahoo Finance",
-       "published": "2026-12-19T03:19:27+00:00",
+       "title": "Axon stock rallies amid aggressive buying and overbought signals",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeUo3ZHNfRGR0RGZiNWo0RDYxeEh0SWctTDB5Nl9XYklYcXAydDFXOWtLZ2Z5WlRiQXdqckVjRk5hLTJHVEVWcV95ZDVyV0RpNzF0VjU2UWZKQ3ItNDlORXp5M0JGbm82WTByaVNLeHJfUUgtVExSck1yc3ZlemNmZ3hVT3hjWnJqbTV3?oc=5",
+       "source": "Traders Union",
+       "published": "2026-12-18T20:09:39+00:00",
        "lang": "en",
-       "title_ko": "Axon Enterprise, Inc.(AXON) 최신 보도 자료 및 기업 뉴스"
+       "title_ko": "공격적인 매수 및 과매수 신호 속에서 Axon 주식 반등"
       },
       "news": [
        {
@@ -5685,7 +5684,14 @@
       "close": 365.1,
       "change_pct": -3.93,
       "volume": 13131600,
-      "reason": null,
+      "reason": {
+       "title": "Western Digital Corp Stock (WDC) Moved Down by 5.08% on Dec 18: A Full Analysis",
+       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOblgyeEdTNjZ6NnJLN3AwekRER2xvRkwwRUZiRk8yTTExMXJkeFhwR3p3YW81cTdqSURaT2xINFlLbFlUaDVHd0hDbU5fUzYxOWx1TnFXYy0yS2J5OFIxZWRKelJRTXNraDNjRmFTMlRWUzBaT0JHVUtteHl2WjBTZE1BNXVGZDNXbnc?oc=5",
+       "source": "TradingKey",
+       "published": "2026-12-18T17:15:29+00:00",
+       "lang": "en",
+       "title_ko": "12월 18일 Western Digital Corp 주식(WDC)이 5.08% 하락했습니다: 전체 분석"
+      },
       "news": [
        {
         "title": "Arista Networks Stock and 2 AI Infrastructure Picks for US Data Center Demand",
@@ -5777,20 +5783,20 @@
       },
       "news": [
        {
+        "title": "Prediction: Where SpaceX Stock Goes After the Tesla Merger Decision",
+        "link": "https://www.fool.com/investing/2026/12/20/prediction-where-spacex-stock-goes-after-the-tesla-merger-decision/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-20T05:50:02+00:00",
+        "lang": "en",
+        "title_ko": "예측: Tesla 합병 결정 후 SpaceX 주식은 어디로 갈까요?"
+       },
+       {
         "title": "SpaceX is rewriting the rules of the space industry. Which stocks could benefit?",
         "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-rewriting-rules-space-industry-034431172.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2026-12-20T03:44:31+00:00",
         "lang": "en",
         "title_ko": "SpaceX는 우주 산업의 규칙을 다시 쓰고 있습니다. 어떤 주식이 이익을 얻을 수 있나요?"
-       },
-       {
-        "title": "Bought Tesla Stock for the SpaceX Merger? Here Are Your 3 Options Now.",
-        "link": "https://www.fool.com/investing/2026/12/19/bought-tesla-stock-for-the-spacex-merger-here-are-your-3-options-now/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-19T23:35:01+00:00",
-        "lang": "en",
-        "title_ko": "SpaceX 합병을 위해 Tesla 주식을 샀나요? 이제 3가지 옵션이 있습니다."
        }
       ]
      },
@@ -5801,29 +5807,23 @@
       "close": 141.22,
       "change_pct": 2.5,
       "volume": 377201600,
-      "reason": {
-       "title": "엔비디아 하락에 베팅했던 마이클 버리…이번엔 상승에 돈 걸었다, 왜?",
-       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KTDl4WkdFVjJibHd1Qm9HclJ1S3kyUGF4al83WWFKLVp4OFpveFV1ellqTFFnOEhPTVJ1dThwLTY5Yk8wZ1gyaEVTeWlkbnpXM1drUk1XWWlNNUwwSkFTbGhrMUVkQngwYXIwUkhMWlh4Z0XSAWZBVV95cUxNU1F4NHZtMVFCT09ROVB5UVZCQlZTU0RrbjV3cEtPTVB1NW5UMzZrV21IVlVYc01LdUJ6Z1pjMkh3QWYyOFVTMXFoUEhjZ3BqbHBJZWJGV19HYy1EYkpSbU9qemROWlE?oc=5",
-       "source": "동아일보",
-       "published": "2026-12-18T16:55:36+00:00",
-       "lang": "ko"
-      },
+      "reason": null,
       "news": [
        {
-        "title": "Should You Buy Nvidia Stock Before Jensen Huang's Next Keynote? Here's the Price Where I'd Load Up.",
-        "link": "https://www.fool.com/investing/2026/12/20/should-you-buy-nvidia-stock-before-jensen-huang-s-next-keynote-here-s-the-price-where-i-d-load-up/?.tsrc=rss",
+        "title": "Here's the Nvidia Stock Price I Expect When 2031 Ends",
+        "link": "https://www.fool.com/investing/2026/12/20/here-s-the-nvidia-stock-price-i-expect-when-2031-ends/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-20T05:20:02+00:00",
+        "published": "2026-12-20T09:05:01+00:00",
         "lang": "en",
-        "title_ko": "Jensen Huang의 다음 기조연설 전에 Nvidia 주식을 구매해야 합니까? 여기에 제가 올릴 가격이 있습니다."
+        "title_ko": "2031년이 끝날 때 예상되는 Nvidia 주가는 다음과 같습니다."
        },
        {
-        "title": "The 5 Biggest Risks Nvidia Faces Over the Next 5 Years",
-        "link": "https://www.fool.com/investing/2026/12/20/the-5-biggest-risks-nvidia-faces-over-the-next-5-years/?.tsrc=rss",
+        "title": "Democrats Take Control of Congress on Jan. 3. History Says Stocks Have Done This After Every Midterm Since 1950 — With 1 Catch.",
+        "link": "https://www.fool.com/investing/2026/12/20/democrats-take-control-of-congress-on-jan-3-history-says-stocks-have-done-this-after-every-midterm-since-1946-with-1-catch/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-20T05:20:02+00:00",
+        "published": "2026-12-20T08:38:01+00:00",
         "lang": "en",
-        "title_ko": "향후 5년 동안 Nvidia가 직면할 5가지 가장 큰 위험"
+        "title_ko": "민주당은 1월 3일에 의회를 장악합니다. 역사에 따르면 주식은 1950년 이후 매 중간고사 이후마다 이런 일을 해왔습니다. 단 한 번의 캐치도 있었습니다."
        }
       ]
      },
@@ -5923,13 +5923,13 @@
      }
     ],
     "live": false,
-    "fetched_at": "2026-12-20T05:31:29+00:00"
+    "fetched_at": "2026-12-20T09:39:00+00:00"
    }
   },
   "sectors": {
    "status": "ok",
-   "attempted_at": "2026-12-20T05:31:14+00:00",
-   "last_success_at": "2026-12-20T05:31:14+00:00",
+   "attempted_at": "2026-12-20T09:38:40+00:00",
+   "last_success_at": "2026-12-20T09:38:40+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-18",
@@ -6044,100 +6044,99 @@
      }
     ],
     "live": false,
-    "fetched_at": "2026-12-20T05:31:29+00:00"
+    "fetched_at": "2026-12-20T09:39:00+00:00"
    }
   },
   "news": {
    "status": "ok",
-   "attempted_at": "2026-12-20T05:31:14+00:00",
-   "last_success_at": "2026-12-20T05:31:14+00:00",
+   "attempted_at": "2026-12-20T09:38:40+00:00",
+   "last_success_at": "2026-12-20T09:38:40+00:00",
    "error": null,
    "data": {
     "items": [
      {
-      "title": "[2026 증시 실록] 4월호 해외편 | 나스닥 13거래일 연속 상승…월가, 전쟁 충격 딛고 신고가",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xUy1DRnQwdWtGTDhYZDBXTS02Z2J6bzUwTUZ4MzRORElhd3g3NGtaRUFNNHZ2bXRjck02Nmp1YjFEbUxleTlEZHpCVTJ3Vkl4TzMwVkxjaU1sbE5MeERMag?oc=5",
-      "source": "www.theconnectmoney.com",
-      "published": "2026-12-20T05:15:00+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "N.Y. governor to veto nation’s strictest ban on algorithmic pricing",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMlV5QWVLYmhVV1hEbzhOYzR2Um1rdVpmaXVMSXI4NTRQdVNZdUV5ZzZkUi1wbkpVM2pzSjVrT0EzTnVYWl84ZWdHalN5bU5lZksxV2JkcGxSejlZaGJsVWVZWkFVa0Q0RVY1dU1RQW40dm0tbFd3aGtXN0hZcTd2ZFhiYUc0SEJhTzhHZTN6MGFSZ25iUTRJVzZnS2VFbmozZ01yQjNXVU1tQ0gySnpZ?oc=5",
-      "source": "The Washington Post",
-      "published": "2026-12-20T05:04:06+00:00",
-      "lang": "en",
-      "title_ko": "뉴욕 주지사, 알고리즘 가격 책정에 대한 미국 내 가장 엄격한 금지 조치 거부권 행사"
-     },
-     {
-      "title": "앤트로픽, 상장 한 달 만에 시총 2조달러 돌파…12.8% 급등",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12dnJaaElNbkE4czRqX01iYm1hX3BSWDZsMzE3c0ctWWdzamQ1LURvZXlPQ1BydEF3ek1OZVBlQThob2t3OWJsTnZjOTVfYkxMRV8tSEpOZTJjM0VEeVhDQ1lFUm9UUUl6WEE?oc=5",
-      "source": "OBC 뉴스",
-      "published": "2026-12-20T04:14:26+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "‘본점 이전 반발’ 기업은행 노조...파업 결의대회 취소",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96WUxPNmRtZURLdFRSVWNYcTBvMGVDamRDNFV1TzZOVTZJWFVWRjZzQXpVOHF4aVZ3ZTZ2UTdVb0gxYVZBY20yT29wcl9nYlluQ1RiV0pHZU5weE1zZFJnb2ZjOGV0VlV1MWg3YmUtNA?oc=5",
-      "source": "전남일보|진일보",
-      "published": "2026-12-20T03:27:52+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "Amazon warns NYC delivery law could cost 5,000 jobs, add $5 per order",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQVFyOXhHM0ZiN2F5XzAtNHZvQVM3RjV0THBhVHVEcHVpQk8ySzJBUGY5ajFScjkzR1UyMkxjTXVIdWt5QzNmd3BLa3hXUTFTbGVCaUNzaU8tT09KWjVjekt4elJsekFNdE9ELUFoUHM1alF4UXJtQVlMbFNmQ1RjcnRST2Jld0JvdmfSAY8BQVVfeXFMTlFSNmpmcm5USkpVaVRWa0ZEUnNkdjBDdXdOWE90QVhSdTZCSjVsVzAxd0dnYlQxaWR0Q2VoWU5sbWdRUjRocnlWd0VRSFl5aWpMTV9rNDZyOEtCbXZuQU5UeFZBcXNIODFCQzZIQ1Fqd3dwNS1rTXlZWWgzTkJDdE5uWWxxdkZDamp2Qk9PbWs?oc=5",
-      "source": "NewsNation",
-      "published": "2026-12-20T03:27:49+00:00",
-      "lang": "en",
-      "title_ko": "아마존은 NYC 배송법으로 인해 5,000개의 일자리가 손실되고 주문당 5달러가 추가될 수 있다고 경고합니다."
-     },
-     {
-      "title": "아이온큐·리게티 등 美 양자컴퓨터주 일제히 10%대 상승",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oVm5SczNjU2R5RUVmZkRjbWtqTGtPYVBwOS1zdXlmU3VKUmhBWnc5N2J6SnIwX2ZlcE1zWUJGUGN1dGhsSzAyNm0xXzNYS2swOXZMa3BXNThsQllVWkxXZ25FMEdta3Fy?oc=5",
-      "source": "CBC뉴스",
-      "published": "2026-12-20T03:25:00+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "[주간증시전망] 성탄절 앞둔 코스피…美 물가·외국인 반도체주 매매 주목",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yYlk2b2ZlQnd0TnVsUGtBMmRUNzFkQjU3Z2g4ejM4WFlkQ2JTZjhQb0dBZEI4MXA1cEh3cVZLNEEzZ0ZUbEVWYXhMQ1RrcHg2b0tnVHlTVlM2dw?oc=5",
-      "source": "브릿지경제",
-      "published": "2026-12-20T03:14:00+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "Wells Fargo resets Nvidia stock price target",
-      "link": "https://www.thestreet.com/investing/stocks/wells-fargo-resets-nvidia-stock-price-target?.tsrc=rss",
+      "title": "Stop Expecting an Average Year From the S&P 500",
+      "link": "https://www.fool.com/investing/2026/12/20/stop-expecting-an-average-year-from-the-s-and-p-500/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-20T02:47:00+00:00",
+      "published": "2026-12-20T09:00:02+00:00",
       "lang": "en",
-      "title_ko": "Wells Fargo, 엔비디아 주가 목표 재설정"
+      "title_ko": "S&P 500의 평균 연도를 기대하지 마세요"
      },
      {
-      "title": "뉴욕증시 사흘째 상승에도 마이크론 급락…코스피는 5%대 반등",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE42TC04dks3aGowa3lqa2FtT0dseVdMQUZjTWUxTlNUb0NFbDBoSFZnSDFlU0ZWdzh5RC1WUVZHdTc3U096U3lOdk1wbw?oc=5",
-      "source": "재경일보",
-      "published": "2026-12-20T02:44:32+00:00",
+      "title": "Tom Lee Spots A Bullish Signal After Brutal Stock Rout, Asks ‘You Sure It Makes Sense To Be Bearish?’",
+      "link": "https://stocktwits.com/news-articles/markets/equity/tom-lee-bullish-signal-sp-500-after-brutal-stock-rout/cNdBvcIRadL?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-20T08:50:48+00:00",
+      "lang": "en",
+      "title_ko": "Tom Lee는 잔혹한 주식 폭락 이후 강세 신호를 발견하고 '약세를 보이는 것이 말이 됩니까?'라고 묻습니다."
+     },
+     {
+      "title": "美증시, 10월 고점 이후 시총 4.5조달러 증발⋯AI 강세장 지속 논란",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uOE5tcXN6aHZKYUdYM3dsTm9TNHV3NGVLUHdwaUJqaHhqMUNfRmY0Yk53RmV5WGE3Zk9vdDd3djNZdnI2TGtqdzBmV1dyd2NIcXl0Rw?oc=5",
+      "source": "이투데이",
+      "published": "2026-12-20T08:19:00+00:00",
       "lang": "ko"
      },
      {
-      "title": "자금 해외서 끌어오는 日 기업…외화채 발행액 국내채의 1.5배",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5nbWJmSjBCTUkyYjUxZnQwLUd0RUE0OFZuclJmWDBfNHBpaV9nRVhkMXRITWRLS0lVd3BIT1YtTXl0bnFkRDU3akFIMGRXbXln?oc=5",
+      "title": "외국인, 12월에만 12조 팔았다…韓 증시 컴백은 언제쯤?",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rMTRMRTlGMUgzdXRiNzRwZWJXRk84VDFJaE9xbmhvcUNUYU5OU29mOGJJbWhIY041SWMtTzlFakVRMkIzY1oyUUk3bDUydjlGblhVQjhhZ1JhUdIBWEFVX3lxTFBOWGtOckUxVm1PczZUMDUtYkhaZHJjLTA0dnJ1YmJoQXltaUJoVnJaeENLMkJ6TjJIN1NWbnF4V1ZrdkNpMWhOX2RDQXBpWklLUlJoTzBIT0c?oc=5",
+      "source": "아주경제",
+      "published": "2026-12-20T08:16:37+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "[이번주 증시] 산타랠리 마지막 관문…수출·美PCE에 쏠린 눈",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nWFhOX21SbkY5TUQ1VURaWDdSWEd1SldrM0w1aHhxdlNxREtPT2hHWVFmR0xoYVhRWnJWaU1FeTlQUmNKalYxM0JRRlVhMjFmUDdGLXNham05R1FpamxSSFBVaGV2SEphOHdlUg?oc=5",
+      "source": "뉴시안",
+      "published": "2026-12-20T08:12:33+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "\"역대급 돈잔치 벌였는데…\" 반도체 기업들 '먹구름'",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83Mmo1NkpBNDZPYy13cUdEQmlWWGswUXR1SmJ2a3Zpa0gzM2VOLVV5bjI1VEhWNmpQVDVqNDVkZmxtQmJNRVFFejh6X0JvNHpfWlRSUW5pcldYQQ?oc=5",
+      "source": "한국경제",
+      "published": "2026-12-20T08:07:17+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "[뉴욕환시-주간] 연준만 뚜렷한 매파 성향…日 연말 틈탄 개입 경계",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42UGdFR05mS0JLREg4TjVCTjVJVkM5ajVRZG55LXhKSHBvdl9vSm9vSkQwUXBnZS1uVUdOVi1ia1B6cFBtaGhiZDlId1Y5UGE5Mjh5RXcxc3k5VVUxdDlYRndBRnNpSU1TM19ScjN1ckQ?oc=5",
+      "source": "연합인포맥스",
+      "published": "2026-12-20T07:51:06+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "활황 美 증시 속 웃지 못하는 코인 관련주…연초대비 주가 반토막",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MdnFHZ09XU3RfZXNqLWplUkVNeHVZMTJReENqcDBzRTFxOWdEQkdGY29CaWdqQUc2by15Z2p6aGs2LUZKTTVac0c1UGZoVVJ6?oc=5",
       "source": "블루밍비트",
-      "published": "2026-12-20T02:36:30+00:00",
+      "published": "2026-12-20T07:49:32+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "하루 6.9% 급락한 은행주…“방어 매력 유효, 아웃퍼폼은 글쎄”",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jLVB1cFlER21oLV96TTBuMUZHMTRqMDVHdFgtU1VrbDA5S2tuelJlX2dkeVdRSHRuLTFnaGFuY1BKd19GTXJraEo3UkJzWEx5cndVbE5ZX1I2VVdWWEhQVFloc1Jnc3V1aHfSAW5BVV95cUxNOGN5V2hLNXFyQXVKOWJJNHhKM0hpcTl3SlRmWjZBMzFWOGp4OXo2cFpJZW02YkRvME03U3BFU3YwSlBBRnpPUkQzUVBycG5iYkVHR2czaDhyVUlaNTZURXlFSUNMZmNCS1B0YmxIQQ?oc=5",
+      "source": "파이낸셜투데이",
+      "published": "2026-12-20T07:29:35+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "닷컴버블 피한 버핏…26년 뒤 AI 열풍과 비교해보니",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9waUJHYmFyZlkzeGRHdXljOHp3YkVZLTVuSWc5eXlibDNNcFI3c0pISjJQb1BOYTZWQjNweFphUk16WFByY05aaGFsSXppbkF5Yi0yMjAzRTVIcll2aC1TOVlsVUdHZWJqWC13NDFONA?oc=5",
+      "source": "전남일보|진일보",
+      "published": "2026-12-20T07:07:50+00:00",
       "lang": "ko"
      }
     ],
     "keywords": [
      {
       "word": "fed",
-      "count": 12,
+      "count": 10,
       "ko": "연준"
      },
      {
-      "word": "rate",
+      "word": "nvidia",
       "count": 6,
-      "ko": "금리"
+      "ko": "엔비디아"
      },
      {
       "word": "inflation",
@@ -6145,49 +6144,19 @@
       "ko": "인플레이션"
      },
      {
-      "word": "interest",
+      "word": "pay",
       "count": 5,
       "ko": null
      },
      {
-      "word": "nvidia",
-      "count": 5,
-      "ko": "엔비디아"
-     },
-     {
-      "word": "president",
-      "count": 5,
-      "ko": null
-     },
-     {
-      "word": "rates",
+      "word": "rate",
       "count": 5,
       "ko": "금리"
-     },
-     {
-      "word": "trump",
-      "count": 5,
-      "ko": "트럼프"
-     },
-     {
-      "word": "anthropic",
-      "count": 4,
-      "ko": "앤트로픽"
-     },
-     {
-      "word": "buy",
-      "count": 4,
-      "ko": "매수"
      },
      {
       "word": "china",
       "count": 4,
       "ko": "중국"
-     },
-     {
-      "word": "chip",
-      "count": 4,
-      "ko": "반도체"
      },
      {
       "word": "cost",
@@ -6200,8 +6169,38 @@
       "ko": null
      },
      {
+      "word": "interest",
+      "count": 4,
+      "ko": null
+     },
+     {
       "word": "key",
       "count": 4,
+      "ko": null
+     },
+     {
+      "word": "president",
+      "count": 4,
+      "ko": null
+     },
+     {
+      "word": "s&p",
+      "count": 4,
+      "ko": "S&P"
+     },
+     {
+      "word": "trump",
+      "count": 4,
+      "ko": "트럼프"
+     },
+     {
+      "word": "anthropic",
+      "count": 3,
+      "ko": "앤트로픽"
+     },
+     {
+      "word": "ban",
+      "count": 3,
       "ko": null
      }
     ],
@@ -6210,8 +6209,8 @@
   },
   "calendar": {
    "status": "ok",
-   "attempted_at": "2026-12-20T05:31:14+00:00",
-   "last_success_at": "2026-12-20T05:31:14+00:00",
+   "attempted_at": "2026-12-20T09:38:40+00:00",
+   "last_success_at": "2026-12-20T09:38:40+00:00",
    "error": null,
    "data": {
     "today_et": "2026-12-20",

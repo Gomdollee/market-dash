@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-22T06:57:10+00:00",
+ "generated_at": "2026-12-22T10:37:43+00:00",
  "sections": {
   "fx": {
    "status": "ok",
-   "attempted_at": "2026-12-22T06:57:10+00:00",
-   "last_success_at": "2026-12-22T06:57:10+00:00",
+   "attempted_at": "2026-12-22T10:37:43+00:00",
+   "last_success_at": "2026-12-22T10:37:43+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-22",
-    "rate": 1342.12,
+    "rate": 1339.17,
     "prev_rate": 1342.4,
     "prev_date": "2026-12-21",
-    "change_pct": -0.02,
+    "change_pct": -0.24,
     "summary": [
-     "환율이 0.3원 내렸어요 (1달러 = 1,342원).",
+     "환율이 3원 내렸어요 (1달러 = 1,339원).",
      "달러가 싸지면, 미국 주식을 원화로 따진 가치는 줄어들어요."
     ],
     "source": "Yahoo Finance"
@@ -21,8 +21,8 @@
   },
   "nasdaq": {
    "status": "ok",
-   "attempted_at": "2026-12-22T06:57:10+00:00",
-   "last_success_at": "2026-12-22T06:57:10+00:00",
+   "attempted_at": "2026-12-22T10:37:43+00:00",
+   "last_success_at": "2026-12-22T10:37:43+00:00",
    "error": null,
    "data": {
     "name": "나스닥 종합",
@@ -1741,13 +1741,13 @@
      "summary": "원화로 투자했다면 나스닥 지수는 +0.79%예요 (달러 기준 +0.52% + 환율 +0.27% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-22T06:57:28+00:00"
+    "fetched_at": "2026-12-22T10:38:00+00:00"
    }
   },
   "sp500": {
    "status": "ok",
-   "attempted_at": "2026-12-22T06:57:10+00:00",
-   "last_success_at": "2026-12-22T06:57:10+00:00",
+   "attempted_at": "2026-12-22T10:37:43+00:00",
+   "last_success_at": "2026-12-22T10:37:43+00:00",
    "error": null,
    "data": {
     "name": "S&P 500",
@@ -3299,21 +3299,21 @@
      "summary": "원화로 투자했다면 S&P 500 지수는 +0.93%예요 (달러 기준 +0.66% + 환율 +0.27% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-22T06:57:28+00:00"
+    "fetched_at": "2026-12-22T10:38:00+00:00"
    }
   },
   "gold": {
    "status": "ok",
-   "attempted_at": "2026-12-22T06:57:10+00:00",
-   "last_success_at": "2026-12-22T06:57:10+00:00",
+   "attempted_at": "2026-12-22T10:37:43+00:00",
+   "last_success_at": "2026-12-22T10:37:43+00:00",
    "error": null,
    "data": {
     "name": "국제 금값",
     "short": "금",
     "kind": "commodity",
     "gold_krw": {
-     "per_don": 584226,
-     "per_gram": 155794
+     "per_don": 581521,
+     "per_gram": 155072
     },
     "five_year": {
      "since": "2021-12-22",
@@ -4364,7 +4364,7 @@
       ],
       [
        "2026-12-22",
-       3610.5
+       3601.7
       ]
      ],
      "drawdowns": [
@@ -4438,8 +4438,8 @@
        "recovered": null,
        "current": {
         "date": "2026-12-22",
-        "value": 3610.5,
-        "from_end_pct": 2.71
+        "value": 3601.7,
+        "from_end_pct": 2.45
        }
       },
       {
@@ -4715,57 +4715,57 @@
      "desc": "역사적으로도 드문 큰 하락이에요."
     },
     "summary": [
-     "금 값은 지난 거래일에 0.70% 내렸어요.",
-     "최고점보다 32.1% 낮은 '깊은 약세장' 상태예요.",
-     "'역사적 폭락' 단계(-40%)까지 7.9%p 더 떨어지면 도달해요."
+     "금 값은 지난 거래일에 0.94% 내렸어요.",
+     "최고점보다 32.3% 낮은 '깊은 약세장' 상태예요.",
+     "'역사적 폭락' 단계(-40%)까지 7.7%p 더 떨어지면 도달해요."
     ],
     "symbol": "GC=F",
     "as_of": "2026-12-22",
     "prev_date": "2026-12-21",
-    "close": 3610.5,
+    "close": 3601.7,
     "prev_close": 3635.9,
-    "change_pct": -0.7,
+    "change_pct": -0.94,
     "peak": {
      "value": 5318.4,
      "date": "2026-01-29"
     },
-    "drawdown_pct": -32.11,
+    "drawdown_pct": -32.28,
     "gauge": {
      "prev_line": -30.0,
      "next_line": -40.0,
-     "remaining_pp": 7.89,
-     "progress": 0.2113
+     "remaining_pp": 7.72,
+     "progress": 0.2279
     },
     "krw": {
-     "change_pct": -0.72,
-     "fx_change_pct": -0.02,
-     "fx_now": 1342.12,
+     "change_pct": -1.18,
+     "fx_change_pct": -0.24,
+     "fx_now": 1339.17,
      "fx_prev": 1342.4,
-     "summary": "원화로 투자했다면 금 값은 -0.72%예요 (달러 기준 -0.70% + 환율 -0.02% 효과)."
+     "summary": "원화로 투자했다면 금 값은 -1.18%예요 (달러 기준 -0.94% + 환율 -0.24% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-22T06:57:28+00:00"
+    "fetched_at": "2026-12-22T10:38:00+00:00"
    }
   },
   "fear_greed": {
    "status": "ok",
-   "attempted_at": "2026-12-22T06:57:10+00:00",
-   "last_success_at": "2026-12-22T06:57:10+00:00",
+   "attempted_at": "2026-12-22T10:37:43+00:00",
+   "last_success_at": "2026-12-22T10:37:43+00:00",
    "error": null,
    "data": {
-    "score": 40.14,
-    "as_of": "2026-12-22T01:00:00+00:00",
+    "score": 54.26,
+    "as_of": "2026-12-22T10:18:01+00:00",
     "prev_close": 40.14,
     "week_ago": 24.03,
     "month_ago": 18.59,
     "year_ago": 54.89,
     "zone": {
-     "label": "공포",
-     "desc": "불안한 분위기라 조심스럽게 사고파는 중이에요.",
-     "level": 1
+     "label": "중립",
+     "desc": "겁도 욕심도 크지 않은 보통 분위기예요.",
+     "level": 2
     },
     "summary": [
-     "투자자 심리는 100점 만점에 40점, '공포' 상태예요."
+     "투자자 심리는 100점 만점에 54점, '중립' 상태예요."
     ],
     "history": [
      [
@@ -5142,33 +5142,33 @@
      ],
      [
       "2026-12-21",
-      40.14
+      54.26
      ],
      [
       "2026-12-22",
-      40.14
+      54.26
      ]
     ]
    }
   },
   "vix": {
    "status": "ok",
-   "attempted_at": "2026-12-22T06:57:10+00:00",
-   "last_success_at": "2026-12-22T06:57:10+00:00",
+   "attempted_at": "2026-12-22T10:37:43+00:00",
+   "last_success_at": "2026-12-22T10:37:43+00:00",
    "error": null,
    "data": {
-    "as_of": "2026-12-21",
-    "close": 17.0,
-    "prev_close": 17.39,
-    "change": -0.39,
-    "change_pct": -2.24,
+    "as_of": "2026-12-22",
+    "close": 17.77,
+    "prev_close": 17.0,
+    "change": 0.77,
+    "change_pct": 4.53,
     "zone": {
      "label": "보통",
      "desc": "평소 수준의 출렁임이에요 (장기 평균 약 19~20).",
      "level": 1
     },
     "summary": [
-     "공포지수(VIX)는 17.0, '보통' 수준이에요."
+     "공포지수(VIX)는 17.8, '보통' 수준이에요."
     ],
     "history": [
      [
@@ -5434,16 +5434,20 @@
      [
       "2026-12-21",
       17.0
+     ],
+     [
+      "2026-12-22",
+      17.77
      ]
     ],
     "live": false,
-    "fetched_at": "2026-12-22T06:57:28+00:00"
+    "fetched_at": "2026-12-22T10:38:00+00:00"
    }
   },
   "movers": {
    "status": "ok",
-   "attempted_at": "2026-12-22T06:57:10+00:00",
-   "last_success_at": "2026-12-22T06:57:10+00:00",
+   "attempted_at": "2026-12-22T10:37:43+00:00",
+   "last_success_at": "2026-12-22T10:37:43+00:00",
    "error": null,
    "data": {
     "universe": "나스닥-100",
@@ -5457,7 +5461,13 @@
       "close": 173.65,
       "change_pct": 4.79,
       "volume": 22318600,
-      "reason": null,
+      "reason": {
+       "title": "쇼피파이 주가 5% 가까이 상승···AI 쇼핑 에이전트·목표주가 상향 주목",
+       "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNY09BeU11MGZwM0RRdnFZcHlYay1vMW56MmJzM1lvTkttZnBMTlBTNmVtblMtLW9lYTQ3M0FHVDlVeExsem9PZUk1d3RSS0FDWXZMOXRFdkRzaEhCU0k2MmVwdDk0Y1J3SzdXMlNyaWtXT19XZ2h5MkJwa2hsXzE5ZlpUZXB2LXhMcFo5SXhFRHlZdFRQMzV4aWpSQW1GUHR3cEEzMlE1Z1lGdG9oZ0dvUktSaE9WUTVOX1pzdnVPV0RlOU43bVJJX1ZQNTZ5NVlQMk5peVc2UU9NUUNSYm84YVZLb0dCMjhpaDMzSjJQM2dvUlhQVS1tNER3Y055ODQtVUJzQkZYV0k2eUNxZWRveEZmdkZmWU44V0dURXJmYkhtVDUyT0hTU0ZUWHlNbkFGS08yUHNFcjU?oc=5",
+       "source": "Benzinga",
+       "published": "2026-12-22T01:27:42+00:00",
+       "lang": "ko"
+      },
       "news": [
        {
         "title": "Shopify Website Development Launch Checks Cover the Product Facts Shopping Engines Read",
@@ -5546,12 +5556,12 @@
       "change_pct": 2.8,
       "volume": 5404800,
       "reason": {
-       "title": "Fortinet (NASDAQ:FTNT) Shares Up 2.8% on Analyst Upgrade",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNWJySExkYmZfZmk1NWFUZ0s3ZmtOdUg1RXJueGpMOHh0VzR4WFlZT29BUlI2dWo1OERrOVdlUU1VbFJZQkJjeGxNWE1GZHJuZXB2WTFES0NsdFpuLXVVUm5yV1g5ZHZvSlRQNU53aE5pSjVtcmJIYmJnY0xDLXRMTEZVbzVqVmpiYThacEtNbGtSRjJxeVd3RS1CMHlWRDQ5dVZac2RnZ0REaDI4d243dXpB?oc=5",
-       "source": "MarketBeat",
-       "published": "2026-12-21T22:14:30+00:00",
+       "title": "Firewalls Back in Focus as Fortinet (NASDAQ:FTNT) Gains on a Day of Government-Portal Breaches",
+       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcmlyZXpfSVVfM1BEUVlFR29QR3MxQ0wwcS0xWDFJR0cyNm04Y0d5N25oN3FKS0d5cUtBak14blo1WHhETThPblRjZlVDU2R4UGdmOUlMTWpybTdsTnUxMGxOa3E1Q0w0TmpKS3JCNDU0WGNTV05la1lIR3JxR0ktczhEQS1tSWhIdUVraVl5RlNqSi1LSjIzWURFcUtqLVF0Zm04SURGbUJMVFV4aEY5ZXBLZ3ZURXF4WVJ3TFdYZXdtcnNnY2c?oc=5",
+       "source": "kalkine.com",
+       "published": "2026-12-21T12:28:00+00:00",
        "lang": "en",
-       "title_ko": "Fortinet(NASDAQ:FTNT), 분석가 업그레이드로 주가 2.8% 상승"
+       "title_ko": "Fortinet(NASDAQ:FTNT)이 정부 포털 침해 사건으로 인해 방화벽에 다시 주목을 받고 있습니다."
       },
       "news": [
        {
@@ -5588,20 +5598,20 @@
       },
       "news": [
        {
-        "title": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight As Markets Hope For Santa Claus Rally — SPCX, PLTR, GLD, SKHY In Focus",
-        "link": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-futures-climb-nasdaq-futures-slip-overnight-as-markets-hope-for-santa-claus-rally-spcx-pltr-gld-skhy-in-focus/cNdhRTCRaEH?.tsrc=rss",
+        "title": "Better Bargain AI Stock For 2027: Nvidia vs. Alphabet",
+        "link": "https://www.fool.com/investing/2026/12/22/better-bargain-ai-stock-for-2027-nvidia-vs-alphabet/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-22T03:39:42+00:00",
+        "published": "2026-12-22T10:30:01+00:00",
         "lang": "en",
-        "title_ko": "다우, S&P 500 선물 상승, 나스닥 선물은 시장이 산타클로스 랠리를 기대하면서 밤새 하락했습니다 — SPCX, PLTR, GLD, SKHY 집중"
+        "title_ko": "2027년 더 나은 AI 주식 할인: Nvidia vs. Alphabet"
        },
        {
-        "title": "Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost?",
-        "link": "https://www.fool.com/investing/2026/12/21/is-alphabet-stock-a-buy-after-google-s-gemini-tied-claude-opus-on-an-ai-test-at-about-a-third-of-the-cost/?.tsrc=rss",
+        "title": "1 \"Magnificent Seven\" Stock to Buy Confidently in 2027, and 2 to Avoid",
+        "link": "https://www.fool.com/investing/2026/12/22/1-magnificent-seven-stock-to-buy-confidently-in-2027-and-2-to-avoid/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-22T01:43:02+00:00",
+        "published": "2026-12-22T10:21:01+00:00",
         "lang": "en",
-        "title_ko": "Google의 Gemini가 AI 테스트에서 Claude Opus와 동점을 이룬 후 약 1/3의 비용으로 Alphabet 주식을 매수할 수 있나요?"
+        "title_ko": "2027년 자신있게 매수해야 할 '매그니피센트 세븐' 주식 1위, 피해야 할 주식 2위"
        }
       ]
      }
@@ -5618,7 +5628,7 @@
        "title": "아스테라 랩스, 월요일 주가 6% 이상 급락한 이유는?",
        "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNYnhldDRqeEl3bllhb2FfUHlFVGd4ZHRGTlZ4Vk9SRTNZMUJpS2lzWGQtQjIxTzVyZmhmTGdhT3duTWNna1QxWmlNN1J1NkhmQlhKVm1IUWJkUWhQVC1ZeGZWZ1NJdTRlelN2OFJJX3lMVTB4bEhmTnlnVkhEMHhZRFVrRDR2SEp3WDFhTUZvUUJ0TGdiRXRiUGQtYTRUWW1jTGxneFM4ODB3bExlQ3VzZlRKakNaNEUtSWdwQXBqaE51MjlKZWpQSFNqV2plOXdpLS02SFdWM0F5QWVkVnNCaUc2RlhTdlh6M2ZKRTV0b2VaSU9tUm9ObDJGd2l0ZkE3Vkp2bWxTb1lNbG94djVzLTdBdUdtYUJiVFpfYm1KckdHRkItOEtreGZIVUpsRzg1MmpfbnBMRExIUEQySExPMDZPNA?oc=5",
        "source": "Benzinga",
-       "published": "2026-12-22T02:26:15+00:00",
+       "published": "2026-12-22T02:27:47+00:00",
        "lang": "ko"
       },
       "news": [
@@ -5651,7 +5661,7 @@
        "title": "네비우스, 월요일 주가 6% 하락한 이유는?",
        "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNZURFamhpcDl4Z2ZrdEctRzFlcmJJWmFPYlFMSDEybndUWldrWFN6QWZBeUxGUDVUNDBzYnI3S2FPdXIwWEd5aXB3T0psQnctM3UtejJSeVFHTWQ2X1owSXRRamJkMjVYckFmaHlyd1JDYXJMQ1NXdlB5YnRtM1dKbG9oTkdCTU5wZHlBR29QQmtJX0c1eXA3MnBScmt6SVQyalpnSXRRYlBJTVZhTnQzbTBuazV0VGpuYU4zMnpTLU9oZko1N0x2WUxUbjlvbkVSYkR1RjNLa0tkMndQOWVpMnRSTkowbXdjallRdGdrWGhmWUg5NmJJMzU3OGZIdWhmMGprQWY1SlFXRlBja0o3cQ?oc=5",
        "source": "Benzinga",
-       "published": "2026-12-22T02:54:23+00:00",
+       "published": "2026-12-22T03:22:30+00:00",
        "lang": "ko"
       },
       "news": [
@@ -5757,20 +5767,20 @@
       },
       "news": [
        {
+        "title": "How Tighter China Export Rules Will Impact Lam Research (LRCX) Investors",
+        "link": "https://finance.yahoo.com/technology/articles/tighter-china-export-rules-impact-090953173.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-22T09:09:53+00:00",
+        "lang": "en",
+        "title_ko": "더욱 엄격해진 중국 수출 규정이 Lam Research(LRCX) 투자자에게 미치는 영향"
+       },
+       {
         "title": "Chip Equipment Stocks Are Falling On New China Export Rules But Retail Traders Are Turning Bullish On AMAT, LRCX – EU Pushes Back Over Potential ASML Impact",
         "link": "https://stocktwits.com/news-articles/markets/equity/chip-stocks-are-falling-on-new-china-export-rules/cNdW6pqRaEq?.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2026-12-22T02:49:37+00:00",
         "lang": "en",
         "title_ko": "칩 장비 재고는 새로운 중국 수출 규정으로 인해 하락하고 있지만 소매 거래자들은 AMAT, LRCX에 대해 강세를 보이고 있습니다. EU는 잠재적인 ASML 영향에 대해 반발하고 있습니다."
-       },
-       {
-        "title": "KLA Sinks 6% as Senate Passes China Chip Export Bill: Schumer Calls It “A Giant Stop Sign”",
-        "link": "https://www.tikr.com/blog/kla-sinks-6-as-senate-passes-china-chip-export-bill-schumer-calls-it-a-giant-stop-sign?ref=yahoofinance&tlnk=yf-261221-qhrcc37g&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-21T16:50:44+00:00",
-        "lang": "en",
-        "title_ko": "KLA는 상원이 중국 칩 수출 법안을 통과시키면서 6% 하락했습니다: Schumer는 이를 \"거대한 정지 신호\"라고 부릅니다."
        }
       ]
      }
@@ -5792,20 +5802,20 @@
       },
       "news": [
        {
-        "title": "Michael Burry Vs. Steve Eisman — The ‘Big Short’ Investors Saw Trouble In AI Stocks But Had Very Different NVDA, MU And AAPL Bets In 2026",
-        "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-steve-eisman-nvidia-micron-apple-2026-stock-bets/cNdh37lRa4R?.tsrc=rss",
+        "title": "Better Bargain AI Stock For 2027: Nvidia vs. Alphabet",
+        "link": "https://www.fool.com/investing/2026/12/22/better-bargain-ai-stock-for-2027-nvidia-vs-alphabet/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-22T06:15:06+00:00",
+        "published": "2026-12-22T10:30:01+00:00",
         "lang": "en",
-        "title_ko": "마이클 버리 대. Steve Eisman — '빅 숏' 투자자들은 AI 주식에서 어려움을 겪었지만 2026년에는 매우 다른 NVDA, MU 및 AAPL 베팅을 했습니다"
+        "title_ko": "2027년 더 나은 AI 주식 할인: Nvidia vs. Alphabet"
        },
        {
-        "title": "Jensen Huang Says AI Models Need to Be ‘Practically Free’ to Keep Us Safe as Cybersecurity Threats Mount",
-        "link": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-says-ai-models-051850990.html?.tsrc=rss",
+        "title": "3 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Nvidia 10 Years From Now",
+        "link": "https://www.fool.com/investing/2026/12/22/3-artificial-intelligence-ai-stocks-that-could-be-worth-more-than-nvidia-10-years-from-now/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-22T05:18:50+00:00",
+        "published": "2026-12-22T10:11:02+00:00",
         "lang": "en",
-        "title_ko": "Jensen Huang은 사이버 보안 위협이 증가함에 따라 우리를 안전하게 보호하려면 AI 모델이 '실질적으로 무료'여야 한다고 말합니다."
+        "title_ko": "10년 후에 엔비디아보다 가치가 더 높아질 수 있는 인공지능(AI) 주식 3가지"
        }
       ]
      },
@@ -5825,20 +5835,20 @@
       },
       "news": [
        {
-        "title": "The Biggest Risks for Nvidia, Anthropic, and SpaceX Heading Into 2027",
-        "link": "https://www.fool.com/investing/2026/12/21/the-biggest-risks-for-nvidia-anthropic-and-spacex-heading-into-2027/?.tsrc=rss",
+        "title": "SpaceX Distributes its Stock to Over 9 Million Kids With Trump Accounts",
+        "link": "https://www.fool.com/investing/2026/12/22/spacex-distributes-its-stock-to-over-9-million-kids-with-trump-accounts/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-22T04:44:01+00:00",
+        "published": "2026-12-22T10:18:25+00:00",
         "lang": "en",
-        "title_ko": "2027년으로 향하는 Nvidia, Anthropic 및 SpaceX의 가장 큰 위험"
+        "title_ko": "SpaceX는 Trump 계정을 사용하여 900만 명 이상의 어린이에게 주식을 배포합니다."
        },
        {
-        "title": "EXCLUSIVE: Elon Musk Wants AI Data Centers in Space, but Lonestar CEO Says Orbit Is Better Suited to Data Storage",
-        "link": "https://finance.yahoo.com/technology/ai/articles/exclusive-elon-musk-wants-ai-043006421.html?.tsrc=rss",
+        "title": "After going big, can tech IPOs go wide?",
+        "link": "https://pitchbook.com/news/articles/after-going-big-can-tech-ipos-go-wide?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-22T04:30:06+00:00",
+        "published": "2026-12-22T08:05:00+00:00",
         "lang": "en",
-        "title_ko": "독점: Elon Musk는 우주에 AI 데이터 센터를 원하지만 Lonestar CEO는 Orbit이 데이터 저장에 더 적합하다고 말합니다."
+        "title_ko": "크게 성장한 후 기술 IPO가 확대될 수 있습니까?"
        }
       ]
      },
@@ -5858,12 +5868,12 @@
       },
       "news": [
        {
-        "title": "Opinion: Memory Stocks Are “Starting to Look Interesting” After Their Derating. Micron Is Where That Starts",
-        "link": "https://www.tikr.com/blog/opinion-memory-stocks-are-starting-to-look-interesting-after-their-derating-micron-is-where-that-starts?ref=yahoofinance&tlnk=yf-261221-8pxp6937&.tsrc=rss",
+        "title": "NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Rentals",
+        "link": "https://stocktwits.com/news-articles/markets/equity/nvda-mu-sndk-apld-china-pushback-us-chip-bill-gpu-rentals/cNdhEGzRa4d?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-22T00:36:31+00:00",
+        "published": "2026-12-22T06:45:07+00:00",
         "lang": "en",
-        "title_ko": "의견: 메모리 주식은 디레이팅 이후 \"흥미로워 보이기 시작\"하고 있습니다. 마이크론은 그것이 시작되는 곳입니다"
+        "title_ko": "NVDA, MU, SNDK, APLD 밤새 하락 - 중국은 GPU 임대를 목표로 하는 미국 칩 법안에 대한 반발을 고려하고 있는 것으로 알려짐"
        },
        {
         "title": "Sandisk (SNDK) Stock Could Be Undervalued On Current Earnings",
@@ -5891,20 +5901,20 @@
       },
       "news": [
        {
-        "title": "3 Intel ETFs That Hold It Very Differently",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/3-intel-etfs-hold-very-211050784.html?.tsrc=rss",
+        "title": "Market Chatter: Intel Secures Major China AI Chip Commitments From Tech Giants",
+        "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-intel-secures-major-092857615.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-21T21:10:50+00:00",
+        "published": "2026-12-22T09:28:57+00:00",
         "lang": "en",
-        "title_ko": "매우 다르게 보유하고 있는 3가지 인텔 ETF"
+        "title_ko": "시장 잡담: 인텔, 거대 기술 기업으로부터 중국의 주요 AI 칩 약속 확보"
        },
        {
-        "title": "Glass Materials for Advanced Semiconductor Packaging Report 2027-2037: AI and HPC Demand Drives Shift to Glass Core Substrates and Interposers, Profiling Corning, Intel, AGC & 77 Other Key Players",
-        "link": "https://finance.yahoo.com/technology/articles/glass-materials-advanced-semiconductor-packaging-201800354.html?.tsrc=rss",
+        "title": "INTC, NVDA Stocks In Focus: Nvidia’s China Setback Reportedly Opens A $20B Door For Intel",
+        "link": "https://stocktwits.com/news-articles/markets/equity/intc-nvda-stocks-in-focus-nvidia-china-setback-opens-20-billion-door-for-intel/cNdh9X2Ra4g?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-21T20:18:00+00:00",
+        "published": "2026-12-22T09:27:25+00:00",
         "lang": "en",
-        "title_ko": "첨단 반도체 패키징용 유리 재료 보고서 2027~2037: AI 및 HPC 수요로 인해 유리 코어 기판 및 인터포저로 전환, Corning, Intel, AGC 및 77개 기타 주요 업체 프로파일링"
+        "title_ko": "INTC, NVDA 주식에 초점: Nvidia의 중국 좌절로 인해 Intel에 200억 달러의 문이 열린 것으로 알려짐"
        }
       ]
      },
@@ -5943,13 +5953,13 @@
      }
     ],
     "live": false,
-    "fetched_at": "2026-12-22T06:57:28+00:00"
+    "fetched_at": "2026-12-22T10:38:00+00:00"
    }
   },
   "sectors": {
    "status": "ok",
-   "attempted_at": "2026-12-22T06:57:10+00:00",
-   "last_success_at": "2026-12-22T06:57:10+00:00",
+   "attempted_at": "2026-12-22T10:37:43+00:00",
+   "last_success_at": "2026-12-22T10:37:43+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-21",
@@ -6064,104 +6074,121 @@
      }
     ],
     "live": false,
-    "fetched_at": "2026-12-22T06:57:28+00:00"
+    "fetched_at": "2026-12-22T10:38:00+00:00"
    }
   },
   "news": {
    "status": "ok",
-   "attempted_at": "2026-12-22T06:57:10+00:00",
-   "last_success_at": "2026-12-22T06:57:10+00:00",
+   "attempted_at": "2026-12-22T10:37:43+00:00",
+   "last_success_at": "2026-12-22T10:37:43+00:00",
    "error": null,
    "data": {
     "items": [
      {
-      "title": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-22T06:06:54+00:00",
+      "title": "Better Bargain AI Stock For 2027: Nvidia vs. Alphabet",
+      "link": "https://www.fool.com/investing/2026/12/22/better-bargain-ai-stock-for-2027-nvidia-vs-alphabet/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T10:30:01+00:00",
       "lang": "en",
-      "title_ko": "Anthropic은 AI 자율성과 자기 개선을 억제하기 위한 새로운 보호 장치를 공개합니다."
+      "title_ko": "2027년 더 나은 AI 주식 할인: Nvidia vs. Alphabet"
+     },
+     {
+      "title": "Selloff in Chip Stocks Puts Year-End Rally on Hold: Markets Wrap",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNTY0WnI4dFZFcmNnUW9UaS1EeGlsZnNJMWF6Vi1nbktQSWpiRUlKMmwwdnh1R0VzSldLMTlrT0pfYWV0Rzg3RXlnR0txQVA3WGRTUEVVMnI4cW1ORnRLNHM3X040OUtRQThaU0VyallDMlpCSjdRdTdMdEJCQnNRWFlyZzFYU1lEUDE2dERqa3pYWjA?oc=5",
+      "source": "Bloomberg.com",
+      "published": "2026-12-22T10:29:56+00:00",
+      "lang": "en",
+      "title_ko": "칩 주식 매각으로 연말 반등 중단: 시장 랩"
+     },
+     {
+      "title": "Asian shares weaken as US chip curb sours AI mood",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-22T10:18:56+00:00",
+      "lang": "en",
+      "title_ko": "미국 칩 규제로 AI 분위기 악화로 아시아 증시 약세"
      },
      {
       "title": "Stock futures mixed as investors assess the tech rally's staying power: Live updates",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05TTNZMEhxUm44N0dSWHZDd2dpb1FlSmpnMUhwb3VESHdDNGpzTTFOdWxna3dOaWJSdWNpSWRyYUtEV29NNWtYUFNoZGZtN3B3OFZmbFRZS2dMVWVDbUI0dkh4TEVYV1p6OWVBS0dVSkxKdnF2OWVz0gF8QVVfeXFMTWNIZGk3NnU4blRySTdmMzBTUTJ5VzNNNlZEbVUybmtUMzJ0SHJ6cHJmWndBWGxGN21sS1VVTGVyZEdMTFJWcmZCU2IzODk3Zkx6Q0V4N2I3T25ZazVsYzBzamxJZF9xQkRsbzhrQmw5d0E5cGxVU0FjSXVaSw?oc=5",
       "source": "CNBC",
-      "published": "2026-12-22T06:05:33+00:00",
+      "published": "2026-12-22T10:02:24+00:00",
       "lang": "en",
       "title_ko": "투자자들이 기술 랠리의 지속력을 평가함에 따라 주식 선물이 혼재됨: 실시간 업데이트"
      },
      {
-      "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-      "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-      "source": "CNBC",
-      "published": "2026-12-22T05:53:00+00:00",
-      "lang": "en",
-      "title_ko": "위험의 대가: 허리케인, 전쟁, 엘니뇨 속에서 보험사의 2027년 전망"
-     },
-     {
-      "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42UnZCbTNOeW5WdkpxN1JpM2RiT3B3MnIxazFHZjhnVFNYc2xjYWlkd2I4eTNRSTY2eDNhM0lOdjVUZ0w2ak1zUzhIV094U1hzU2NsX2k2QzlfWXp3eTBjNVBOMVlLMXIxLVdjLU9sOHJxdldfb0Y5Y3VjdllJUQ?oc=5",
-      "source": "The New York Times",
-      "published": "2026-12-22T05:42:00+00:00",
-      "lang": "en",
-      "title_ko": "하원, 칩 수출 제한 강화에 만장일치로 투표"
-     },
-     {
-      "title": "Cloudflare Surged by More Than 70% This Year. Is It Still a Buy in 2027?",
-      "link": "https://www.fool.com/investing/2026/12/22/cloudflare-surged-by-more-than-70-this-year-is-it-still-a-buy-in-2027/?.tsrc=rss",
+      "title": "Is VOO Still the Best S&P 500 ETF to Own in 2027? Here's My Honest Assessment.",
+      "link": "https://www.fool.com/investing/2026/12/22/is-voo-still-the-best-sp-500-etf-to-own-in-2027-heres-my-honest-assessment/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-22T05:20:01+00:00",
+      "published": "2026-12-22T09:58:01+00:00",
       "lang": "en",
-      "title_ko": "Cloudflare는 올해 70% 이상 급증했습니다. 2027년에도 여전히 매수세인가요?"
+      "title_ko": "VOO는 2027년에도 여전히 최고의 S&P 500 ETF입니까? 여기 내 솔직한 평가가 있습니다."
      },
      {
-      "title": "아시아 증시 혼조세…투자자들 AI 랠리 지속성 저울질",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMnhPX1pkZ0hMcktSa1VnUG9Wa1lCOWVzY2RtT0pZZ1UtdUNGaXAwX1JEODFGSUJfTmdKUjF1eEs4UzY0d2hhX25zcjg2Y1dKWGgzWFkyUy1TTDY5NUNISDRLZ1dnbVhHUmN3XzRFdzdlRFdiWVRGay1aRVlOcDNxUA?oc=5",
-      "source": "이데일리",
-      "published": "2026-12-22T05:17:59+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "[2026 증시 실록] 6월호 해외편 | 반도체의 추락과 스페이스X의 등장…엇갈린 뉴욕증시",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yS05EM3BIWG5wWmR0ekRYcHBrelBwc2NCckdvOGZvWkhXWFh4MVgxMEhFcEFqSHpDeTJFUHM3MGhUZGs1bGgtbUhjYmtmNTZZalZHbDVjQ2NPdzhJbUJhQg?oc=5",
-      "source": "https://www.theconnectmoney.com/",
-      "published": "2026-12-22T05:16:00+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "Asian stocks fall as chipmakers retreat after U.S. export-control vote",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-chipmakers-retreat-044221495.html?.tsrc=rss",
+      "title": "Nasdaq futures dip; Congress passes new chip export curbs - what’s moving markets",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-dip-congress-passes-093329078.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-22T04:42:21+00:00",
+      "published": "2026-12-22T09:33:29+00:00",
       "lang": "en",
-      "title_ko": "미국의 수출 통제 투표 이후 칩 제조사들이 후퇴함에 따라 아시아 증시는 하락했습니다."
+      "title_ko": "나스닥 선물 하락; 의회는 새로운 칩 수출 규제를 통과시켰습니다. 시장을 움직이는 요인은 무엇입니까?"
      },
      {
-      "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-22T04:41:32+00:00",
+      "title": "Anthropic stock sinks 4% on its first day in the Nasdaq-100",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObEUzZlVNdDNwNU9DM0owRUdtZERKYkJ2WmhMMW5aR05EZk1HVHpGYmI1ZVd0YmtVMnRydHNxcHg5WS1WWG9abVMteERYM0JjM0tsemUyd0MwVk55Rjl6N1l3eWxiWGxVcHV6bEd3cThJcXlLaGd6alZCZ0VmbG1YeXVZd1AzMkhsOGRfcHVjaE9NNDNhcTNSV3k0cnIwdi1hQUNETkl2OXFxSVd5MUNqQkQ1X0dySk5uZGc?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T09:31:07+00:00",
       "lang": "en",
-      "title_ko": "OpenAI는 에이전트가 스크립트를 벗어난 지 며칠 후에 일부 기업에 강력한 내부 AI 모델에 대한 액세스를 제공합니다."
+      "title_ko": "인류주가 나스닥-100 상장 첫날 4% 하락"
      },
      {
-      "title": "[뉴스프레소] 뉴욕증시, 나흘 연속 상승… 산타랠리 본격 시작?",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCVEk1bTJESWJ6b1RCeDM1aHdIYXUwa08yVjhTRHgyVVhwX2lQQV9DTUNhYjBHSVZvZDlmSGxzOHIwSUlhYzdkN1l3bk5kMDFpRzlOSXVHSXdsUDZrcUNJWklPMndpbEtK0gFuQVVfeXFMT0ZmMEJodTJkS1A4NjRrNmgteGFqazBDQjFMRzNLZ05OR2xoRmRuY2JFalY2cnpmOEcyUXRPSUN0T0lpUlVoWWN3NUtRWEhRZlhfQk5yRFRUdHpqRHFFZ0Vuc3FCdGRuMmZCWlg1a1E?oc=5",
+      "title": "Amazon Teams Up With AI Personal Assistant Startup Instinct",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc2JKQTZLek1aN0JpVmpyRUQ1WDFPbVNORTNDU2dBS1lJRTByRkc5a1phdmp2X3Z6eDBxMnN5NWp2U19nZEkyN2tCWjlBOG9USExYdGhVYjlnSUpXTjVHZGg2NE1iYzVMdENmVVZaT2FxYmszZGJJMGJTM2NreTZlcnVPekJVV09oRkZzM1h4Wm40ZGlaRE8wMXdrUzNmX0thRERLZnYwNGtGTjBtay1J?oc=5",
+      "source": "Bloomberg.com",
+      "published": "2026-12-22T09:11:11+00:00",
+      "lang": "en",
+      "title_ko": "Amazon, AI 개인 비서 Startup Instinct와 협력"
+     },
+     {
+      "title": "What US chip export controls will mean for Nvidia and the world",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd19rQTk1TnVLQlVYX0dFREFZb2M0Q1RxcGloYWsxR3hoYThjazFtWXBldXlTcUJ4RlF6RmhBVXB6TDJVU1dWYkNFMzFwY2RhWThEZXdoMDBWY1dDbzZ3TXYxbjQxQTBjbVpoc0VYUlhrQWZJMVFvSlI0TjBfZHo2OHBicS0?oc=5",
+      "source": "Financial Times",
+      "published": "2026-12-22T08:56:19+00:00",
+      "lang": "en",
+      "title_ko": "미국 칩 수출 통제가 Nvidia와 전 세계에 미치는 영향"
+     },
+     {
+      "title": "[뉴스프레소] 뉴욕증시 사흘째 상승, 산타랠리 이제부터 시작이다?",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Cb20yUVpmaU9qOWswOTNVVE1lSWdEdGhVcGhTRzZEdWVJWHJDUnhHUWV6ZDZsbHZuUkRZWlpRV2tfQ2dlVUUwUkk1X28wdVQyVlhuUTJGdC16VTM3b2RvdUtVTVMzS2k40gFuQVVfeXFMTkJKYm9UUXU0cVlXMEJuUzk4eFRSUTY3NFByWXBiYXRyMnBaWmlId240bjZjZE5ZMFZNWE51V3ltQ1ozOXFNV1pqV0k1eVJQUEtLWGhfaFlXd2Y0Snl5UDNBNTg1Z19WSV9RWTV1V3c?oc=5",
       "source": "머니투데이",
-      "published": "2026-12-22T03:50:49+00:00",
+      "published": "2026-12-22T08:53:23+00:00",
       "lang": "ko"
      }
     ],
     "keywords": [
      {
       "word": "fed",
-      "count": 8,
+      "count": 9,
       "ko": "연준"
      },
      {
+      "word": "chip",
+      "count": 8,
+      "ko": "반도체"
+     },
+     {
+      "word": "nvidia",
+      "count": 8,
+      "ko": "엔비디아"
+     },
+     {
       "word": "rally",
-      "count": 6,
+      "count": 7,
       "ko": "랠리"
+     },
+     {
+      "word": "buy",
+      "count": 5,
+      "ko": "매수"
      },
      {
       "word": "cyberattacks",
@@ -6169,9 +6196,14 @@
       "ko": null
      },
      {
-      "word": "inflation",
+      "word": "futures",
       "count": 5,
-      "ko": "인플레이션"
+      "ko": null
+     },
+     {
+      "word": "rate",
+      "count": 5,
+      "ko": "금리"
      },
      {
       "word": "s&p",
@@ -6179,9 +6211,14 @@
       "ko": "S&P"
      },
      {
-      "word": "buy",
+      "word": "trump",
+      "count": 5,
+      "ko": "트럼프"
+     },
+     {
+      "word": "bear",
       "count": 4,
-      "ko": "매수"
+      "ko": null
      },
      {
       "word": "concerns",
@@ -6189,7 +6226,7 @@
       "ko": null
      },
      {
-      "word": "dec",
+      "word": "export",
       "count": 4,
       "ko": null
      },
@@ -6199,43 +6236,18 @@
       "ko": null
      },
      {
-      "word": "keep",
+      "word": "inflation",
       "count": 4,
-      "ko": null
-     },
-     {
-      "word": "nvidia",
-      "count": 4,
-      "ko": "엔비디아"
-     },
-     {
-      "word": "rate",
-      "count": 4,
-      "ko": "금리"
-     },
-     {
-      "word": "warns",
-      "count": 4,
-      "ko": null
-     },
-     {
-      "word": "agents",
-      "count": 3,
-      "ko": null
-     },
-     {
-      "word": "anthropic",
-      "count": 3,
-      "ko": "앤트로픽"
+      "ko": "인플레이션"
      }
     ],
-    "keyword_base_count": 94
+    "keyword_base_count": 101
    }
   },
   "calendar": {
    "status": "ok",
-   "attempted_at": "2026-12-22T06:57:10+00:00",
-   "last_success_at": "2026-12-22T06:57:10+00:00",
+   "attempted_at": "2026-12-22T10:37:43+00:00",
+   "last_success_at": "2026-12-22T10:37:43+00:00",
    "error": null,
    "data": {
     "today_et": "2026-12-22",

@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T06:25:28+00:00",
+ "generated_at": "2026-12-23T10:38:27+00:00",
  "sections": {
   "fx": {
    "status": "ok",
-   "attempted_at": "2026-12-23T06:25:28+00:00",
-   "last_success_at": "2026-12-23T06:25:28+00:00",
+   "attempted_at": "2026-12-23T10:38:27+00:00",
+   "last_success_at": "2026-12-23T10:38:27+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-23",
-    "rate": 1339.24,
+    "rate": 1339.18,
     "prev_rate": 1331.51,
     "prev_date": "2026-12-22",
     "change_pct": 0.58,
@@ -21,8 +21,8 @@
   },
   "nasdaq": {
    "status": "ok",
-   "attempted_at": "2026-12-23T06:25:28+00:00",
-   "last_success_at": "2026-12-23T06:25:28+00:00",
+   "attempted_at": "2026-12-23T10:38:27+00:00",
+   "last_success_at": "2026-12-23T10:38:27+00:00",
    "error": null,
    "data": {
     "name": "나스닥 종합",
@@ -1741,13 +1741,13 @@
      "summary": "원화로 투자했다면 나스닥 지수는 +0.79%예요 (달러 기준 +0.52% + 환율 +0.27% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-23T06:25:48+00:00"
+    "fetched_at": "2026-12-23T10:38:45+00:00"
    }
   },
   "sp500": {
    "status": "ok",
-   "attempted_at": "2026-12-23T06:25:28+00:00",
-   "last_success_at": "2026-12-23T06:25:28+00:00",
+   "attempted_at": "2026-12-23T10:38:27+00:00",
+   "last_success_at": "2026-12-23T10:38:27+00:00",
    "error": null,
    "data": {
     "name": "S&P 500",
@@ -3299,21 +3299,21 @@
      "summary": "원화로 투자했다면 S&P 500 지수는 +0.93%예요 (달러 기준 +0.66% + 환율 +0.27% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-23T06:25:48+00:00"
+    "fetched_at": "2026-12-23T10:38:45+00:00"
    }
   },
   "gold": {
    "status": "ok",
-   "attempted_at": "2026-12-23T06:25:28+00:00",
-   "last_success_at": "2026-12-23T06:25:28+00:00",
+   "attempted_at": "2026-12-23T10:38:27+00:00",
+   "last_success_at": "2026-12-23T10:38:27+00:00",
    "error": null,
    "data": {
     "name": "국제 금값",
     "short": "금",
     "kind": "commodity",
     "gold_krw": {
-     "per_don": 582553,
-     "per_gram": 155347
+     "per_don": 584270,
+     "per_gram": 155805
     },
     "five_year": {
      "since": "2021-12-23",
@@ -4364,7 +4364,7 @@
       ],
       [
        "2026-12-23",
-       3607.9
+       3618.7
       ]
      ],
      "drawdowns": [
@@ -4438,8 +4438,8 @@
        "recovered": null,
        "current": {
         "date": "2026-12-23",
-        "value": 3607.9,
-        "from_end_pct": 2.63
+        "value": 3618.7,
+        "from_end_pct": 2.94
        }
       },
       {
@@ -4715,46 +4715,46 @@
      "desc": "역사적으로도 드문 큰 하락이에요."
     },
     "summary": [
-     "금 값은 지난 거래일에 0.02% 올랐어요.",
-     "최고점보다 32.2% 낮은 '깊은 약세장' 상태예요.",
-     "'역사적 폭락' 단계(-40%)까지 7.8%p 더 떨어지면 도달해요."
+     "금 값은 지난 거래일에 0.32% 올랐어요.",
+     "최고점보다 32.0% 낮은 '깊은 약세장' 상태예요.",
+     "'역사적 폭락' 단계(-40%)까지 8.0%p 더 떨어지면 도달해요."
     ],
     "symbol": "GC=F",
     "as_of": "2026-12-23",
     "prev_date": "2026-12-22",
-    "close": 3607.9,
+    "close": 3618.7,
     "prev_close": 3607.3,
-    "change_pct": 0.02,
+    "change_pct": 0.32,
     "peak": {
      "value": 5318.4,
      "date": "2026-01-29"
     },
-    "drawdown_pct": -32.16,
+    "drawdown_pct": -31.96,
     "gauge": {
      "prev_line": -30.0,
      "next_line": -40.0,
-     "remaining_pp": 7.84,
-     "progress": 0.2162
+     "remaining_pp": 8.04,
+     "progress": 0.1959
     },
     "krw": {
-     "change_pct": 0.6,
+     "change_pct": 0.89,
      "fx_change_pct": 0.58,
-     "fx_now": 1339.24,
+     "fx_now": 1339.18,
      "fx_prev": 1331.51,
-     "summary": "원화로 투자했다면 금 값은 +0.60%예요 (달러 기준 +0.02% + 환율 +0.58% 효과)."
+     "summary": "원화로 투자했다면 금 값은 +0.89%예요 (달러 기준 +0.32% + 환율 +0.58% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-23T06:25:48+00:00"
+    "fetched_at": "2026-12-23T10:38:45+00:00"
    }
   },
   "fear_greed": {
    "status": "ok",
-   "attempted_at": "2026-12-23T06:25:28+00:00",
-   "last_success_at": "2026-12-23T06:25:28+00:00",
+   "attempted_at": "2026-12-23T10:38:27+00:00",
+   "last_success_at": "2026-12-23T10:38:27+00:00",
    "error": null,
    "data": {
     "score": 44.03,
-    "as_of": "2026-12-23T01:00:00+00:00",
+    "as_of": "2026-12-23T10:20:01+00:00",
     "prev_close": 44.11,
     "week_ago": 28.2,
     "month_ago": 14.88,
@@ -5153,28 +5153,24 @@
   },
   "vix": {
    "status": "ok",
-   "attempted_at": "2026-12-23T06:25:28+00:00",
-   "last_success_at": "2026-12-23T06:25:28+00:00",
+   "attempted_at": "2026-12-23T10:38:27+00:00",
+   "last_success_at": "2026-12-23T10:38:27+00:00",
    "error": null,
    "data": {
-    "as_of": "2026-12-21",
-    "close": 17.0,
-    "prev_close": 17.39,
-    "change": -0.39,
-    "change_pct": -2.24,
+    "as_of": "2026-12-23",
+    "close": 17.25,
+    "prev_close": 17.0,
+    "change": 0.25,
+    "change_pct": 1.47,
     "zone": {
      "label": "보통",
      "desc": "평소 수준의 출렁임이에요 (장기 평균 약 19~20).",
      "level": 1
     },
     "summary": [
-     "공포지수(VIX)는 17.0, '보통' 수준이에요."
+     "공포지수(VIX)는 17.2, '보통' 수준이에요."
     ],
     "history": [
-     [
-      "2026-09-21",
-      14.87
-     ],
      [
       "2026-09-22",
       14.21
@@ -5434,16 +5430,20 @@
      [
       "2026-12-21",
       17.0
+     ],
+     [
+      "2026-12-23",
+      17.25
      ]
     ],
     "live": false,
-    "fetched_at": "2026-12-23T06:25:48+00:00"
+    "fetched_at": "2026-12-23T10:38:45+00:00"
    }
   },
   "movers": {
    "status": "ok",
-   "attempted_at": "2026-12-23T06:25:28+00:00",
-   "last_success_at": "2026-12-23T06:25:28+00:00",
+   "attempted_at": "2026-12-23T10:38:27+00:00",
+   "last_success_at": "2026-12-23T10:38:27+00:00",
    "error": null,
    "data": {
     "universe": "나스닥-100",
@@ -5561,20 +5561,20 @@
       },
       "news": [
        {
+        "title": "Jim Cramer Weighs In On 2027 AI Trade: Why Micron Beats SanDisk And Neoclouds Remain Risky",
+        "link": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-2027-ai-trade-micron-beats-san-disk-neoclouds-remain-risky/cNdKQi5RaIx?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-23T06:17:25+00:00",
+        "lang": "en",
+        "title_ko": "Jim Cramer, 2027년 AI 거래에 무게를 두다: Micron이 SanDisk를 이기고 Neoclouds가 여전히 위험한 이유"
+       },
+       {
         "title": "What You Really Own In The HACK Cybersecurity ETF",
         "link": "https://www.trefis.com/stock/hack/articles/637680/what-you-really-own-in-the-hack-cybersecurity-etf/2026-12-22?.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2026-12-22T20:27:08+00:00",
         "lang": "en",
         "title_ko": "HACK Cybersecurity ETF에서 실제로 소유하고 있는 것"
-       },
-       {
-        "title": "Should Fortinet Stock's New High Stop You From Buying?",
-        "link": "https://www.trefis.com/stock/ftnt/articles/637584/should-fortinet-stock-s-new-high-stop-you-from-buying/2026-12-22?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-22T20:10:03+00:00",
-        "lang": "en",
-        "title_ko": "Fortinet 주식의 최고가로 인해 매수가 중단되어야 합니까?"
        }
       ]
      },
@@ -5594,20 +5594,20 @@
       },
       "news": [
        {
-        "title": "Tech giant files plans for massive LA development in bold expansion",
-        "link": "https://nypost.com/2026/12/22/business/google-files-plans-for-massive-la-playa-vista-office-complex/?.tsrc=rss",
+        "title": "Waymo Faces Possible $2.5 Million California Fine Over Unaccompanied Minor Riders",
+        "link": "https://finance.yahoo.com/technology/articles/waymo-faces-possible-2-5-094801744.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-23T02:04:10+00:00",
+        "published": "2026-12-23T09:48:01+00:00",
         "lang": "en",
-        "title_ko": "기술 거대 기업, 대담한 확장으로 대규모 LA 개발 계획 제출"
+        "title_ko": "Waymo, 비동반 미성년자 라이더에 대해 캘리포니아주에서 250만 달러 벌금 부과 가능"
        },
        {
-        "title": "'Immediately Contact': Trump Pitches 3 States as Data Center Hubs, Says They Have 'Everything Going'and Want Business",
-        "link": "https://finance.yahoo.com/technology/articles/immediately-contact-trump-pitches-3-233007541.html?.tsrc=rss",
+        "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
+        "link": "https://finance.yahoo.com/markets/article/google-meta-and-tesla-are-market-leaders-again-and-dan-niles-says-investors-may-have-to-chase-the-rally-093000177.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-22T23:30:07+00:00",
+        "published": "2026-12-23T09:30:00+00:00",
         "lang": "en",
-        "title_ko": "'즉시 접촉': 트럼프는 3개 주를 데이터 센터 허브로 내세우며 '모든 일이 잘 되고 있으며 사업을 원한다'고 말했습니다."
+        "title_ko": "Google, Meta, Tesla가 다시 시장 선두주자가 되었으며 Dan Niles는 투자자들이 랠리를 따라야 할 수도 있다고 말합니다."
        }
       ]
      }
@@ -5798,20 +5798,20 @@
       },
       "news": [
        {
-        "title": "Dan Ives Says Jensen Huang Has The ‘Wrong View’ On Nvidia Succession — Warns Battle Will Spill Into 2027",
-        "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-jensen-huang-wrong-nvidia-succession-battle-spill-into-2027/cNdKOFeRaIH?.tsrc=rss",
+        "title": "If You Only Make 1 Investing Move in 2027, History Says It Should Be This",
+        "link": "https://www.fool.com/investing/2026/12/23/if-you-only-make-1-investing-move-in-2027-history-says-it-should-be-this/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-23T05:48:49+00:00",
+        "published": "2026-12-23T10:26:01+00:00",
         "lang": "en",
-        "title_ko": "Dan Ives는 Jensen Huang이 Nvidia 승계에 대해 '잘못된 견해'를 갖고 있다고 말하며 전투가 2027년까지 이어질 것이라고 경고합니다."
+        "title_ko": "2027년에 투자를 단 한 번만 한다면, 역사는 이렇게 되어야 한다고 말합니다"
        },
        {
-        "title": "Jensen Huang Strikes Bullish Tone On Nvidia Heading Into 2027 — Says Chip Rental Pivot Could Be ‘Fantastic’ For Shareholders",
-        "link": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-bullish-nvidia-2027-chip-rental-pivot-fantastic-shareholders/cNdKaKaRaIA?.tsrc=rss",
+        "title": "Look Out Below: 2 of the Stock Market's Hottest AI Application Stocks Can Plunge Up to 61% in the New Year, According to Select Wall Street Analysts",
+        "link": "https://www.fool.com/investing/2026/12/23/look-out-below-2-stock-market-hottest-ai-stocks-plunge-up-to-61-new-year-according-to-wall-street-analysts/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-23T05:03:28+00:00",
+        "published": "2026-12-23T10:21:02+00:00",
         "lang": "en",
-        "title_ko": "Jensen Huang은 2027년으로 향하는 Nvidia에 대해 낙관적인 어조를 내보입니다. 칩 임대 피벗이 주주들에게 '환상적'일 수 있다고 말합니다."
+        "title_ko": "아래를 살펴보십시오: 일부 월스트리트 분석가에 따르면 주식 시장에서 가장 인기 있는 AI 애플리케이션 주식 중 2개가 새해에 최대 61% 급락할 수 있습니다."
        }
       ]
      },
@@ -5831,20 +5831,20 @@
       },
       "news": [
        {
-        "title": "Dow, S&P 500, Nasdaq Futures Slip Overnight Amid Chip Selloff, All Eyes On Inflation Data — SPCX, AGLT, KODK, COHR, KBH In Focus",
-        "link": "https://stocktwits.com/news-articles/markets/equity/stock-market-futures-chip-selloff-pce-inflation-spcx-nvda-kodk-cohr/cNdKBoTRaIp?.tsrc=rss",
+        "title": "Not SpaceX. Not Rocket Lab. The Space Stock I'd Buy With $1,000 Right Now.",
+        "link": "https://www.fool.com/investing/2026/12/23/not-spacex-not-rocket-lab-space-stock-buy-with-1000-right-now-blacksky/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-23T04:34:31+00:00",
+        "published": "2026-12-23T09:50:03+00:00",
         "lang": "en",
-        "title_ko": "Dow, S&P 500, Nasdaq 선물은 칩 매도 속에 밤새 하락했으며 모든 시선은 인플레이션 데이터에 주목 — SPCX, AGLT, KODK, COHR, KBH 집중"
+        "title_ko": "스페이스X가 아닙니다. 로켓 연구소가 아닙니다. 지금 당장 1,000달러로 사고 싶은 우주 주식."
        },
        {
-        "title": "Anthropic’s $230 billion selloff vindicates a warning to Nasdaq investors",
-        "link": "https://www.thestreet.com/investing/anthropics-230-billion-loss-is-what-investor-advocates-warned-nasdaq-and-qqq-investors-about?.tsrc=rss",
+        "title": "Put $300 in Your Kid’s Trump Account and That $300 Won’t Be Taxed Again. The Free SpaceX Shares Could Be.",
+        "link": "https://247wallst.com/personal-finance/2026/12/23/put-300-in-your-kids-trump-account-and-that-300-wont-be-taxed-again-the-free-spacex-shares-could-be/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-23T02:40:27+00:00",
+        "published": "2026-12-23T09:12:27+00:00",
         "lang": "en",
-        "title_ko": "Anthropic의 2,300억 달러 매도는 Nasdaq 투자자들에게 경고를 의미합니다."
+        "title_ko": "자녀의 트럼프 계좌에 300달러를 넣어두면 300달러에 다시 세금이 부과되지 않습니다. 무료 SpaceX 공유는 가능합니다."
        }
       ]
      },
@@ -5864,20 +5864,20 @@
       },
       "news": [
        {
-        "title": "This S&P 500 Stock Is Up 745% in 2026, and It Doesn't Make Chips",
-        "link": "https://beincrypto.com/best-sp-500-stock-2026-not-ai/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+        "title": "Got $5,000? 1 Artificial Intelligence (AI) Memory ETF to Buy Hand Over Fist in 2027.",
+        "link": "https://www.fool.com/investing/2026/12/23/got-usd5-000-1-artificial-intelligence-ai-memory-etf-to-buy-hand-over-fist-in-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-23T05:20:08+00:00",
+        "published": "2026-12-23T09:29:02+00:00",
         "lang": "en",
-        "title_ko": "이 S&P 500 주식은 2026년에 745% 상승했지만 칩을 만들지 않습니다"
+        "title_ko": "5,000달러 받았나요? 1 인공지능(AI) 메모리 ETF, 2027년 Hand Over Fist 인수 예정."
        },
        {
-        "title": "Prediction: Sandisk Stock Will Skyrocket in 2027 After This Incredible News From Micron Technology",
-        "link": "https://www.fool.com/investing/2026/12/22/prediction-sandisk-stock-will-skyrocket-in-2027-after-this-incredible-news-from-micron-technology/?.tsrc=rss",
+        "title": "Jim Cramer Weighs In On 2027 AI Trade: Why Micron Beats SanDisk And Neoclouds Remain Risky",
+        "link": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-2027-ai-trade-micron-beats-san-disk-neoclouds-remain-risky/cNdKQi5RaIx?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-23T01:20:02+00:00",
+        "published": "2026-12-23T06:17:25+00:00",
         "lang": "en",
-        "title_ko": "예측: Micron Technology의 놀라운 소식 이후 Sandisk 주가는 2027년에 급등할 것입니다."
+        "title_ko": "Jim Cramer, 2027년 AI 거래에 무게를 두다: Micron이 SanDisk를 이기고 Neoclouds가 여전히 위험한 이유"
        }
       ]
      },
@@ -5897,20 +5897,20 @@
       },
       "news": [
        {
-        "title": "Intel vs. Qualcomm: Which Stock Is a Better Buy for 2027?",
-        "link": "https://www.fool.com/coverage/better-buy/2026/12/22/intel-vs-qualcomm-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+        "title": "Prosus shares rise after Tencent jumps on report of Intel AI chip commitments",
+        "link": "https://finance.yahoo.com/technology/ai/articles/prosus-shares-rise-tencent-jumps-090817123.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-23T02:20:02+00:00",
+        "published": "2026-12-23T09:08:17+00:00",
         "lang": "en",
-        "title_ko": "인텔 vs. 퀄컴: 2027년에는 어떤 주식을 사는 것이 더 나을까요?"
+        "title_ko": "Intel AI 칩 약속 보고에 Tencent가 뛰어오르자 Prosus 주가 상승"
        },
        {
-        "title": "He Was Nearly Kicked Out of College for Stealing a Pig, and a Professor Saved Him. In 1968 He Offered the School a Stake in His Start-Up. Today, That Start-Up Is Known as Intel",
-        "link": "https://247wallst.com/investing/2026/12/22/he-was-nearly-kicked-out-of-college-for-stealing-a-pig-and-a-professor-saved-him-in-1968-he-offered-the-school-a-stake-in-his-start-up-today-that-start-up-is-known-as-intel/?.tsrc=rss",
+        "title": "Tencent, Alibaba gain on reports of potential $22 bln Intel AI chip deal",
+        "link": "https://finance.yahoo.com/technology/ai/articles/tencent-alibaba-gain-reports-potential-070222975.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-23T01:26:02+00:00",
+        "published": "2026-12-23T07:02:22+00:00",
         "lang": "en",
-        "title_ko": "그는 돼지를 훔친 혐의로 대학에서 쫓겨날 뻔했으나 교수가 그를 구해주었다. 1968년에 그는 창업에 있어 학교에 지분을 제공했습니다. 오늘날 그 스타트업은 인텔로 알려져 있습니다."
+        "title_ko": "220억 달러 규모의 인텔 AI 칩 거래 가능성이 있다는 보도로 텐센트와 알리바바가 이익을 얻었습니다."
        }
       ]
      },
@@ -5930,32 +5930,32 @@
       },
       "news": [
        {
+        "title": "Netflix Stock Has Lost About a Third of Its Value in 2026. Here's Where I Think It Finishes 2027.",
+        "link": "https://www.fool.com/investing/2026/12/23/netflix-stock-has-lost-about-a-third-of-its-value-in-2026-here-s-where-i-think-it-finishes-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-23T09:07:01+00:00",
+        "lang": "en",
+        "title_ko": "Netflix 주식은 2026년에 가치의 약 3분의 1을 잃었습니다. 제가 생각하는 2027년은 여기에서 끝날 것 같습니다."
+       },
+       {
         "title": "S&P 500’s Rebound Is Not An All-Clear Signal Yet, But This Market Strategist Sees Opportunity In Media Stocks Like NFLX And LYV",
         "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-rebound-media-entertainment-stocks-ai-opportunity-2027-themes/cNdKavrRaIr?.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2026-12-23T05:18:45+00:00",
         "lang": "en",
         "title_ko": "S&P 500의 반등은 아직 확실한 신호는 아니지만 이 시장 전략가는 NFLX 및 LYV와 같은 미디어 주식에서 기회를 보고 있습니다."
-       },
-       {
-        "title": "3 Reasons Netflix Could Bounce Back in 2027",
-        "link": "https://www.fool.com/investing/2026/12/22/3-reasons-netflix-could-bounce-back-in-2027/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-22T21:37:02+00:00",
-        "lang": "en",
-        "title_ko": "넷플릭스가 2027년에 회복할 수 있는 3가지 이유"
        }
       ]
      }
     ],
     "live": false,
-    "fetched_at": "2026-12-23T06:25:48+00:00"
+    "fetched_at": "2026-12-23T10:38:45+00:00"
    }
   },
   "sectors": {
    "status": "ok",
-   "attempted_at": "2026-12-23T06:25:28+00:00",
-   "last_success_at": "2026-12-23T06:25:28+00:00",
+   "attempted_at": "2026-12-23T10:38:27+00:00",
+   "last_success_at": "2026-12-23T10:38:27+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-21",
@@ -6070,98 +6070,106 @@
      }
     ],
     "live": false,
-    "fetched_at": "2026-12-23T06:25:48+00:00"
+    "fetched_at": "2026-12-23T10:38:45+00:00"
    }
   },
   "news": {
    "status": "ok",
-   "attempted_at": "2026-12-23T06:25:28+00:00",
-   "last_success_at": "2026-12-23T06:25:28+00:00",
+   "attempted_at": "2026-12-23T10:38:27+00:00",
+   "last_success_at": "2026-12-23T10:38:27+00:00",
    "error": null,
    "data": {
     "items": [
      {
-      "title": "Wall Street Is Betting On A Big 2027 For Stocks – Mike McGlone Says Bitcoin Is Sending A Warning",
-      "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/wall-street-is-betting-on-stocks-rally-2027-mike-bitcoin-is-sending-a-warning/cNdKQ42RaIw?.tsrc=rss",
+      "title": "If You Only Make 1 Investing Move in 2027, History Says It Should Be This",
+      "link": "https://www.fool.com/investing/2026/12/23/if-you-only-make-1-investing-move-in-2027-history-says-it-should-be-this/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-23T06:07:31+00:00",
+      "published": "2026-12-23T10:26:01+00:00",
       "lang": "en",
-      "title_ko": "월스트리트는 2027년 주식 시장에 큰 기대를 걸고 있습니다. Mike McGlone은 비트코인이 경고를 보내고 있다고 말했습니다."
+      "title_ko": "2027년에 투자를 단 한 번만 한다면, 역사는 이렇게 되어야 한다고 말합니다"
      },
      {
-      "title": "Asian shares are mixed after chip stocks sank on Wall Street",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-mixed-chip-stocks-053049813.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23T05:30:49+00:00",
+      "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-23T10:06:32+00:00",
       "lang": "en",
-      "title_ko": "월스트리트에서 칩 주식이 폭락한 후 아시아 증시는 혼조세를 보이고 있습니다."
+      "title_ko": "트럼프, AI칩 수출통제 법안 서명 여부 묻는 질문에 '보겠다'"
      },
      {
-      "title": "This S&P 500 Stock Is Up 745% in 2026, and It Doesn't Make Chips",
-      "link": "https://beincrypto.com/best-sp-500-stock-2026-not-ai/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-23T05:20:08+00:00",
+      "title": "Stock futures fall as release of Fed’s preferred inflation gauge looms: Live updates",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzR2c0TkJFekU3SVY0Y2NWUzZWZVkxUTZCT3V3Q2dNUjNrVEViV1pjMzRQaDk0eXlKTmVoM0dpeUE0ZDU3REdmcVphbFMyYVRzMy05WGFwUUVDQ2xzUklxdGJsMTJrWXRlY1RUVTc5dDlJREJTLXFN0gF8QVVfeXFMUDY3ZEk1eWFGT2pNaFFidDdzS1hObE9XWENYWUlMeEpNSmtxeUVaeU42cnNITUhMOElwaUdfOVAwNWxlNWV3OUFhQlBCZFUtYmdPNXNYd3BXTTJKZFltcWZHQ3lsMWo5SEZieEtfZllZLTdORTA2dElrYXFlTw?oc=5",
+      "source": "CNBC",
+      "published": "2026-12-23T09:44:14+00:00",
       "lang": "en",
-      "title_ko": "이 S&P 500 주식은 2026년에 745% 상승했지만 칩을 만들지 않습니다"
+      "title_ko": "Fed가 선호하는 인플레이션 게이지 출시가 임박함에 따라 주식 선물이 하락합니다. 실시간 업데이트"
      },
      {
-      "title": "S&P 500’s Rebound Is Not An All-Clear Signal Yet, But This Market Strategist Sees Opportunity In Media Stocks Like NFLX And LYV",
-      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-rebound-media-entertainment-stocks-ai-opportunity-2027-themes/cNdKavrRaIr?.tsrc=rss",
+      "title": "If the Stock Market Crashes in 2027, You Can Rely on This Proven Advice From the Late Warren Buffett",
+      "link": "https://www.fool.com/investing/2026/12/23/if-stock-market-crashes-2027-you-rely-proven-advice-late-warren-buffett/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-23T05:18:45+00:00",
+      "published": "2026-12-23T09:35:02+00:00",
       "lang": "en",
-      "title_ko": "S&P 500의 반등은 아직 확실한 신호는 아니지만 이 시장 전략가는 NFLX 및 LYV와 같은 미디어 주식에서 기회를 보고 있습니다."
+      "title_ko": "2027년에 주식 시장이 폭락한다면 고 워렌 버핏의 입증된 조언을 의지할 수 있습니다"
      },
      {
-      "title": "뉴욕｜연준 선호 물가지표 앞두고 美 주가선물 소폭 상승",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zNTVfREZaWF8wN3RuTV9ZbHdTM0tndnBuVmVFRk5EZFpBMmJwLXY4QmZPTU1MTU9aOWx6ZmJYQmJRdEkxQzJrMTVOYjJkbFNycnZfMWVyZ294aHo2aHh0MEJ1ZmpjV3JoS1E?oc=5",
-      "source": "OBC 뉴스",
-      "published": "2026-12-23T05:02:16+00:00",
+      "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
+      "link": "https://finance.yahoo.com/markets/article/google-meta-and-tesla-are-market-leaders-again-and-dan-niles-says-investors-may-have-to-chase-the-rally-093000177.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T09:30:00+00:00",
+      "lang": "en",
+      "title_ko": "Google, Meta, Tesla가 다시 시장 선두주자가 되었으며 Dan Niles는 투자자들이 랠리를 따라야 할 수도 있다고 말합니다."
+     },
+     {
+      "title": "Got $5,000? 1 Artificial Intelligence (AI) Memory ETF to Buy Hand Over Fist in 2027.",
+      "link": "https://www.fool.com/investing/2026/12/23/got-usd5-000-1-artificial-intelligence-ai-memory-etf-to-buy-hand-over-fist-in-2027/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T09:29:02+00:00",
+      "lang": "en",
+      "title_ko": "5,000달러 받았나요? 1 인공지능(AI) 메모리 ETF, 2027년 Hand Over Fist 인수 예정."
+     },
+     {
+      "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-23T09:26:22+00:00",
+      "lang": "en",
+      "title_ko": "독점: 중국은 미국 칩 법안을 둘러싼 대결에서 더 광범위한 희토류 수출 억제를 고려하고 있다고 소식통은 말합니다."
+     },
+     {
+      "title": "뉴욕증시, 반도체 수출 규제 충격 지속…물가지표 발표 앞두고 긴장감 고조",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yc0g3UUVUSnQyazNSV2JMYV8yQ0VqTDNaajNodmNra2lHZ1BHVkRMN3FhT1c3cXBFeF9Fd20tVVh0V3o5X0pKU1dEWmZEb3B0LXBTMlFqTkdLUGVmN1NrV2FQUXhPSGM?oc=5",
+      "source": "제민일보",
+      "published": "2026-12-23T09:04:34+00:00",
       "lang": "ko"
      },
      {
-      "title": "뉴욕증시, 美 수출통제 강화에 반도체주 직격탄…필라델피아 반도체지수 4.57%↓",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40VnN4MU1GZ19neXljN19wRjluSjR6THZ5OXVwV0NVUWM0WDUwR2Q0X3JBeFVYdVVBSUhtWnJKREktRGdQTklnVEVWSk1CclJsdEtSRjFKa3cteHk5eTRxT3lpN1p5cDQ1bGpj0gFvQVVfeXFMUFIzXzlBVVhKUWd0Y3Z6NUc4c2EwWTJYMDhTZS1oQ01vdU9LTFh1MldEZl9GUVNJcVROZmFDVlNVbDVyWGNJN0U5Vm9wWndTOFdyUWRuUVRqU1M2NHV3U2RwbDY2cDhrY0lMaHo2OE5Z?oc=5",
-      "source": "더퍼블릭",
-      "published": "2026-12-23T04:08:51+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "Anthropic stock slides after Nasdaq 100 debut as OpenAI and Google roll out new safety guardrails",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTHBKX2hqeTQ4SzU1VW9ETTJYcUpNd1N0QnZPRnBNV19ESEFHci1aWXRVZUxURDE4bGpnUXkxdnNBWVd5VWt3QjlvbWFTeElUc2lycmFqRGxrZ0dzeExqcTZXbHVGcTRRQTdyNTF1M3huVjlWTWdPQUFRZ1R3bzZXWEczRFVZWnpE?oc=5",
-      "source": "Fox News",
-      "published": "2026-12-23T02:45:00+00:00",
+      "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-23T07:51:52+00:00",
       "lang": "en",
-      "title_ko": "OpenAI와 Google이 새로운 안전 가드레일을 출시하면서 Nasdaq 100이 데뷔한 후 Anthropic 주가가 하락했습니다."
+      "title_ko": "인류의 AI 에이전트는 회사가 알고 있는 것보다 더 많은 거짓말과 사기를 쳤다고 독립 평가자가 밝혔습니다."
      },
      {
-      "title": "뉴욕증시, 5거래일 만에 하락…반도체주 급락에 나스닥 1.08%↓",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IUElyLUVpUk5lQkJGTUZyRk8tNnR1ZFAzeHp5c1NQWVd2bU01UTdGVU1hRldVUmV4dk5mc2duWDRHVHAzdUtiUVgyUVp3Q18wbnEzMFJ0NVE?oc=5",
-      "source": "우리경제신문",
-      "published": "2026-12-23T02:43:00+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "[뉴스프레소] 뉴욕증시, 반도체 수출 규제에 일제히 하락…엔비디아 강등 쇼크",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CUUhUSHFJRG43ZmVBa1pQMEgtVzFSNjY0cnNmbXZDaUk2dS1BZmw0WWJTcVlxYUFIZk4wcnRJeGkwZ2g4VmpNQ3VyMDFINHVjcG5FUXBKanZiZk9KZHAzSEFCUXNmTjdY0gFuQVVfeXFMTThRbzdhZFpJaUtuRkVXZkJ5YVdyb1E5MmdMTy02T0dLZzRYVTBQRmhFbUIxQ0hiMlRjNDI3TklkVERCS0Zra2pFRUhBaVZNSFE3TWRlbGZHWWhhbGxsZE9kRVZCVTZFNTlFNU15WlE?oc=5",
-      "source": "머니투데이",
-      "published": "2026-12-23T02:38:58+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
-      "source": "Bloomberg.com",
-      "published": "2026-12-23T02:36:00+00:00",
+      "title": "Oil prices fall after Trump says no immediate plan on Iran",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-23T07:48:59+00:00",
       "lang": "en",
-      "title_ko": "미국 칩 억제로 인해 아시아 주식이 하락할 예정: 시장이 마감"
+      "title_ko": "트럼프 대통령이 이란에 대한 즉각적인 계획이 없다고 밝힌 후 유가는 하락했다."
      }
     ],
     "keywords": [
      {
       "word": "fed",
-      "count": 9,
+      "count": 11,
       "ko": "연준"
+     },
+     {
+      "word": "inflation",
+      "count": 9,
+      "ko": "인플레이션"
      },
      {
       "word": "s&p",
@@ -6169,34 +6177,29 @@
       "ko": "S&P"
      },
      {
+      "word": "trump",
+      "count": 8,
+      "ko": "트럼프"
+     },
+     {
+      "word": "data",
+      "count": 7,
+      "ko": "데이터/지표"
+     },
+     {
+      "word": "chip",
+      "count": 6,
+      "ko": "반도체"
+     },
+     {
       "word": "nvidia",
       "count": 6,
       "ko": "엔비디아"
      },
      {
-      "word": "trump",
-      "count": 6,
-      "ko": "트럼프"
-     },
-     {
-      "word": "wall",
-      "count": 6,
-      "ko": "월가"
-     },
-     {
       "word": "anthropic",
       "count": 5,
       "ko": "앤트로픽"
-     },
-     {
-      "word": "chip",
-      "count": 5,
-      "ko": "반도체"
-     },
-     {
-      "word": "inflation",
-      "count": 5,
-      "ko": "인플레이션"
      },
      {
       "word": "rate",
@@ -6209,9 +6212,14 @@
       "ko": "월가"
      },
      {
-      "word": "buy",
+      "word": "wall",
+      "count": 5,
+      "ko": "월가"
+     },
+     {
+      "word": "agents",
       "count": 4,
-      "ko": "매수"
+      "ko": null
      },
      {
       "word": "capital",
@@ -6219,28 +6227,23 @@
       "ko": null
      },
      {
-      "word": "change",
+      "word": "china",
       "count": 4,
-      "ko": null
+      "ko": "중국"
      },
      {
-      "word": "data",
-      "count": 4,
-      "ko": "데이터/지표"
-     },
-     {
-      "word": "hikes",
+      "word": "fall",
       "count": 4,
       "ko": null
      }
     ],
-    "keyword_base_count": 117
+    "keyword_base_count": 116
    }
   },
   "calendar": {
    "status": "ok",
-   "attempted_at": "2026-12-23T06:25:28+00:00",
-   "last_success_at": "2026-12-23T06:25:28+00:00",
+   "attempted_at": "2026-12-23T10:38:27+00:00",
+   "last_success_at": "2026-12-23T10:38:27+00:00",
    "error": null,
    "data": {
     "today_et": "2026-12-23",

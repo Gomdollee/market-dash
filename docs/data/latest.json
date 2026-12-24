@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-24T02:52:40+00:00",
+ "generated_at": "2026-12-24T06:35:48+00:00",
  "sections": {
   "fx": {
    "status": "ok",
-   "attempted_at": "2026-12-24T02:52:40+00:00",
-   "last_success_at": "2026-12-24T02:52:40+00:00",
+   "attempted_at": "2026-12-24T06:35:48+00:00",
+   "last_success_at": "2026-12-24T06:35:48+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-24",
-    "rate": 1334.16,
+    "rate": 1335.45,
     "prev_rate": 1336.33,
     "prev_date": "2026-12-23",
-    "change_pct": -0.16,
+    "change_pct": -0.07,
     "summary": [
-     "환율이 2원 내렸어요 (1달러 = 1,334원).",
+     "환율이 0.9원 내렸어요 (1달러 = 1,335원).",
      "달러가 싸지면, 미국 주식을 원화로 따진 가치는 줄어들어요."
     ],
     "source": "Yahoo Finance"
@@ -21,8 +21,8 @@
   },
   "nasdaq": {
    "status": "ok",
-   "attempted_at": "2026-12-24T02:52:40+00:00",
-   "last_success_at": "2026-12-24T02:52:40+00:00",
+   "attempted_at": "2026-12-24T06:35:48+00:00",
+   "last_success_at": "2026-12-24T06:35:48+00:00",
    "error": null,
    "data": {
     "name": "나스닥 종합",
@@ -1741,13 +1741,13 @@
      "summary": "원화로 투자했다면 나스닥 지수는 +1.51%예요 (달러 기준 +1.14% + 환율 +0.36% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-24T02:52:56+00:00"
+    "fetched_at": "2026-12-24T06:36:03+00:00"
    }
   },
   "sp500": {
    "status": "ok",
-   "attempted_at": "2026-12-24T02:52:40+00:00",
-   "last_success_at": "2026-12-24T02:52:40+00:00",
+   "attempted_at": "2026-12-24T06:35:48+00:00",
+   "last_success_at": "2026-12-24T06:35:48+00:00",
    "error": null,
    "data": {
     "name": "S&P 500",
@@ -3299,29 +3299,25 @@
      "summary": "원화로 투자했다면 S&P 500 지수는 +1.19%예요 (달러 기준 +0.82% + 환율 +0.36% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-24T02:52:56+00:00"
+    "fetched_at": "2026-12-24T06:36:03+00:00"
    }
   },
   "gold": {
    "status": "ok",
-   "attempted_at": "2026-12-24T02:52:40+00:00",
-   "last_success_at": "2026-12-24T02:52:40+00:00",
+   "attempted_at": "2026-12-24T06:35:48+00:00",
+   "last_success_at": "2026-12-24T06:35:48+00:00",
    "error": null,
    "data": {
     "name": "국제 금값",
     "short": "금",
     "kind": "commodity",
     "gold_krw": {
-     "per_don": 586539,
-     "per_gram": 156410
+     "per_don": 591660,
+     "per_gram": 157776
     },
     "five_year": {
-     "since": "2021-12-23",
+     "since": "2021-12-24",
      "weekly": [
-      [
-       "2021-12-23",
-       1811.7
-      ],
       [
        "2021-12-31",
        1828.6
@@ -4363,8 +4359,8 @@
        3677.9
       ],
       [
-       "2026-12-23",
-       3640.5
+       "2026-12-24",
+       3674.7
       ]
      ],
      "drawdowns": [
@@ -4437,9 +4433,9 @@
        "ongoing": true,
        "recovered": null,
        "current": {
-        "date": "2026-12-23",
-        "value": 3640.5,
-        "from_end_pct": 3.56
+        "date": "2026-12-24",
+        "value": 3674.7,
+        "from_end_pct": 4.53
        }
       },
       {
@@ -4715,50 +4711,50 @@
      "desc": "역사적으로도 드문 큰 하락이에요."
     },
     "summary": [
-     "금 값은 지난 거래일에 0.92% 올랐어요.",
-     "최고점보다 31.5% 낮은 '깊은 약세장' 상태예요.",
-     "'역사적 폭락' 단계(-40%)까지 8.5%p 더 떨어지면 도달해요."
+     "금 값은 지난 거래일에 1.55% 올랐어요.",
+     "최고점보다 30.9% 낮은 '깊은 약세장' 상태예요.",
+     "'역사적 폭락' 단계(-40%)까지 9.1%p 더 떨어지면 도달해요."
     ],
     "symbol": "GC=F",
-    "as_of": "2026-12-23",
-    "prev_date": "2026-12-22",
-    "close": 3640.5,
-    "prev_close": 3607.3,
-    "change_pct": 0.92,
+    "as_of": "2026-12-24",
+    "prev_date": "2026-12-23",
+    "close": 3674.7,
+    "prev_close": 3618.6,
+    "change_pct": 1.55,
     "peak": {
      "value": 5318.4,
      "date": "2026-01-29"
     },
-    "drawdown_pct": -31.55,
+    "drawdown_pct": -30.91,
     "gauge": {
      "prev_line": -30.0,
      "next_line": -40.0,
-     "remaining_pp": 8.45,
-     "progress": 0.1549
+     "remaining_pp": 9.09,
+     "progress": 0.0906
     },
     "krw": {
-     "change_pct": 1.29,
-     "fx_change_pct": 0.36,
-     "fx_now": 1336.33,
-     "fx_prev": 1331.51,
-     "summary": "원화로 투자했다면 금 값은 +1.29%예요 (달러 기준 +0.92% + 환율 +0.36% 효과)."
+     "change_pct": 1.48,
+     "fx_change_pct": -0.07,
+     "fx_now": 1335.45,
+     "fx_prev": 1336.33,
+     "summary": "원화로 투자했다면 금 값은 +1.48%예요 (달러 기준 +1.55% + 환율 -0.07% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-24T02:52:56+00:00"
+    "fetched_at": "2026-12-24T06:36:03+00:00"
    }
   },
   "fear_greed": {
    "status": "ok",
-   "attempted_at": "2026-12-24T02:52:40+00:00",
-   "last_success_at": "2026-12-24T02:52:40+00:00",
+   "attempted_at": "2026-12-24T06:35:48+00:00",
+   "last_success_at": "2026-12-24T06:35:48+00:00",
    "error": null,
    "data": {
-    "score": 48.74,
-    "as_of": "2026-12-23T23:59:41+00:00",
-    "prev_close": 44.11,
-    "week_ago": 28.2,
-    "month_ago": 14.88,
-    "year_ago": 58.57,
+    "score": 48.69,
+    "as_of": "2026-12-24T01:00:00+00:00",
+    "prev_close": 48.74,
+    "week_ago": 37.4,
+    "month_ago": 10.96,
+    "year_ago": 58.0,
     "zone": {
      "label": "중립",
      "desc": "겁도 욕심도 크지 않은 보통 분위기예요.",
@@ -4768,10 +4764,6 @@
      "투자자 심리는 100점 만점에 49점, '중립' 상태예요."
     ],
     "history": [
-     [
-      "2026-08-12",
-      61.69
-     ],
      [
       "2026-08-13",
       66.11
@@ -5146,15 +5138,19 @@
      ],
      [
       "2026-12-23",
-      48.74
+      48.69
+     ],
+     [
+      "2026-12-24",
+      48.69
      ]
     ]
    }
   },
   "vix": {
    "status": "ok",
-   "attempted_at": "2026-12-24T02:52:40+00:00",
-   "last_success_at": "2026-12-24T02:52:40+00:00",
+   "attempted_at": "2026-12-24T06:35:48+00:00",
+   "last_success_at": "2026-12-24T06:35:48+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-23",
@@ -5441,19 +5437,52 @@
      ]
     ],
     "live": false,
-    "fetched_at": "2026-12-24T02:52:56+00:00"
+    "fetched_at": "2026-12-24T06:36:03+00:00"
    }
   },
   "movers": {
    "status": "ok",
-   "attempted_at": "2026-12-24T02:52:40+00:00",
-   "last_success_at": "2026-12-24T02:52:40+00:00",
+   "attempted_at": "2026-12-24T06:35:48+00:00",
+   "last_success_at": "2026-12-24T06:35:48+00:00",
    "error": null,
    "data": {
     "universe": "나스닥-100",
     "universe_count": 100,
     "as_of": "2026-12-23",
     "gainers": [
+     {
+      "symbol": "CRWV",
+      "name_ko": "코어위브",
+      "date": "2026-12-23",
+      "close": 55.74,
+      "change_pct": 6.64,
+      "volume": 42975600,
+      "reason": {
+       "title": "[美특징주]코어위브, 알티미터 캐피털 투자 재개…주가 5%↑",
+       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVU1nMW1vZW9mdGdVQVdLMFBkVUJJcmhlMjNkVDNIUHdJTVo2UFQtSDJmLU1abFRwdF9XLWo3dnRHZkxIY1FUdTdZWVFxSVRQbm1jN0dtRjRrUE9XRFB1SWdTeVloaUYzNTNZTVIyZTg0cjZJdVI1cDdSRkpUeHNOSQ?oc=5",
+       "source": "이데일리",
+       "published": "2026-12-23T20:53:12+00:00",
+       "lang": "ko"
+      },
+      "news": [
+       {
+        "title": "Altimeter’s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says ‘Too Cheap To Ignore’",
+        "link": "https://stocktwits.com/news-articles/markets/equity/altimeter-s-brad-gerstner-scoops-up-nvidia-and-core-weave-after-steep-selloff-says-too-cheap-to-ignore/cNdk9NqRa73?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-24T00:03:19+00:00",
+        "lang": "en",
+        "title_ko": "Altimeter의 Brad Gerstner는 가파른 매도 이후 Nvidia와 CoreWeave를 인수하며 '무시하기에는 너무 저렴하다'고 말합니다."
+       },
+       {
+        "title": "Nvidia's $70 Billion AI Investment Spree Faces a New Test",
+        "link": "https://finance.yahoo.com/technology/ai/articles/nvidias-70-billion-ai-investment-211709563.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-23T21:17:09+00:00",
+        "lang": "en",
+        "title_ko": "Nvidia의 700억 달러 규모의 AI 투자, 새로운 테스트에 직면"
+       }
+      ]
+     },
      {
       "symbol": "NVDA",
       "name_ko": "엔비디아",
@@ -5470,20 +5499,20 @@
       },
       "news": [
        {
-        "title": "Nvidia stumbled in China; now Intel wants its spot",
-        "link": "https://www.thestreet.com/technology/intel-wants-nvidia-china-spot?.tsrc=rss",
+        "title": "Advanced Micro Devices (AMD) Gets A New AI Software Edge With GPT Ada",
+        "link": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-gets-060958466.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-24T02:37:00+00:00",
+        "published": "2026-12-24T06:09:58+00:00",
         "lang": "en",
-        "title_ko": "엔비디아는 중국에서 실패했다. 이제 인텔은 그 자리를 원합니다"
+        "title_ko": "AMD(Advanced Micro Devices), GPT Ada를 통해 새로운 AI 소프트웨어 엣지 확보"
        },
        {
-        "title": "Here's Where Nvidia Will Be by 2030",
-        "link": "https://www.fool.com/investing/2026/12/23/heres-where-nvidia-will-be-by-2030/?.tsrc=rss",
+        "title": "The S&P 500 Growth Index Just Changed Its Rules. Here's What That Means for Millions of Investors.",
+        "link": "https://www.fool.com/investing/2026/12/24/sp-500-growth-index-changed-its-rules-heres-what-means-for-millions-of-investors/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-24T02:35:01+00:00",
+        "published": "2026-12-24T05:37:48+00:00",
         "lang": "en",
-        "title_ko": "2030년까지 Nvidia가 있을 곳은 다음과 같습니다."
+        "title_ko": "S&P 500 성장 지수의 규칙이 변경되었습니다. 이것이 수백만 명의 투자자에게 의미하는 바는 다음과 같습니다."
        }
       ]
      },
@@ -5522,6 +5551,39 @@
       ]
      },
      {
+      "symbol": "SPCX",
+      "name_ko": "스페이스X",
+      "date": "2026-12-23",
+      "close": 154.91,
+      "change_pct": 3.03,
+      "volume": 112392400,
+      "reason": {
+       "title": "[美특징주]FTAI에비에이션, 스페이스X 고객사 확보…주가 강세",
+       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeEZUTUowWGdDWkxCanpHUy1YX3VEaDVnTFVLcWVxV3VzempyczlBTkk3dlYwYWRIaW9tZjQ5MHl4RExlc19tUWMtZk85SzI3U3J6bVRuMkNuYkZsRGtWWFFsNkxvaUpGVGNOQ1dRb1hUeElqMmV1NzVIZWpldE9sLQ?oc=5",
+       "source": "www.edaily.co.kr",
+       "published": "2026-12-23T21:00:34+00:00",
+       "lang": "ko"
+      },
+      "news": [
+       {
+        "title": "AI Billionaire Winners And Losers Of 2026: Musk, Bezos, Dell Add Over $520B, But Ellison Loses A Third Of His Fortune",
+        "link": "https://stocktwits.com/news-articles/markets/equity/musk-bezos-dell-ellison-ai-billionaire-winner-loser-2026-net-worth/cNdkknZRa7Z?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-24T06:19:38+00:00",
+        "lang": "en",
+        "title_ko": "2026년 AI 억만장자 승자와 패자: 머스크, 베조스, 델은 5,200억 달러 이상을 추가했지만 엘리슨은 재산의 3분의 1을 잃었습니다"
+       },
+       {
+        "title": "Space Exploration Technologies (SPCX) Air Permit Debate Meets An Undervalued Narrative",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/space-exploration-technologies-spcx-air-042136160.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-24T04:21:36+00:00",
+        "lang": "en",
+        "title_ko": "우주 탐사 기술(SPCX) 항공 허가 논쟁이 저평가된 이야기를 만나다"
+       }
+      ]
+     },
+     {
       "symbol": "STX",
       "name_ko": "시게이트",
       "date": "2026-12-23",
@@ -5547,238 +5609,141 @@
         "title_ko": "Baird는 NVDA, MU를 2027년 최고 추천에서 제외하고 GFS, STX를 유지한다고 보고합니다 — 이란 드론의 Nvidia 칩이 논쟁을 촉발합니다"
        }
       ]
-     },
-     {
-      "symbol": "AVGO",
-      "name_ko": "브로드컴",
-      "date": "2026-12-23",
-      "close": 399.65,
-      "change_pct": 2.75,
-      "volume": 18112300,
-      "reason": {
-       "title": "[개장전특징주]엔비디아, 브로드컴, 애플",
-       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQXZQdnVqbEFadGlXM096SV9wdEVVUExDOTIxcDc3d29WX1RUbVJpMjJOOXhvZkJxc1hrOFR4U3JyN3dDTmJlUjV3UWZlQU4yeTNrak9LVGJxRG14WjVwRnBXcTF6X25LOEcxMFVrUThlN0pZLVduQUFmYmtONk1WRQ?oc=5",
-       "source": "이데일리",
-       "published": "2026-12-23T13:15:09+00:00",
-       "lang": "ko"
-      },
-      "news": [
-       {
-        "title": "5 Stocks Where Reinvesting Dividends Added Over $15,000 to a $10,000 Investment",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-where-reinvesting-dividends-233527394.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-23T23:35:27+00:00",
-        "lang": "en",
-        "title_ko": "배당금 재투자로 $10,000 투자에 $15,000 이상 추가된 5개 주식"
-       },
-       {
-        "title": "Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is ‘A Natural Winner’ As Nvidia Reign Fades",
-        "link": "https://stocktwits.com/news-articles/markets/equity/big-short-investor-michael-burry-goes-long-avgo-after-quick-nvda-exit-says-broadcom-is-a-natural-winner-as-nvidia-reign-fades/cNdK6QjRa7c?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-23T21:51:38+00:00",
-        "lang": "en",
-        "title_ko": "Michael Burry는 빠른 NVDA 종료 후 AVGO 장기 투자: Nvidia 통치가 사라지면서 Broadcom이 '자연스러운 승자'라고 말합니다."
-       }
-      ]
-     },
-     {
-      "symbol": "AMD",
-      "name_ko": "AMD",
-      "date": "2026-12-23",
-      "close": 487.62,
-      "change_pct": 2.52,
-      "volume": 15691400,
-      "reason": {
-       "title": "뉴욕증시, 반도체주 반등 힘입어 상승⋯엔비디아 4%대, AMD는 2%대 상승-엔스로픽 10%대 급등-스페이스X 3%대 뛰어",
-       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hQWFQYWRjRF9hRGZTZTBGal9LYlNoUS1qV2JPQy1GbFJpVWRITGdNT1F2UFhGSFY1ZVROOWFGaTlWa0JkVldXZnQyYzZSMXVSeGFCb0VGUWhvblc0OGQxY1A4a2stcGgweG42WDA4TQ?oc=5",
-       "source": "이코노뉴스",
-       "published": "2026-12-23T22:26:30+00:00",
-       "lang": "ko"
-      },
-      "news": [
-       {
-        "title": "SpaceX Eyes $250 Billion Nvidia Chip Purchase in 2027",
-        "link": "https://finance.yahoo.com/technology/ai/articles/spacex-eyes-250-billion-nvidia-211814304.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-23T21:18:14+00:00",
-        "lang": "en",
-        "title_ko": "SpaceX는 2027년에 2,500억 달러 규모의 Nvidia 칩 구매를 목표로 하고 있습니다."
-       },
-       {
-        "title": "Trump Warns Chip Export Bill Could Trigger Major Trade War",
-        "link": "https://finance.yahoo.com/economy/policy/articles/trump-warns-chip-export-bill-211559057.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-23T21:15:59+00:00",
-        "lang": "en",
-        "title_ko": "트럼프, 칩 수출 법안이 주요 무역 전쟁을 촉발할 수 있다고 경고"
-       }
-      ]
      }
     ],
     "losers": [
      {
-      "symbol": "LITE",
-      "name_ko": "루멘텀",
-      "date": "2026-12-22",
-      "close": 632.87,
-      "change_pct": -8.12,
-      "volume": 3977800,
-      "reason": {
-       "title": "루멘텀, 화요일 주가 8% 급락한 이유는?",
-       "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPWDJRT1JZanJ3aVN4eDBSM0hjc0l2REZsdWd3aktLZGVBUkhiNk4zanR3RGhLcDJ3RjJvYUhyb2hmZERvWllMdVhvYUYzZ3NXdlhhVzhuSy1kWFJkNUw2cW1wa21VbjJLeDdRZkhqZVdvekRLVjMtNVo2VDdCemxBSU12NUZvczgtcWMzYlZrVXBHdkt4OEhYeHdVOFE4SEhzOGR3R0Q0Mi15Sno4ak8xTFN1RXpKVVVwbmkzU2pISVpKdnZ1U3BZang0TnZjT043VEwzUVo2TmRNNFdpMTFWbllFRndodGtxUUZjYVFBOTBSQWhKTTczanVqYjg2Nl94U3lSMQ?oc=5",
-       "source": "Benzinga",
-       "published": "2026-12-23T02:05:18+00:00",
-       "lang": "ko"
-      },
+      "symbol": "ADSK",
+      "name_ko": "오토데스크",
+      "date": "2026-12-23",
+      "close": 215.8,
+      "change_pct": -1.96,
+      "volume": 1103100,
+      "reason": null,
       "news": [
        {
-        "title": "Lumentum Is Up 71% This Year, but a China Review Clouds Its Pending Takeover. What Will It Take to Get LITE Stock to $700?",
-        "link": "https://247wallst.com/investing/2026/12/23/lumentum-is-up-71-this-year-but-a-china-review-clouds-its-pending-takeover-what-will-it-take-to-get-lite-stock-to-700/?.tsrc=rss",
+        "title": "What Could Lift Autodesk Stock From Here?",
+        "link": "https://www.trefis.com/stock/adsk/articles/637937/what-could-lift-autodesk-stock-from-here/2026-12-23?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-23T16:55:09+00:00",
+        "published": "2026-12-23T14:30:05+00:00",
         "lang": "en",
-        "title_ko": "Lumentum은 올해 71% 상승했지만 중국 리뷰로 인해 인수가 보류되었습니다. LITE 주식을 $700까지 얻으려면 무엇이 필요합니까?"
+        "title_ko": "여기에서 Autodesk 주식을 끌어올릴 수 있는 것은 무엇입니까?"
        },
        {
-        "title": "China Risk Hangs Over MRVL-LITE Deal, Says Rosenblatt — Flags COHR As Most Exposed To Optical Supply Curbs",
-        "link": "https://stocktwits.com/news-articles/markets/equity/china-risk-hangs-over-mrvl-lite-deal-says-rosenblatt-flags-cohr-as-most-exposed-to-optical-supply-curbs/cNdKocERaeN?.tsrc=rss",
+        "title": "Software Modeling, Analysis and Design Market Forecast to Grow from $17.62 Billion (2026) to $27.28 Billion by 2030, Profiling Dassault Systemes, Siemens, Autodesk & 16 Other Key Players",
+        "link": "https://finance.yahoo.com/technology/articles/software-modeling-analysis-design-market-152100503.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-23T14:10:26+00:00",
+        "published": "2026-12-21T15:21:00+00:00",
         "lang": "en",
-        "title_ko": "Rosenblatt는 중국 위험이 MRVL-LITE 거래에 매달리고 있다고 말합니다. COHR은 광학 공급 억제에 가장 많이 노출된 것으로 표시됩니다."
+        "title_ko": "소프트웨어 모델링, 분석 및 디자인 시장 예측은 2026년 176억 2천만 달러에서 2030년까지 272억 8천만 달러로 성장할 것입니다. Dassault Systemes, Siemens, Autodesk 및 기타 16개 주요 업체를 프로파일링하면 됩니다."
        }
       ]
      },
      {
-      "symbol": "RKLB",
-      "name_ko": "로켓랩",
-      "date": "2026-12-22",
-      "close": 56.24,
-      "change_pct": -7.98,
-      "volume": 16969700,
-      "reason": {
-       "title": "Rocket Lab Is Down 8% Today and 19% This Year as Space Stocks Slide. What Will It Take to Get RKLB Stock Back to $70?",
-       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWFFGVlQ0MFhMUkRmUnRFeDBFekQyZHdNaDBpSzU3dG9FdHJ1TG41RjFkV0hDcDlKOGplTG5yeEVYcVNhWENwOXpSM3JUemNib1h0blBmbFk5UE5Wd0J5TWFKUk9GdEg2V01NMjZmM01OZzl3NENHdmR5N1ItUDFQSHhKcG8wYkFfTFYtSjA0Y1VaUQ?oc=5",
-       "source": "Yahoo Finance",
-       "published": "2026-12-22T18:56:41+00:00",
-       "lang": "en",
-       "title_ko": "로켓 연구소는 우주 주식 ​​하락으로 인해 오늘 8%, 올해 19% 하락했습니다. RKLB 주식을 70달러로 되돌리려면 무엇이 필요합니까?"
-      },
+      "symbol": "AXON",
+      "name_ko": "액손",
+      "date": "2026-12-23",
+      "close": 423.93,
+      "change_pct": -1.87,
+      "volume": 784400,
+      "reason": null,
       "news": [
        {
-        "title": "Firefly Aerospace vs. Rocket Lab: valuation gap and relative-value case",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/firefly-aerospace-vs-rocket-lab-211208088.html?.tsrc=rss",
+        "title": "Why AXON Stock (AXON) Remains One of My Top Stock Picks for 2027",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/why-axon-stock-axon-remains-201500267.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-23T21:12:08+00:00",
+        "published": "2026-12-23T20:15:00+00:00",
         "lang": "en",
-        "title_ko": "Firefly Aerospace vs. Rocket Lab: 가치 격차 및 상대 가치 사례"
+        "title_ko": "AXON 주식(AXON)이 2027년 나의 최고 주식 중 하나로 남아 있는 이유"
        },
        {
-        "title": "Rocket Lab Advances NASA Mission as Wall Street Sees 58% Upside",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-advances-nasa-mission-184251952.html?.tsrc=rss",
+        "title": "Is One Quarter The Biggest Risk To Axon Stock?",
+        "link": "https://www.trefis.com/stock/axon/articles/637951/is-one-quarter-the-biggest-risk-to-axon-stock/2026-12-23?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-23T18:42:51+00:00",
+        "published": "2026-12-23T15:50:08+00:00",
         "lang": "en",
-        "title_ko": "Rocket Lab은 월스트리트가 58% 상승 여력을 보면서 NASA 임무를 발전시킵니다."
+        "title_ko": "1분기가 Axon 주식에 가장 큰 위험인가요?"
        }
       ]
      },
      {
-      "symbol": "ALAB",
-      "name_ko": "아스테라랩스",
-      "date": "2026-12-22",
-      "close": 208.36,
-      "change_pct": -7.19,
-      "volume": 5265800,
-      "reason": {
-       "title": "아스테라 랩스, 월요일 주가 6% 이상 급락한 이유는?",
-       "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNYnhldDRqeEl3bllhb2FfUHlFVGd4ZHRGTlZ4Vk9SRTNZMUJpS2lzWGQtQjIxTzVyZmhmTGdhT3duTWNna1QxWmlNN1J1NkhmQlhKVm1IUWJkUWhQVC1ZeGZWZ1NJdTRlelN2OFJJX3lMVTB4bEhmTnlnVkhEMHhZRFVrRDR2SEp3WDFhTUZvUUJ0TGdiRXRiUGQtYTRUWW1jTGxneFM4ODB3bExlQ3VzZlRKakNaNEUtSWdwQXBqaE51MjlKZWpQSFNqV2plOXdpLS02SFdWM0F5QWVkVnNCaUc2RlhTdlh6M2ZKRTV0b2VaSU9tUm9ObDJGd2l0ZkE3Vkp2bWxTb1lNbG94djVzLTdBdUdtYUJiVFpfYm1KckdHRkItOEtreGZIVUpsRzg1MmpfbnBMRExIUEQySExPMDZPNA?oc=5",
-       "source": "Benzinga",
-       "published": "2026-12-22T02:27:47+00:00",
-       "lang": "ko"
-      },
+      "symbol": "WDAY",
+      "name_ko": "워크데이",
+      "date": "2026-12-23",
+      "close": 162.77,
+      "change_pct": -1.53,
+      "volume": 1690200,
+      "reason": null,
       "news": [
        {
-        "title": "ALAB vs FORM: Which AI Infrastructure Stock is a Buy Now?",
-        "link": "https://finance.yahoo.com/technology/ai/articles/alab-vs-form-ai-infrastructure-150800720.html?.tsrc=rss",
+        "title": "Achievers Closes a Landmark Year Demonstrating the Power of Recognition to Drive AI Strategy and Business Performance",
+        "link": "https://finance.yahoo.com/technology/ai/articles/achievers-closes-landmark-demonstrating-power-140000239.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-23T15:08:00+00:00",
+        "published": "2026-12-23T14:00:00+00:00",
         "lang": "en",
-        "title_ko": "ALAB 대 FORM: 지금 구매 가능한 AI 인프라 주식은 무엇입니까?"
+        "title_ko": "어치버스(Achivers), AI 전략과 비즈니스 성과를 견인하는 인식의 힘을 입증한 획기적인 해를 마무리하다"
        },
        {
-        "title": "Should You Buy Astera Labs Stock Now Or Wait?",
-        "link": "https://www.trefis.com/stock/alab/articles/637567/should-you-buy-astera-labs-stock-now-or-wait/2026-12-22?.tsrc=rss",
+        "title": "Benefits Administration Software Market Forecast to Grow from $2.32 Billion (2026) to $3.43 Billion by 2030, Profiling ADP, Workday, UKG & 17 Other Key Players",
+        "link": "https://finance.yahoo.com/technology/articles/benefits-administration-software-market-forecast-152700756.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-23T01:43:09+00:00",
+        "published": "2026-12-21T15:27:00+00:00",
         "lang": "en",
-        "title_ko": "지금 Astera Labs 주식을 구매해야 할까요, 아니면 기다려야 할까요?"
+        "title_ko": "혜택 관리 소프트웨어 시장 전망은 2026년 23억 2천만 달러에서 2030년까지 34억 3천만 달러로 성장할 것으로 예상됩니다(ADP, Workday, UKG 및 기타 17개 주요 업체 프로파일링)."
        }
       ]
      },
      {
-      "symbol": "NBIS",
-      "name_ko": "네비우스",
-      "date": "2026-12-22",
-      "close": 93.03,
-      "change_pct": -6.38,
-      "volume": 14836800,
-      "reason": {
-       "title": "네비우스, 월요일 주가 6% 하락한 이유는?",
-       "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNZURFamhpcDl4Z2ZrdEctRzFlcmJJWmFPYlFMSDEybndUWldrWFN6QWZBeUxGUDVUNDBzYnI3S2FPdXIwWEd5aXB3T0psQnctM3UtejJSeVFHTWQ2X1owSXRRamJkMjVYckFmaHlyd1JDYXJMQ1NXdlB5YnRtM1dKbG9oTkdCTU5wZHlBR29QQmtJX0c1eXA3MnBScmt6SVQyalpnSXRRYlBJTVZhTnQzbTBuazV0VGpuYU4zMnpTLU9oZko1N0x2WUxUbjlvbkVSYkR1RjNLa0tkMndQOWVpMnRSTkowbXdjallRdGdrWGhmWUg5NmJJMzU3OGZIdWhmMGprQWY1SlFXRlBja0o3cQ?oc=5",
-       "source": "Benzinga",
-       "published": "2026-12-22T03:28:24+00:00",
-       "lang": "ko"
-      },
+      "symbol": "ROP",
+      "name_ko": "로퍼",
+      "date": "2026-12-23",
+      "close": 446.64,
+      "change_pct": -1.36,
+      "volume": 507900,
+      "reason": null,
       "news": [
        {
-        "title": "Nebius Stock (NBIS) Is a Buy for the Billions It May Never Have to Borrow",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/nebius-stock-nbis-buy-billions-200700083.html?.tsrc=rss",
+        "title": "Do You Really Understand GE Vernova Stock's Risk?",
+        "link": "https://www.trefis.com/stock/gev/articles/637949/do-you-really-understand-ge-vernova-stock-s-risk/2026-12-23?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-23T20:07:00+00:00",
+        "published": "2026-12-23T15:20:06+00:00",
         "lang": "en",
-        "title_ko": "Nebius Stock (NBIS)은 빌릴 필요가 없을 수도 있는 수십억 달러의 매수입니다"
+        "title_ko": "GE Vernova Stock의 위험을 정말로 이해하고 계십니까?"
        },
        {
-        "title": "Cathie Wood’s ARK Holds Anthropic in Four Funds. Today ANT Is Jumping 10% as VanEck’s Matthew Sigel Ties It to a $5.2 Billion Data Center Lease",
-        "link": "https://247wallst.com/investing/2026/12/23/cathie-woods-ark-holds-anthropic-in-four-funds-today-ant-is-jumping-10-as-vanecks-matthew-sigel-ties-it-to-a-5-2-billion-data-center-lease/?.tsrc=rss",
+        "title": "Strength in Technology Enabled Products Drives Roper: Can It Sustain?",
+        "link": "https://finance.yahoo.com/technology/articles/strength-technology-enabled-products-drives-143700647.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-23T18:53:10+00:00",
+        "published": "2026-12-22T14:37:00+00:00",
         "lang": "en",
-        "title_ko": "Cathie Wood의 ARK는 4개의 펀드에 Anthropic을 보유하고 있습니다. 오늘날 ANT는 VanEck의 Matthew Sigel이 52억 달러 규모의 데이터 센터 임대 계약을 체결하면서 10% 상승했습니다."
+        "title_ko": "기술 지원 제품의 강점은 Roper를 주도합니다: 지속 가능합니까?"
        }
       ]
      },
      {
-      "symbol": "SNDK",
-      "name_ko": "샌디스크",
-      "date": "2026-12-22",
-      "close": 86.34,
-      "change_pct": -6.0,
-      "volume": 84542000,
-      "reason": {
-       "title": "샌디스크 주가 6% 급락···미 의회 AI 반도체 수출 규제 법안 통과 여파",
-       "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOanZhenhBckpsbmRJSzBNUlhvZHB2WF91V21IblpzLUpxTU41VWRPWmhqWlpISjZaOXBuMXdjSlFFYnowNDVXajhWWktiTDJrNTFIZHg1YXdYRU8xMU0yaS1IOXg2d0Yyd0w0TEhvV1p6YUVCTXJweG9mY1JTempfSXIyc0puMVlDYUJobklXOFR6OWp0d1NQUUs5VHZJakMxSHZPSWNYaFl2MURzcXY4M0RKTjFmU0w1RmJ4eU1kb3hweU10SXA5SVJMTF9MTXd5UTBMMWNsVHlRUkNwanRNTHJEODR2bGtQTjMtVElVZS1jb285b2xDbE56enBKeFRhUWtzazNiMGowTWdXMVhMa2drQzdGOWxiUU5vdkViZFliR2JNRlIwU01tNDBmSWVwV3N1SzVkWkppdTA?oc=5",
-       "source": "Benzinga",
-       "published": "2026-12-23T01:00:16+00:00",
-       "lang": "ko"
-      },
+      "symbol": "BKNG",
+      "name_ko": "부킹홀딩스",
+      "date": "2026-12-23",
+      "close": 151.22,
+      "change_pct": -1.05,
+      "volume": 4059000,
+      "reason": null,
       "news": [
        {
-        "title": "Jeep-maker price hike sends big signal to Micron, SanDisk stocks",
-        "link": "https://www.thestreet.com/investing/stocks/jeep-maker-price-hike-sends-big-signal-to-micron-sandisk-stocks?.tsrc=rss",
+        "title": "Booking vs. Coupang: Which Consumer Platform Is Seeing the Better Revenue Trend?",
+        "link": "https://www.fool.com/coverage/charts/2026/12/22/booking-vs-coupang-which-consumer-platform-is-seeing-the-better-revenue-trend/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-24T01:03:00+00:00",
+        "published": "2026-12-22T19:45:01+00:00",
         "lang": "en",
-        "title_ko": "지프 메이커 가격 인상은 마이크론, 샌디스크 주식에 큰 신호를 보낸다"
+        "title_ko": "예약 vs. 쿠팡: 어느 소비자 플랫폼이 더 나은 수익 추세를 보이고 있나요?"
        },
        {
-        "title": "SK Hynix, Micron, or Sandisk: Which Is the Cheapest Memory Stock?",
-        "link": "https://www.fool.com/investing/2026/12/23/sk-hynix-micron-or-sandisk-which-is-the-cheapest-memory-stock/?.tsrc=rss",
+        "title": "Is Booking Holdings Stock's Drop A Chance To Buy?",
+        "link": "https://www.trefis.com/stock/bkng/articles/637091/is-booking-holdings-stock-s-drop-a-chance-to-buy/2026-12-21?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-23T23:40:02+00:00",
+        "published": "2026-12-21T19:20:04+00:00",
         "lang": "en",
-        "title_ko": "SK하이닉스, 마이크론, 샌디스크 중 가장 저렴한 메모리 주식은?"
+        "title_ko": "부킹홀딩스 주식 하락이 매수 기회인가?"
        }
       ]
      }
@@ -5800,71 +5765,73 @@
       },
       "news": [
        {
-        "title": "Nvidia stumbled in China; now Intel wants its spot",
-        "link": "https://www.thestreet.com/technology/intel-wants-nvidia-china-spot?.tsrc=rss",
+        "title": "Advanced Micro Devices (AMD) Gets A New AI Software Edge With GPT Ada",
+        "link": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-gets-060958466.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-24T02:37:00+00:00",
+        "published": "2026-12-24T06:09:58+00:00",
         "lang": "en",
-        "title_ko": "엔비디아는 중국에서 실패했다. 이제 인텔은 그 자리를 원합니다"
+        "title_ko": "AMD(Advanced Micro Devices), GPT Ada를 통해 새로운 AI 소프트웨어 엣지 확보"
        },
        {
-        "title": "Here's Where Nvidia Will Be by 2030",
-        "link": "https://www.fool.com/investing/2026/12/23/heres-where-nvidia-will-be-by-2030/?.tsrc=rss",
+        "title": "The S&P 500 Growth Index Just Changed Its Rules. Here's What That Means for Millions of Investors.",
+        "link": "https://www.fool.com/investing/2026/12/24/sp-500-growth-index-changed-its-rules-heres-what-means-for-millions-of-investors/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-24T02:35:01+00:00",
+        "published": "2026-12-24T05:37:48+00:00",
         "lang": "en",
-        "title_ko": "2030년까지 Nvidia가 있을 곳은 다음과 같습니다."
+        "title_ko": "S&P 500 성장 지수의 규칙이 변경되었습니다. 이것이 수백만 명의 투자자에게 의미하는 바는 다음과 같습니다."
        }
       ]
      },
      {
       "symbol": "SPCX",
       "name_ko": "스페이스X",
-      "date": "2026-12-22",
-      "close": 150.35,
-      "change_pct": -0.94,
-      "volume": 86981800,
+      "date": "2026-12-23",
+      "close": 154.91,
+      "change_pct": 3.03,
+      "volume": 112392400,
       "reason": {
-       "title": "[美증시 특징주] 엔비디아 급락에서 급등으로…스페이스X 2500억달러 AI칩 구매설",
-       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBya3Rldkc5SGhaSmRCaEZKZzlTNmFVcnh1X3BNaTZHcGFTdHo0SlJFa3A2c1E2SWlsaGJSTVc3NUYzOHVzdFltZnVnYUY0ekV4ek8ybtIBWEFVX3lxTE1RWUJxSncxeW1iVFVGWm9IQldIUGx3YS1jaWs0ZFdrSEpRdVNzcmxGWG9ZeWRRclNYdVh3Wkt4VEh1dDNudFZwMXg2b0FUXzJVLXpOaTRkU1Y?oc=5",
-       "source": "미디어펜",
-       "published": "2026-12-23T19:42:13+00:00",
+       "title": "[美특징주]FTAI에비에이션, 스페이스X 고객사 확보…주가 강세",
+       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeEZUTUowWGdDWkxCanpHUy1YX3VEaDVnTFVLcWVxV3VzempyczlBTkk3dlYwYWRIaW9tZjQ5MHl4RExlc19tUWMtZk85SzI3U3J6bVRuMkNuYkZsRGtWWFFsNkxvaUpGVGNOQ1dRb1hUeElqMmV1NzVIZWpldE9sLQ?oc=5",
+       "source": "www.edaily.co.kr",
+       "published": "2026-12-23T21:00:34+00:00",
        "lang": "ko"
       },
       "news": [
        {
-        "title": "SpaceX Just Recovered an Entire Starship for the First Time. Here's What I Think It's Worth to the Stock.",
-        "link": "https://www.fool.com/investing/2026/12/23/spacex-just-recovered-an-entire-starship-for-the-first-time-here-s-what-i-think-it-s-worth-to-the-stock/?.tsrc=rss",
+        "title": "AI Billionaire Winners And Losers Of 2026: Musk, Bezos, Dell Add Over $520B, But Ellison Loses A Third Of His Fortune",
+        "link": "https://stocktwits.com/news-articles/markets/equity/musk-bezos-dell-ellison-ai-billionaire-winner-loser-2026-net-worth/cNdkknZRa7Z?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-24T02:13:02+00:00",
+        "published": "2026-12-24T06:19:38+00:00",
         "lang": "en",
-        "title_ko": "SpaceX가 처음으로 우주선 전체를 복구했습니다. 제가 생각하는 주식 가치는 다음과 같습니다."
+        "title_ko": "2026년 AI 억만장자 승자와 패자: 머스크, 베조스, 델은 5,200억 달러 이상을 추가했지만 엘리슨은 재산의 3분의 1을 잃었습니다"
        },
        {
-        "title": "SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B",
-        "link": "https://stocktwits.com/news-articles/markets/equity/space-x-shorts-lose-700-m-after-dual-starship-catch-and-report-of-250-b-nvidia-chip-buy-says-s3-partners-longs-gain-1-9-b/cNd1cFlRa75?.tsrc=rss",
+        "title": "Space Exploration Technologies (SPCX) Air Permit Debate Meets An Undervalued Narrative",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/space-exploration-technologies-spcx-air-042136160.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-23T23:55:38+00:00",
+        "published": "2026-12-24T04:21:36+00:00",
         "lang": "en",
-        "title_ko": "SpaceX Shorts는 Dual Starship 캐치 및 2,500억 달러의 Nvidia 칩 구매 보고 후 7억 달러 손실을 입었다고 S3 파트너가 밝혔습니다: Longs는 19억 달러를 얻습니다"
+        "title_ko": "우주 탐사 기술(SPCX) 항공 허가 논쟁이 저평가된 이야기를 만나다"
        }
       ]
      },
      {
       "symbol": "SNDK",
       "name_ko": "샌디스크",
-      "date": "2026-12-22",
-      "close": 86.34,
-      "change_pct": -6.0,
-      "volume": 84542000,
-      "reason": {
-       "title": "샌디스크 주가 6% 급락···미 의회 AI 반도체 수출 규제 법안 통과 여파",
-       "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOanZhenhBckpsbmRJSzBNUlhvZHB2WF91V21IblpzLUpxTU41VWRPWmhqWlpISjZaOXBuMXdjSlFFYnowNDVXajhWWktiTDJrNTFIZHg1YXdYRU8xMU0yaS1IOXg2d0Yyd0w0TEhvV1p6YUVCTXJweG9mY1JTempfSXIyc0puMVlDYUJobklXOFR6OWp0d1NQUUs5VHZJakMxSHZPSWNYaFl2MURzcXY4M0RKTjFmU0w1RmJ4eU1kb3hweU10SXA5SVJMTF9MTXd5UTBMMWNsVHlRUkNwanRNTHJEODR2bGtQTjMtVElVZS1jb285b2xDbE56enBKeFRhUWtzazNiMGowTWdXMVhMa2drQzdGOWxiUU5vdkViZFliR2JNRlIwU01tNDBmSWVwV3N1SzVkWkppdTA?oc=5",
-       "source": "Benzinga",
-       "published": "2026-12-23T01:00:16+00:00",
-       "lang": "ko"
-      },
+      "date": "2026-12-23",
+      "close": 87.32,
+      "change_pct": 1.13,
+      "volume": 67303000,
+      "reason": null,
       "news": [
+       {
+        "title": "Is Sandisk Stock a Buy at About 70% Below Its June Peak?",
+        "link": "https://www.fool.com/investing/2026/12/23/is-sandisk-stock-a-buy-at-about-70-below-its-june-peak/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-24T03:50:03+00:00",
+        "lang": "en",
+        "title_ko": "Sandisk 주식은 6월 최고치보다 약 70% 낮은 수준에서 매수하고 있습니까?"
+       },
        {
         "title": "Jeep-maker price hike sends big signal to Micron, SanDisk stocks",
         "link": "https://www.thestreet.com/investing/stocks/jeep-maker-price-hike-sends-big-signal-to-micron-sandisk-stocks?.tsrc=rss",
@@ -5872,14 +5839,6 @@
         "published": "2026-12-24T01:03:00+00:00",
         "lang": "en",
         "title_ko": "지프 메이커 가격 인상은 마이크론, 샌디스크 주식에 큰 신호를 보낸다"
-       },
-       {
-        "title": "SK Hynix, Micron, or Sandisk: Which Is the Cheapest Memory Stock?",
-        "link": "https://www.fool.com/investing/2026/12/23/sk-hynix-micron-or-sandisk-which-is-the-cheapest-memory-stock/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-23T23:40:02+00:00",
-        "lang": "en",
-        "title_ko": "SK하이닉스, 마이크론, 샌디스크 중 가장 저렴한 메모리 주식은?"
        }
       ]
      },
@@ -5890,8 +5849,23 @@
       "close": 58.0,
       "change_pct": 1.99,
       "volume": 64209600,
-      "reason": null,
+      "reason": {
+       "title": "Why Is Intel Stock Up? INTC Rises 2.0% as Chip Stocks Rally (Dec 23)",
+       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSZk5Zc1JsbllmVUd3U05lYktfWnZnaEVHdkJqZ3hsajVhYnBiSk1QLThLNlZ0UG0wY2tRNW5HMzRDWFowQkwzRXM3UWowSFRaemhhZ0ZLZXk1WFNZaG4zWXEyNE5rWG1MYUZpTkhaMzQ3VW9pblFHcEpqR2Exd2M?oc=5",
+       "source": "Gotrade",
+       "published": "2026-12-24T03:30:00+00:00",
+       "lang": "en",
+       "title_ko": "인텔 주식이 상승하는 이유는 무엇입니까? INTC는 칩 주식 반등으로 2.0% 상승합니다(12월 23일)"
+      },
       "news": [
+       {
+        "title": "Chinese Tech Giants Reportedly Committed to Buy Over 2 Million of Intel's New Chips. Here's What I Think of the Stock Now.",
+        "link": "https://www.fool.com/investing/2026/12/23/chinese-tech-giants-reportedly-committed-to-buy-over-2-million-of-intel-s-new-chips-here-s-what-i-think-of-the-stock-now/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-24T04:54:02+00:00",
+        "lang": "en",
+        "title_ko": "중국 거대 기술 기업이 인텔의 새 칩을 200만 개 이상 구매하기로 약속한 것으로 알려졌습니다. 지금 주식에 대해 내가 생각하는 것은 다음과 같습니다."
+       },
        {
         "title": "Nvidia stumbled in China; now Intel wants its spot",
         "link": "https://www.thestreet.com/technology/intel-wants-nvidia-china-spot?.tsrc=rss",
@@ -5899,14 +5873,6 @@
         "published": "2026-12-24T02:37:00+00:00",
         "lang": "en",
         "title_ko": "엔비디아는 중국에서 실패했다. 이제 인텔은 그 자리를 원합니다"
-       },
-       {
-        "title": "Is Too Much Of Your Money In Intel Stock?",
-        "link": "https://www.trefis.com/stock/intc/articles/638152/is-too-much-of-your-money-in-intel-stock/2026-12-23?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-23T20:00:06+00:00",
-        "lang": "en",
-        "title_ko": "귀하의 돈이 인텔 주식에 너무 많이 투자되어 있습니까?"
        }
       ]
      },
@@ -5946,13 +5912,13 @@
      }
     ],
     "live": false,
-    "fetched_at": "2026-12-24T02:52:56+00:00"
+    "fetched_at": "2026-12-24T06:36:03+00:00"
    }
   },
   "sectors": {
    "status": "ok",
-   "attempted_at": "2026-12-24T02:52:40+00:00",
-   "last_success_at": "2026-12-24T02:52:40+00:00",
+   "attempted_at": "2026-12-24T06:35:48+00:00",
+   "last_success_at": "2026-12-24T06:35:48+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-23",
@@ -5985,13 +5951,13 @@
       "name": "기술"
      },
      {
-      "symbol": "XLC",
+      "symbol": "XLRE",
       "name_ko": null,
-      "date": "2026-12-22",
-      "close": 116.23,
-      "change_pct": 0.87,
-      "volume": 5007100,
-      "name": "통신"
+      "date": "2026-12-23",
+      "close": 44.64,
+      "change_pct": 0.9,
+      "volume": 5290200,
+      "name": "부동산"
      },
      {
       "symbol": "XLB",
@@ -6010,15 +5976,6 @@
       "change_pct": 0.68,
       "volume": 6808000,
       "name": "헬스케어"
-     },
-     {
-      "symbol": "XLRE",
-      "name_ko": null,
-      "date": "2026-12-22",
-      "close": 44.24,
-      "change_pct": 0.68,
-      "volume": 4333500,
-      "name": "부동산"
      },
      {
       "symbol": "XLU",
@@ -6048,6 +6005,15 @@
       "name": "필수소비재"
      },
      {
+      "symbol": "XLC",
+      "name_ko": null,
+      "date": "2026-12-23",
+      "close": 116.62,
+      "change_pct": 0.34,
+      "volume": 4491600,
+      "name": "통신"
+     },
+     {
       "symbol": "XLY",
       "name_ko": null,
       "date": "2026-12-23",
@@ -6067,31 +6033,75 @@
      }
     ],
     "live": false,
-    "fetched_at": "2026-12-24T02:52:56+00:00"
+    "fetched_at": "2026-12-24T06:36:03+00:00"
    }
   },
   "news": {
    "status": "ok",
-   "attempted_at": "2026-12-24T02:52:40+00:00",
-   "last_success_at": "2026-12-24T02:52:40+00:00",
+   "attempted_at": "2026-12-24T06:35:48+00:00",
+   "last_success_at": "2026-12-24T06:35:48+00:00",
    "error": null,
    "data": {
     "items": [
      {
-      "title": "Any Investor Could Have Made Money on Palo Alto’s Earnings, If They Looked",
-      "link": "https://247wallst.com/investing/2026/12/23/any-investor-could-have-made-money-on-palo-altos-earnings-if-they-looked/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T02:36:51+00:00",
-      "lang": "en",
-      "title_ko": "투자자라면 누구나 Palo Alto의 수익으로 돈을 벌 수 있었을 것입니다."
+      "title": "美·유럽 증시, 24일 크리스마스이브 맞아 조기 폐장·휴장",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByV1pZMDZPSDVyRGxJWVhLZDlHMEdKV3dqME5pdHcyRHJ4bHRva2R4WXdkejNtQ2RkdXRUVVcycDNBVUFEc2hFaHgwbmdGbWs0bDYySmtCOUpoRzRf?oc=5",
+      "source": "뉴스핌",
+      "published": "2026-12-24T06:04:00+00:00",
+      "lang": "ko"
      },
      {
-      "title": "Asian stocks track Wall Street higher as tech enjoys bounce",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-street-022051354.html?.tsrc=rss",
+      "title": "The Stock Market Did Something This Fall That Only 8 Other Years Out of 76 Can Match. History Says How December Usually Ends.",
+      "link": "https://www.fool.com/investing/2026/12/24/the-stock-market-did-something-this-fall-that-only-8-other-years-out-of-76-can-match-history-says-how-december-usually-ends/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-24T02:20:51+00:00",
+      "published": "2026-12-24T06:01:02+00:00",
       "lang": "en",
-      "title_ko": "기술주가 반등을 즐기면서 아시아 주식은 월스트리트를 더 높이 추적합니다."
+      "title_ko": "주식시장은 이번 가을에 76년 중 8년만이 비교할 수 있는 일을 했습니다. 역사는 12월이 보통 어떻게 끝나는지를 말해줍니다."
+     },
+     {
+      "title": "Ryan Detrick Says Don’t Bet Against Santa — But A Fourth Failed Rally Could Spell Trouble For Stocks In 2027",
+      "link": "https://stocktwits.com/news-articles/markets/equity/santa-claus-rally-ryan-detrick-sp500-2027-outlook/cNdkS89Ra7l?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T05:43:55+00:00",
+      "lang": "en",
+      "title_ko": "Ryan Detrick은 산타에게 베팅하지 말라고 말합니다. 하지만 네 번째 랠리가 실패하면 2027년 주식에 문제가 생길 수 있습니다."
+     },
+     {
+      "title": "The S&P 500 Growth Index Just Changed Its Rules. Here's What That Means for Millions of Investors.",
+      "link": "https://www.fool.com/investing/2026/12/24/sp-500-growth-index-changed-its-rules-heres-what-means-for-millions-of-investors/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T05:37:48+00:00",
+      "lang": "en",
+      "title_ko": "S&P 500 성장 지수의 규칙이 변경되었습니다. 이것이 수백만 명의 투자자에게 의미하는 바는 다음과 같습니다."
+     },
+     {
+      "title": "Her Mother Bought 20 Gold Coins for About $14,250 as Stocks Crashed in 2008 and Hid Them in the Freezer. Her 67-Year-Old Daughter Found Them Worth About $73,000, and the Gain From Her Lifetime Will Never Be Taxed",
+      "link": "https://247wallst.com/personal-finance/2026/12/23/her-mother-bought-20-gold-coins-for-about-14250-as-stocks-crashed-in-2008-and-hid-them-in-the-freezer-her-67-year-old-daughter-found-them-worth-about-73000-and-the-gain-from-her-lifetime-will-ne/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-24T04:26:00+00:00",
+      "lang": "en",
+      "title_ko": "그녀의 어머니는 2008년 주식이 폭락하면서 약 14,250달러에 금화 20개를 사서 냉동실에 숨겨 두었습니다. 그녀의 67세 딸은 그 돈이 약 73,000달러의 가치가 있다는 것을 알게 되었으며, 평생 동안 얻은 이익에는 세금이 부과되지 않습니다."
+     },
+     {
+      "title": "[뉴스프레소] 뉴욕증시, PCE 3년래 최고에도 반등 성공… 마이클버리 다시 콜옵션?",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aWkVvYlhtVVBYTWVWM1lPMzJiZkc1bEdaOFpEX21LVzB3SHpPVkhOZVEya2RVYldMSjgyZ0ZHRGFRV0ttcHJlUTFwa3dNTFJlazNSdXlYNzhLVjRTNHdlaTlJQW1CeFFG0gFuQVVfeXFMTnNWejBUSlJoQl9TcV9UQ3ZBeTVYbUhkYnVCeEpWSGdOSkdvQUh1Nk9CWkxZYmx2cHVsN3BvTTlwdThReWtkOXhoRl9lcFRpT1ZIb2R0Z2hCVDQxVG9Lbkg5Y2MyQTlhdy11VWkxenc?oc=5",
+      "source": "머니투데이",
+      "published": "2026-12-24T04:10:33+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "[경제읽기] 미중 무역휴전 연장…뉴욕증시, 연말 산타랠리 재개",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VWnlPTkF3dnN2a3dZWEFFUUNOc3hqTDlvelhmeTAtLUtPdlN3S2o0ellCb3puU1RPSU8yMFk1NEtTLXNBMnBJQjFuWS1MZDYwR3NDUGZ1ZVA3NThoUklnZzUxdEZfWFNydWg0YlNOTzNWdGs4?oc=5",
+      "source": "연합뉴스 한민족센터",
+      "published": "2026-12-24T04:08:17+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "[뉴스프레소] 뉴욕증시, 반도체 수출 규제에 일제히 하락…엔비디아 강등 쇼크",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CUUhUSHFJRG43ZmVBa1pQMEgtVzFSNjY0cnNmbXZDaUk2dS1BZmw0WWJTcVlxYUFIZk4wcnRJeGkwZ2g4VmpNQ3VyMDFINHVjcG5FUXBKanZiZk9KZHAzSEFCUXNmTjdY0gFuQVVfeXFMTThRbzdhZFpJaUtuRkVXZkJ5YVdyb1E5MmdMTy02T0dLZzRYVTBQRmhFbUIxQ0hiMlRjNDI3TklkVERCS0Zra2pFRUhBaVZNSFE3TWRlbGZHWWhhbGxsZE9kRVZCVTZFNTlFNU15WlE?oc=5",
+      "source": "머니투데이",
+      "published": "2026-12-24T03:33:09+00:00",
+      "lang": "ko"
      },
      {
       "title": "뉴욕증시, 기술주 강세로 하루 만에 반등…다우 5만106.46·나스닥 1.14%↑",
@@ -6101,144 +6111,100 @@
       "lang": "ko"
      },
      {
-      "title": "SpaceX Just Recovered an Entire Starship for the First Time. Here's What I Think It's Worth to the Stock.",
-      "link": "https://www.fool.com/investing/2026/12/23/spacex-just-recovered-an-entire-starship-for-the-first-time-here-s-what-i-think-it-s-worth-to-the-stock/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T02:13:02+00:00",
-      "lang": "en",
-      "title_ko": "SpaceX가 처음으로 우주선 전체를 복구했습니다. 제가 생각하는 주식 가치는 다음과 같습니다."
-     },
-     {
-      "title": "[환율 전망] 1주일 남은 연말, 환율도 안정적 흐름",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUN1p4Z0hDUmNpakc1NDJ2VWZKM2g2NUZLRmUybDgxOW1vY2RCUTV4VTh0SE1xb2dXWlVzQVlwbUQ1dDlWNWJRX2ttWnZnLVYyQ29Gb0NTUjJiV2pDbjE2eQ?oc=5",
-      "source": "KB Think",
-      "published": "2026-12-24T02:04:15+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "미국 증시 다우 5만선 회복, 근원 PCE 물가 3.4% 3년 최고에도 나스닥 1.14% 상승",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wMXBVOTJiUS1Ub3RiYmRrNUVqWE9qaWRKNjhMNjNuQkZxOWZURW9JM085NVdqV1ZXVWxWcUZBUGN3OVBQVm9jak0yZEhUSXJOcXJ1NlhUb1NIUTVId1ktVVV4UVZ6cjQ?oc=5",
-      "source": "제민일보",
-      "published": "2026-12-24T01:59:05+00:00",
-      "lang": "ko"
-     },
-     {
       "title": "미 대중 반도체 수출통제 강화에 뉴욕증시 일제 하락",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zUGFZbE43OVg0VUtZcUVqd3V4bTBZRVQyMjh1U3dwZGhEc1RPQmZfalRyclhzcHpKMXo3cEVlSkFGdFVBV0xPaWRRVWpFaHJHTUNNNlVMMNIBXEFVX3lxTE9WZnlmb0lzb19CMDV6ZFZ4UkJzSi1KaWs1d2g5RVlZaVlLNWVRZFpfQlFsRjJQWXNrbUZjdUFsdTVoSEttNDBjdURJVU0zWnlJUUZneVRrcjZKa0t6?oc=5",
       "source": "기독일보",
       "published": "2026-12-24T01:47:15+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "U.S. stock futures steady after Wall St gains on trade truce extension",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-014356256.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-24T01:43:56+00:00",
-      "lang": "en",
-      "title_ko": "무역 휴전 연장으로 월스트리트가 이익을 얻은 후 미국 주식 선물은 안정적입니다."
-     },
-     {
-      "title": "뉴욕증시, 반도체 수출통제법·엔비디아 강등에 하락…나스닥 1.08%↓",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Ud1JIRGotYVBnMy1PNlYtaFh6WE5FazBQaGRNTjRHU3VJM18xaGFIYnIteEtHck92UHR6RDUwbzFzWUNJOE9KNw?oc=5",
-      "source": "씬짜오베트남",
-      "published": "2026-12-24T01:17:58+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "[개장] 뉴욕증시, 미·중 무역 휴전 연장에 반도체 반등..다우 5만 회복 By 알파경제 alphabiz",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iaHVUNjl0RXNWaVp4dnlJOTY0ZW1qTzJaeWIwUDFsZWxLODgxOHdBdEVRblZSOFdtNzBNaXNWMWdjQ04wejZBR0ZoWXhlcjJOYXVOMUFfOUliQmQ1QWZMLXhrbm1fSzhxbEVsX0t0ajA?oc=5",
-      "source": "Investing.com 한국어",
-      "published": "2026-12-24T01:17:00+00:00",
       "lang": "ko"
      }
     ],
     "keywords": [
      {
       "word": "fed",
-      "count": 9,
+      "count": 8,
       "ko": "연준"
      },
      {
-      "word": "christmas",
-      "count": 8,
-      "ko": null
-     },
-     {
       "word": "inflation",
-      "count": 8,
+      "count": 5,
       "ko": "인플레이션"
      },
      {
       "word": "china",
-      "count": 6,
+      "count": 4,
       "ko": "중국"
      },
      {
-      "word": "chip",
-      "count": 6,
-      "ko": "반도체"
-     },
-     {
-      "word": "nvidia",
-      "count": 6,
-      "ko": "엔비디아"
-     },
-     {
-      "word": "spacex",
-      "count": 6,
-      "ko": "스페이스X"
-     },
-     {
-      "word": "tech",
-      "count": 6,
-      "ko": "기술주"
-     },
-     {
-      "word": "trump",
-      "count": 6,
-      "ko": "트럼프"
+      "word": "dec",
+      "count": 4,
+      "ko": null
      },
      {
       "word": "hikes",
-      "count": 5,
+      "count": 4,
       "ko": null
      },
      {
       "word": "rate",
-      "count": 5,
+      "count": 4,
       "ko": "금리"
      },
      {
-      "word": "states",
-      "count": 5,
-      "ko": null
-     },
-     {
       "word": "wall",
-      "count": 5,
+      "count": 4,
       "ko": "월가"
      },
      {
-      "word": "anthropic",
-      "count": 4,
-      "ko": "앤트로픽"
+      "word": "fall",
+      "count": 3,
+      "ko": null
      },
      {
-      "word": "billion",
-      "count": 4,
-      "ko": "10억달러"
+      "word": "gain",
+      "count": 3,
+      "ko": null
+     },
+     {
+      "word": "jpmorgan",
+      "count": 3,
+      "ko": null
+     },
+     {
+      "word": "key",
+      "count": 3,
+      "ko": null
+     },
+     {
+      "word": "nvidia",
+      "count": 3,
+      "ko": "엔비디아"
+     },
+     {
+      "word": "points",
+      "count": 3,
+      "ko": null
+     },
+     {
+      "word": "president",
+      "count": 3,
+      "ko": null
+     },
+     {
+      "word": "rises",
+      "count": 3,
+      "ko": null
      }
     ],
-    "keyword_base_count": 119
+    "keyword_base_count": 50
    }
   },
   "calendar": {
    "status": "ok",
-   "attempted_at": "2026-12-24T02:52:40+00:00",
-   "last_success_at": "2026-12-24T02:52:40+00:00",
+   "attempted_at": "2026-12-24T06:35:48+00:00",
+   "last_success_at": "2026-12-24T06:35:48+00:00",
    "error": null,
    "data": {
-    "today_et": "2026-12-23",
+    "today_et": "2026-12-24",
     "start": "2026-12-01",
     "end": "2027-02-28",
     "events": [
@@ -6349,12 +6315,6 @@
     "warnings": [],
     "sessions": [
      {
-      "date": "2026-12-22",
-      "open": "2026-12-22T23:30:00+09:00",
-      "close": "2026-12-23T06:00:00+09:00",
-      "early": false
-     },
-     {
       "date": "2026-12-23",
       "open": "2026-12-23T23:30:00+09:00",
       "close": "2026-12-24T06:00:00+09:00",
@@ -6436,6 +6396,12 @@
       "date": "2027-01-13",
       "open": "2027-01-13T23:30:00+09:00",
       "close": "2027-01-14T06:00:00+09:00",
+      "early": false
+     },
+     {
+      "date": "2027-01-14",
+      "open": "2027-01-14T23:30:00+09:00",
+      "close": "2027-01-15T06:00:00+09:00",
       "early": false
      }
     ]

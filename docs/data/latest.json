@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-25T02:43:31+00:00",
+ "generated_at": "2026-12-25T06:48:36+00:00",
  "sections": {
   "fx": {
    "status": "ok",
-   "attempted_at": "2026-12-25T02:43:31+00:00",
-   "last_success_at": "2026-12-25T02:43:31+00:00",
+   "attempted_at": "2026-12-25T06:48:36+00:00",
+   "last_success_at": "2026-12-25T06:48:36+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-25",
-    "rate": 1333.02,
+    "rate": 1336.09,
     "prev_rate": 1336.25,
     "prev_date": "2026-12-24",
-    "change_pct": -0.24,
+    "change_pct": -0.01,
     "summary": [
-     "환율이 3원 내렸어요 (1달러 = 1,333원).",
+     "환율이 0.2원 내렸어요 (1달러 = 1,336원).",
      "달러가 싸지면, 미국 주식을 원화로 따진 가치는 줄어들어요."
     ],
     "source": "Yahoo Finance"
@@ -21,8 +21,8 @@
   },
   "nasdaq": {
    "status": "ok",
-   "attempted_at": "2026-12-25T02:43:31+00:00",
-   "last_success_at": "2026-12-25T02:43:31+00:00",
+   "attempted_at": "2026-12-25T06:48:36+00:00",
+   "last_success_at": "2026-12-25T06:48:36+00:00",
    "error": null,
    "data": {
     "name": "나스닥 종합",
@@ -1737,13 +1737,13 @@
      "summary": "원화로 투자했다면 나스닥 지수는 +0.63%예요 (달러 기준 +0.63% + 환율 -0.01% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-25T02:43:44+00:00"
+    "fetched_at": "2026-12-25T06:48:52+00:00"
    }
   },
   "sp500": {
    "status": "ok",
-   "attempted_at": "2026-12-25T02:43:31+00:00",
-   "last_success_at": "2026-12-25T02:43:31+00:00",
+   "attempted_at": "2026-12-25T06:48:36+00:00",
+   "last_success_at": "2026-12-25T06:48:36+00:00",
    "error": null,
    "data": {
     "name": "S&P 500",
@@ -3291,13 +3291,13 @@
      "summary": "원화로 투자했다면 S&P 500 지수는 +0.71%예요 (달러 기준 +0.71% + 환율 -0.01% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-25T02:43:44+00:00"
+    "fetched_at": "2026-12-25T06:48:52+00:00"
    }
   },
   "gold": {
    "status": "ok",
-   "attempted_at": "2026-12-25T02:43:31+00:00",
-   "last_success_at": "2026-12-25T02:43:31+00:00",
+   "attempted_at": "2026-12-25T06:48:36+00:00",
+   "last_success_at": "2026-12-25T06:48:36+00:00",
    "error": null,
    "data": {
     "name": "국제 금값",
@@ -4732,13 +4732,13 @@
      "summary": "원화로 투자했다면 금 값은 +0.77%예요 (달러 기준 +0.78% + 환율 -0.01% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-25T02:43:44+00:00"
+    "fetched_at": "2026-12-25T06:48:52+00:00"
    }
   },
   "fear_greed": {
    "status": "ok",
-   "attempted_at": "2026-12-25T02:43:31+00:00",
-   "last_success_at": "2026-12-25T02:43:31+00:00",
+   "attempted_at": "2026-12-25T06:48:36+00:00",
+   "last_success_at": "2026-12-25T06:48:36+00:00",
    "error": null,
    "data": {
     "score": 54.29,
@@ -5141,8 +5141,8 @@
   },
   "vix": {
    "status": "ok",
-   "attempted_at": "2026-12-25T02:43:31+00:00",
-   "last_success_at": "2026-12-25T02:43:31+00:00",
+   "attempted_at": "2026-12-25T06:48:36+00:00",
+   "last_success_at": "2026-12-25T06:48:36+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-24",
@@ -5429,13 +5429,13 @@
      ]
     ],
     "live": false,
-    "fetched_at": "2026-12-25T02:43:44+00:00"
+    "fetched_at": "2026-12-25T06:48:52+00:00"
    }
   },
   "movers": {
    "status": "ok",
-   "attempted_at": "2026-12-25T02:43:31+00:00",
-   "last_success_at": "2026-12-25T02:43:31+00:00",
+   "attempted_at": "2026-12-25T06:48:36+00:00",
+   "last_success_at": "2026-12-25T06:48:36+00:00",
    "error": null,
    "data": {
     "universe": "나스닥-100",
@@ -5606,7 +5606,13 @@
       "close": 220.35,
       "change_pct": -2.67,
       "volume": 1312700,
-      "reason": null,
+      "reason": {
+       "title": "Semtech (NASDAQ:SMTC) Stock Falls 4% After a Record $145 Million Data Center Quarter",
+       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMlE0LXVpU0JBOFc2T25NS2dqRU81WVRudlFZZ0VoZktzNUlCbFlTUWhGQjNZZ3llcWdyX3E4WTF5UmFnckU4cHJqMndsM1V2YlZmM2lkZ0h3OUoweXRLS0E0OHFlZ1ltYmlRTXg5OHgxWHFQM1dMcHRIS2Zra3VKTGZXZzVDcWstQUVGR0FBZFlSc0U5RnVzNWtTV29GXzVGWWRYNE5TUERpTWRLZ3BoR2swVHE3QQ?oc=5",
+       "source": "kalkine.com",
+       "published": "2026-12-24T19:33:00+00:00",
+       "lang": "en"
+      },
       "news": [
        {
         "title": "Teradyne Expands Memory Test Portfolio: Can it Beat KLAC & COHU?",
@@ -5701,10 +5707,10 @@
       "change_pct": -1.81,
       "volume": 1679500,
       "reason": {
-       "title": "[미국 특징주] 마벨·루멘텀 1150억달러 빅딜… 자문 수수료만 2억달러",
-       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tYmJTZ2t4UUU2SXpnU2ZYTzhVMjB0cjJEd2tFbWI2VE9zWTdlXzdqR0lhd19rMklNV3Y3QjB3cjFRMDNrY3Zxd1lVbUVpRkx1c3BfRnV5NDIwRThL?oc=5",
-       "source": "뉴스핌",
-       "published": "2026-12-24T04:56:00+00:00",
+       "title": "2026년 12월 25일 미국 AI 관련주, 마벨 루멘텀 인수 지연 우려에 2.41% 하락",
+       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03OHlUTXlWN290SjJQdGJpYmVJanQ1U0ZPdldsNGk1UHNNQVFjNVBsdzhMMkVZLURDUFBWeTA5TXpzaDFhaHpZLWhxT2QwWHBUM3MyMA?oc=5",
+       "source": "AI 매터스",
+       "published": "2026-12-25T00:30:51+00:00",
        "lang": "ko"
       },
       "news": [
@@ -5778,20 +5784,18 @@
       },
       "news": [
        {
-        "title": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
-        "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/cNdlBc2RaJM?.tsrc=rss",
+        "title": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom.",
+        "link": "https://www.fool.com/investing/2026/12/25/michael-burry-just-bought-broadcom-stock-and-got-out-of-nvidia-here-s-what-i-think-about-broadcom/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-24T23:27:17+00:00",
-        "lang": "en",
-        "title_ko": "Dan Ives는 AI 구축 강도에 비해 칩 매도가 과도하다고 주장합니다. 하이퍼스케일러 Capex가 다음 촉매제라고 말합니다."
+        "published": "2026-12-25T06:31:02+00:00",
+        "lang": "en"
        },
        {
-        "title": "Here's How Many Shares of Coca-Cola You'd Need for $10,000 in Yearly Dividends",
-        "link": "https://www.fool.com/investing/2026/12/24/here-s-how-many-shares-of-coca-cola-you-d-need-for-usd10-000-in-yearly-dividends/?.tsrc=rss",
+        "title": "1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen",
+        "link": "https://www.fool.com/investing/2026/12/24/1-top-cryptocurrency-to-buy-with-roughly-130-upside-over-the-next-year-according-to-td-cowen/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-24T23:20:02+00:00",
-        "lang": "en",
-        "title_ko": "연간 배당금 10,000달러에 필요한 코카콜라 주식 수는 다음과 같습니다."
+        "published": "2026-12-25T04:50:01+00:00",
+        "lang": "en"
        }
       ]
      },
@@ -5802,14 +5806,7 @@
       "close": 87.46,
       "change_pct": 0.17,
       "volume": 51508200,
-      "reason": {
-       "title": "INTC, AMD, MU, SNDK, SOXX: Chips, Memory Stocks Slip Premarket After Sharp October Rally",
-       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNamVjbzdNajhiZ1BJa1piWS04SVdfV2FINFkxMU01U0NTYmU0UXZ6QXg1RkZxcVNTLTVLVEZNTC1WdmhCUDA5ZDF6VmJPdWIzOUF3NjR6Mk9tdWxCMjVpUHFfaTJUeFUyS3ZYQTBtQW1ETVdUT3lhTmxhT2FjSXdLVkhIZ3lVZjBHaE9MbkdPckN1RUhIb1c5cmV4SGZPQ2pmTklVdlIyZXpNSFFOSXRtb184SkxrNF9kbDRkUGNxS2ZodkVidDZlMFh6WFc1YmlrQW1oX2hPWjFfSkJaOFJ3?oc=5",
-       "source": "Stocktwits",
-       "published": "2026-12-24T23:49:06+00:00",
-       "lang": "en",
-       "title_ko": "INTC, AMD, MU, SNDK, SOXX: 칩, 메모리 주식은 급격한 10월 랠리 이후 시판 전 하락"
-      },
+      "reason": null,
       "news": [
        {
         "title": "Where Will Sandisk Stock Be by the End of 2027?",
@@ -5932,13 +5929,13 @@
      }
     ],
     "live": false,
-    "fetched_at": "2026-12-25T02:43:44+00:00"
+    "fetched_at": "2026-12-25T06:48:52+00:00"
    }
   },
   "sectors": {
    "status": "ok",
-   "attempted_at": "2026-12-25T02:43:31+00:00",
-   "last_success_at": "2026-12-25T02:43:31+00:00",
+   "attempted_at": "2026-12-25T06:48:36+00:00",
+   "last_success_at": "2026-12-25T06:48:36+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-24",
@@ -6053,105 +6050,97 @@
      }
     ],
     "live": false,
-    "fetched_at": "2026-12-25T02:43:44+00:00"
+    "fetched_at": "2026-12-25T06:48:52+00:00"
    }
   },
   "news": {
    "status": "ok",
-   "attempted_at": "2026-12-25T02:43:31+00:00",
-   "last_success_at": "2026-12-25T02:43:31+00:00",
+   "attempted_at": "2026-12-25T06:48:36+00:00",
+   "last_success_at": "2026-12-25T06:48:36+00:00",
    "error": null,
    "data": {
     "items": [
      {
-      "title": "[해외시황] 뉴욕증시, 산타랠리 기대감에 '상승'…나스닥 0.63%↑",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uWGxRSE45VmtocVFUOTlKalZXbXItOHVxdHlJb1J0Yjk5RXN6bmVpR2p0NFRlQTVaQ1lEZFl5V3hJdnp3T1dDNFV3TkRWVWxwd3RrT3VoaVB1R0hwZkRFSA?oc=5",
-      "source": "프라임경제",
-      "published": "2026-12-25T02:26:59+00:00",
+      "title": "미중 '관세 휴전' 6개월 연장에 뉴욕증시 상승…다우 5만500선 마감",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VRVFFVW9wTmplSUpiNHdlb0NELXNleGR1am9HbHo5NFEzaGYzTlotc3JGcjJzeklCWlZqR01wLUpENjBBaUt3R3BxZV9TeTE0UVR1TFFOWC1jYlh6dmZ1Rnpnd1dCRE9rR0E?oc=5",
+      "source": "콕스뉴스",
+      "published": "2026-12-25T06:20:25+00:00",
       "lang": "ko"
      },
      {
-      "title": "Netflix Stock Fell 33% in 2026. Is It Finally a Buy?",
-      "link": "https://www.fool.com/investing/2026/12/24/netflix-stock-fell-33-in-2026-is-it-finally-a-buy/?.tsrc=rss",
+      "title": "[2026 증시 실록] 9월호 해외편 | 연준 3년 만의 금리 인상…나스닥은 보란 듯 사상 최고치",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xSjlER3g1NlptRXVyRzlVR1B6ejQ0QmxIRG0xUFJyVUZhdHJZcGNYalhtM0kxV2swQXR4ZjFBN1d2YURRMDVRZFZmQk1pWXV4NkxTdFRmdmNqRURFLXpJdQ?oc=5",
+      "source": "https://www.theconnectmoney.com/",
+      "published": "2026-12-25T05:16:00+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-25T04:54:35+00:00",
+      "lang": "en"
+     },
+     {
+      "title": "뉴욕 증시 '산타 랠리' 시작...연말연시 상승장 기대감 고조",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91VFQzajlHd3BLb29IUk9nQk9LUU02MGJ3b19kMmZIMnVQRElOT1NIWE9Ga2lXeWd4cFYtWU9mVDJ2Tkcwa2JMdTF0S3VFN25xRjNuazhVeVFkQVVNenc?oc=5",
+      "source": "YTN",
+      "published": "2026-12-25T04:01:00+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "[뉴욕증시 주간결산] 칩 규제·물가 부담에도 2주 연속 상승…다우 1.95%·S&P500 1.78%↑",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01OHhRTkd2eVk5TFJYYVdWc0VvLVRKVS1SaF8tbUs5NkRXOXM2NVlwUmRKdXI2RnlPeDJtNUVYa0xhcU10YVlTSU5sV0gxeVJ3Z09EdU02RmhINjFhQ0pDUGtvWHZYZDZ2X1dzX1hlVknSAXRBVV95cUxPQy1jaHh6YnMtb2pzV2RYblNGQmpvb1RlSFhDYk5ZNzYycVhZdEYxbnVpSlNjMUNzajY2cHpmWTNOeFduQktubnBWMHA2NTJobkoxa25MWFBGXzh4Wm9FRUtJaktRNTJZU0tnYUlOZnJhT0tVVQ?oc=5",
+      "source": "더페어",
+      "published": "2026-12-25T03:49:29+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "5 Stocks Jim Cramer Has Warned Are Too Expensive",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-warned-034722439.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2026-12-25T02:11:02+00:00",
-      "lang": "en",
-      "title_ko": "2026년 넷플릭스 주가 33% 하락. 드디어 매수인가?"
+      "published": "2026-12-25T03:47:22+00:00",
+      "lang": "en"
      },
      {
-      "title": "[미국증시] S&P500 7400 돌파…손정의 거품론 반박",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLZEdWY05BV2N5Y01qS19YUW9QQVBhN2hHSUJfY0x2X0RFNFV6RVBOWllpczhtNGkya2pRb25YOS1PQXhSTEhWVGpIUG1FUlNkdlhZZ2NUaXU0SGY1TDdDUjNPeTJoemM3?oc=5",
-      "source": "자본시장뉴스",
-      "published": "2026-12-25T02:10:00+00:00",
-      "lang": "ko"
+      "title": "Dutch Bros’ 250-Shop Expansion Plan Comes With a Risk Jim Cramer Has Flagged",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/dutch-bros-250-shop-expansion-034713856.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-25T03:47:13+00:00",
+      "lang": "en"
      },
      {
-      "title": "[친절한 경제] 나스닥 1.20% 올랐는데 반도체는 왜 4.43% 빠졌나",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAybjBNNEUxaldhUkg5dF9nbEJHSDBuajNfZXF5bHVNRFQxMTlCdGFDeWFwZWhjRW1DcWVxeF9rX0U4UERWelBzaWFuVXE0SGRpMTN3SWNWeWM2ODQ4TVNPRVFjN0xpaFlEV3Zv?oc=5",
-      "source": "https://www.standingout.kr/",
-      "published": "2026-12-25T01:59:01+00:00",
-      "lang": "ko"
+      "title": "Jim Cramer Favored Two Restaurant Rivals Despite Shake Shack’s Growth",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-favored-two-restaurant-034704016.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-25T03:47:04+00:00",
+      "lang": "en"
      },
      {
-      "title": "United Airlines co-pilot becomes 'incapacitated' mid-air so flight attendant steps in to land plane",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNGljQVYtTm5tX21VWEtsTWNxalFhakkxUml4TlllYmJLSExiTjN6djRzSm5wQkNwQW5Cbk93a0Fpdlc1SUFvWGV2SFFJQmYyOWsyejBOUjNSM3FPVVpROFZyU3k3eHRIeVNram91RlpHTHFjd1dXeTFOMFMxMU1oZndYNU1ZaWUwQlhmb0x2MXRKamdyTTZCOERub2FQNDFCSUlaZlJzMGRrU3lxNGFwUWJvUUpMX0s2bjI2YlFKdlFoODJMcF9Ub2lxREdmS0k5aGc?oc=5",
-      "source": "New York Post",
-      "published": "2026-12-25T01:58:00+00:00",
-      "lang": "en",
-      "title_ko": "유나이티드 항공 부조종사가 공중에서 '무능력'해 승무원이 착륙 비행기에 탑승"
+      "title": "Rockwell Automation’s Improving Earnings Tell Only Half the Story for Jim Cramer",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/rockwell-automation-improving-earnings-tell-034648208.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-25T03:46:48+00:00",
+      "lang": "en"
      },
      {
-      "title": "뉴욕증시, 산타 랠리 기대에 일제히 상승…다우 0.86%↑",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNTC1NeWdRTHo1MThSNVh6VE5CNXZ5ck5Zc3RlakdvVVc2WWtVWXNuUURMNTlQRW5UdW9EbWtBaTdmMG9NblhiVEdzNG81bWdIVzZGdS1xZDBBQktiMUtWWFl5ZmFJeHR2Q3lONHJ0SHTSAXRBVV95cUxNRlkxeTRzMS1kREZZUnV3NUVMSGg2b2x4REV2SFFPWFdyczRwSlFwMWR0VG8xVXdTVnplV0FDNktwMzUzc1R5SWJMSVpqT3M3cl9BLW8xQWljaVF3MThnMFJNa05vUzVudDVtRmJrbHR1RTJUbQ?oc=5",
-      "source": "산경투데이",
-      "published": "2026-12-25T01:51:17+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "뉴욕증시, 미·중 무역 휴전 연장에 상승…빅테크 강세에도 반도체 ETF 0.96% 하락",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lTGNQdDUxMllUNmUzWWkzVHNIM0FOTU5OaVZNNFA3cG9ESzE5S3NVQWowblItSUpoSjQ4MEllZEtaLXktOE9pRnpmMno1Z0dPMUp2b1QtWkpjV0lYVk9DX3VkSjQ?oc=5",
-      "source": "베타뉴스",
-      "published": "2026-12-25T01:32:06+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "뉴욕증시 랠리 재개…다우 5만 선 돌파 : 경제",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Wb2ZJSzZTdVpSR182a1pDS1l6MlpseFd5NVdMSEhxckZoUzdkdjF4MzhrdGpMSV8tNko4bjZXdjFzZ1RONnVORTA1dkFURGdOVXB1SEFXUQ?oc=5",
-      "source": "기독일보",
-      "published": "2026-12-25T01:30:37+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV1BLM09sNGI0NHVQaktWMGFlMXpjM1FWQnNZeDZud0tkZFZEWnh2WGlMR1piY0tEcVAwN0tpcUk5X0JjbjZJbHkzdUhPSHJsTmNNdTVSNndTOHlyYVpfajJ2VUJHODIyZmpsQk9jTUFPRkI1dF9nRWd5Y0xQbllsdkhqUkhhMHo4RWJ5RGNYQ19CdThWT2lLamdPMFE?oc=5",
-      "source": "AP News",
-      "published": "2026-12-25T01:30:00+00:00",
-      "lang": "en",
-      "title_ko": "OpenAI의 Altman은 AI가 전환점에 도달했다고 경고하고 더 강력한 연방 감독을 촉구합니다."
-     },
-     {
-      "title": "뉴욕증시, 다우지수 400포인트 넘게 상승…미중 무역 휴전 연장에 산타랠리 기대",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IeGtqb19oc2kyTVpoams0aVJjNmZ5YjI4amt2eTdUWXMwQURUTDVGZVpXeHZvb2NUQm5sS1RJUUUwdWU1akFIMWg3bmZwamRSR013S1hSMEt0b0l5WFFvb2RGQ2RGcmFOQV9Waw?oc=5",
-      "source": "파이낸스투데이",
-      "published": "2026-12-25T01:15:33+00:00",
+      "title": "“AI株 하락장 정말 끝?”…美증시 반등에도 월가가 불안한 이유 [머니+]",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOUG1ndFVPSVJ2ZFFCcl9GWTM2NC1JeU9qWkFnbEhxSGpLUmxGTHFvd2ZQNWUtNHhKelZabVQ3cDNRUDNMUmVNaW9DejJGVzdxYkkyTzZCV01LSXEzQjRRakxwTQ?oc=5",
+      "source": "에너지경제신문",
+      "published": "2026-12-25T03:22:20+00:00",
       "lang": "ko"
      }
     ],
     "keywords": [
      {
       "word": "fed",
-      "count": 10,
+      "count": 11,
       "ko": "연준"
      },
      {
       "word": "christmas",
-      "count": 9,
+      "count": 8,
       "ko": null
-     },
-     {
-      "word": "inflation",
-      "count": 7,
-      "ko": "인플레이션"
      },
      {
       "word": "rate",
@@ -6159,9 +6148,9 @@
       "ko": "금리"
      },
      {
-      "word": "spacex",
-      "count": 7,
-      "ko": "스페이스X"
+      "word": "inflation",
+      "count": 6,
+      "ko": "인플레이션"
      },
      {
       "word": "nvidia",
@@ -6169,9 +6158,14 @@
       "ko": "엔비디아"
      },
      {
-      "word": "s&p",
+      "word": "spacex",
       "count": 6,
-      "ko": "S&P"
+      "ko": "스페이스X"
+     },
+     {
+      "word": "warns",
+      "count": 6,
+      "ko": null
      },
      {
       "word": "china",
@@ -6179,12 +6173,17 @@
       "ko": "중국"
      },
      {
-      "word": "investors",
+      "word": "cramer",
       "count": 5,
-      "ko": "투자자"
+      "ko": null
      },
      {
-      "word": "laps",
+      "word": "jim",
+      "count": 5,
+      "ko": null
+     },
+     {
+      "word": "states",
       "count": 5,
       "ko": null
      },
@@ -6194,22 +6193,17 @@
       "ko": "트럼프"
      },
      {
-      "word": "warns",
-      "count": 5,
-      "ko": null
-     },
-     {
       "word": "agents",
       "count": 4,
       "ko": null
      },
      {
-      "word": "chip",
+      "word": "dec",
       "count": 4,
-      "ko": "반도체"
+      "ko": null
      },
      {
-      "word": "dec",
+      "word": "hikes",
       "count": 4,
       "ko": null
      }
@@ -6219,11 +6213,11 @@
   },
   "calendar": {
    "status": "ok",
-   "attempted_at": "2026-12-25T02:43:31+00:00",
-   "last_success_at": "2026-12-25T02:43:31+00:00",
+   "attempted_at": "2026-12-25T06:48:36+00:00",
+   "last_success_at": "2026-12-25T06:48:36+00:00",
    "error": null,
    "data": {
-    "today_et": "2026-12-24",
+    "today_et": "2026-12-25",
     "start": "2026-12-01",
     "end": "2027-02-28",
     "events": [
@@ -6334,12 +6328,6 @@
     "warnings": [],
     "sessions": [
      {
-      "date": "2026-12-23",
-      "open": "2026-12-23T23:30:00+09:00",
-      "close": "2026-12-24T06:00:00+09:00",
-      "early": false
-     },
-     {
       "date": "2026-12-24",
       "open": "2026-12-24T23:30:00+09:00",
       "close": "2026-12-25T03:00:00+09:00",
@@ -6421,6 +6409,12 @@
       "date": "2027-01-14",
       "open": "2027-01-14T23:30:00+09:00",
       "close": "2027-01-15T06:00:00+09:00",
+      "early": false
+     },
+     {
+      "date": "2027-01-15",
+      "open": "2027-01-15T23:30:00+09:00",
+      "close": "2027-01-16T06:00:00+09:00",
       "early": false
      }
     ]

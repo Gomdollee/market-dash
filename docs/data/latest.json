@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-25T06:48:36+00:00",
+ "generated_at": "2026-12-25T10:56:26+00:00",
  "sections": {
   "fx": {
    "status": "ok",
-   "attempted_at": "2026-12-25T06:48:36+00:00",
-   "last_success_at": "2026-12-25T06:48:36+00:00",
+   "attempted_at": "2026-12-25T10:56:26+00:00",
+   "last_success_at": "2026-12-25T10:56:26+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-25",
-    "rate": 1336.09,
+    "rate": 1333.8,
     "prev_rate": 1336.25,
     "prev_date": "2026-12-24",
-    "change_pct": -0.01,
+    "change_pct": -0.18,
     "summary": [
-     "환율이 0.2원 내렸어요 (1달러 = 1,336원).",
+     "환율이 2원 내렸어요 (1달러 = 1,334원).",
      "달러가 싸지면, 미국 주식을 원화로 따진 가치는 줄어들어요."
     ],
     "source": "Yahoo Finance"
@@ -21,8 +21,8 @@
   },
   "nasdaq": {
    "status": "ok",
-   "attempted_at": "2026-12-25T06:48:36+00:00",
-   "last_success_at": "2026-12-25T06:48:36+00:00",
+   "attempted_at": "2026-12-25T10:56:26+00:00",
+   "last_success_at": "2026-12-25T10:56:26+00:00",
    "error": null,
    "data": {
     "name": "나스닥 종합",
@@ -1737,13 +1737,13 @@
      "summary": "원화로 투자했다면 나스닥 지수는 +0.63%예요 (달러 기준 +0.63% + 환율 -0.01% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-25T06:48:52+00:00"
+    "fetched_at": "2026-12-25T10:56:40+00:00"
    }
   },
   "sp500": {
    "status": "ok",
-   "attempted_at": "2026-12-25T06:48:36+00:00",
-   "last_success_at": "2026-12-25T06:48:36+00:00",
+   "attempted_at": "2026-12-25T10:56:26+00:00",
+   "last_success_at": "2026-12-25T10:56:26+00:00",
    "error": null,
    "data": {
     "name": "S&P 500",
@@ -3291,13 +3291,13 @@
      "summary": "원화로 투자했다면 S&P 500 지수는 +0.71%예요 (달러 기준 +0.71% + 환율 -0.01% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-25T06:48:52+00:00"
+    "fetched_at": "2026-12-25T10:56:40+00:00"
    }
   },
   "gold": {
    "status": "ok",
-   "attempted_at": "2026-12-25T06:48:36+00:00",
-   "last_success_at": "2026-12-25T06:48:36+00:00",
+   "attempted_at": "2026-12-25T10:56:26+00:00",
+   "last_success_at": "2026-12-25T10:56:26+00:00",
    "error": null,
    "data": {
     "name": "국제 금값",
@@ -4732,13 +4732,13 @@
      "summary": "원화로 투자했다면 금 값은 +0.77%예요 (달러 기준 +0.78% + 환율 -0.01% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-25T06:48:52+00:00"
+    "fetched_at": "2026-12-25T10:56:40+00:00"
    }
   },
   "fear_greed": {
    "status": "ok",
-   "attempted_at": "2026-12-25T06:48:36+00:00",
-   "last_success_at": "2026-12-25T06:48:36+00:00",
+   "attempted_at": "2026-12-25T10:56:26+00:00",
+   "last_success_at": "2026-12-25T10:56:26+00:00",
    "error": null,
    "data": {
     "score": 54.29,
@@ -5141,8 +5141,8 @@
   },
   "vix": {
    "status": "ok",
-   "attempted_at": "2026-12-25T06:48:36+00:00",
-   "last_success_at": "2026-12-25T06:48:36+00:00",
+   "attempted_at": "2026-12-25T10:56:26+00:00",
+   "last_success_at": "2026-12-25T10:56:26+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-24",
@@ -5429,13 +5429,13 @@
      ]
     ],
     "live": false,
-    "fetched_at": "2026-12-25T06:48:52+00:00"
+    "fetched_at": "2026-12-25T10:56:40+00:00"
    }
   },
   "movers": {
    "status": "ok",
-   "attempted_at": "2026-12-25T06:48:36+00:00",
-   "last_success_at": "2026-12-25T06:48:36+00:00",
+   "attempted_at": "2026-12-25T10:56:26+00:00",
+   "last_success_at": "2026-12-25T10:56:26+00:00",
    "error": null,
    "data": {
     "universe": "나스닥-100",
@@ -5611,9 +5611,18 @@
        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMlE0LXVpU0JBOFc2T25NS2dqRU81WVRudlFZZ0VoZktzNUlCbFlTUWhGQjNZZ3llcWdyX3E4WTF5UmFnckU4cHJqMndsM1V2YlZmM2lkZ0h3OUoweXRLS0E0OHFlZ1ltYmlRTXg5OHgxWHFQM1dMcHRIS2Zra3VKTGZXZzVDcWstQUVGR0FBZFlSc0U5RnVzNWtTV29GXzVGWWRYNE5TUERpTWRLZ3BoR2swVHE3QQ?oc=5",
        "source": "kalkine.com",
        "published": "2026-12-24T19:33:00+00:00",
-       "lang": "en"
+       "lang": "en",
+       "title_ko": "Semtech (NASDAQ:SMTC) 주가는 기록적인 1억 4,500만 달러의 데이터 센터 분기 이후 4% 하락"
       },
       "news": [
+       {
+        "title": "Teradyne (TER) Stock May Trade At A Premium On Robotics Profit News",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/teradyne-ter-stock-may-trade-070906477.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-25T07:09:06+00:00",
+        "lang": "en",
+        "title_ko": "Teradyne (TER) 주식은 로봇공학 이익에서 프리미엄으로 거래될 수 있습니다"
+       },
        {
         "title": "Teradyne Expands Memory Test Portfolio: Can it Beat KLAC & COHU?",
         "link": "https://finance.yahoo.com/technology/articles/teradyne-expands-memory-test-portfolio-135300051.html?.tsrc=rss",
@@ -5621,14 +5630,6 @@
         "published": "2026-12-24T13:53:00+00:00",
         "lang": "en",
         "title_ko": "Teradyne, 메모리 테스트 포트폴리오 확장: KLAC & COHU를 이길 수 있을까요?"
-       },
-       {
-        "title": "Top Robotics Stocks to Add to Your Portfolio for 2027",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/top-robotics-stocks-add-portfolio-131400074.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-24T13:14:00+00:00",
-        "lang": "en",
-        "title_ko": "2027년 포트폴리오에 추가할 최고의 로봇공학 주식"
        }
       ]
      },
@@ -5648,20 +5649,20 @@
       },
       "news": [
        {
-        "title": "Forget NVIDIA? 3 Reasons Marvell Stock Could Soar in 2027",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/forget-nvidia-3-reasons-marvell-190000229.html?.tsrc=rss",
+        "title": "Trump Will Sign the Chip Bill. Lumentum’s $115 Billion Marvell Deal Still Needs Beijing’s Approval",
+        "link": "https://www.tikr.com/blog/trump-will-sign-the-chip-bill-lumentums-115-billion-marvell-deal-still-needs-beijings-approval?ref=yahoofinance&tlnk=yf-261225-68w39447&.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-24T19:00:00+00:00",
+        "published": "2026-12-25T09:49:25+00:00",
         "lang": "en",
-        "title_ko": "NVIDIA를 잊어버리셨나요? Marvell 주식이 2027년에 급등할 수 있는 3가지 이유"
+        "title_ko": "트럼프는 칩 법안에 서명할 것이다. Lumentum의 1,150억 달러 규모의 Marvell 거래에는 여전히 베이징의 승인이 필요함"
        },
        {
-        "title": "Lumentum (LITE) Stock Could Be 35% Undervalued Despite Deal Scrutiny",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-stock-could-35-180918451.html?.tsrc=rss",
+        "title": "NVIDIA Stock And 2 AI Infrastructure Picks For Data Center Growth",
+        "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-stock-2-ai-infrastructure-091130534.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-24T18:09:18+00:00",
+        "published": "2026-12-25T09:11:30+00:00",
         "lang": "en",
-        "title_ko": "Lumentum (LITE) 주식은 거래 조사에도 불구하고 35% 저평가될 수 있습니다"
+        "title_ko": "데이터 센터 성장을 위한 NVIDIA 주식 및 2개의 AI 인프라 선택"
        }
       ]
      },
@@ -5715,20 +5716,20 @@
       },
       "news": [
        {
+        "title": "Trump Will Sign the Chip Bill. Lumentum’s $115 Billion Marvell Deal Still Needs Beijing’s Approval",
+        "link": "https://www.tikr.com/blog/trump-will-sign-the-chip-bill-lumentums-115-billion-marvell-deal-still-needs-beijings-approval?ref=yahoofinance&tlnk=yf-261225-68w39447&.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-25T09:49:25+00:00",
+        "lang": "en",
+        "title_ko": "트럼프는 칩 법안에 서명할 것이다. Lumentum의 1,150억 달러 규모의 Marvell 거래에는 여전히 베이징의 승인이 필요함"
+       },
+       {
         "title": "Lumentum (LITE) Stock Could Be 35% Undervalued Despite Deal Scrutiny",
         "link": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-stock-could-35-180918451.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2026-12-24T18:09:18+00:00",
         "lang": "en",
         "title_ko": "Lumentum (LITE) 주식은 거래 조사에도 불구하고 35% 저평가될 수 있습니다"
-       },
-       {
-        "title": "US Equity Indexes End Higher After US Trade Truce With China",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-end-higher-180224947.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-24T18:02:24+00:00",
-        "lang": "en",
-        "title_ko": "미국 주식 지수는 미국과 중국의 무역 휴전 이후 상승세로 마감했습니다."
        }
       ]
      },
@@ -5784,18 +5785,20 @@
       },
       "news": [
        {
-        "title": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom.",
-        "link": "https://www.fool.com/investing/2026/12/25/michael-burry-just-bought-broadcom-stock-and-got-out-of-nvidia-here-s-what-i-think-about-broadcom/?.tsrc=rss",
+        "title": "4 Stocks With Over 50% Upside to Buy Before 2027, According to Wall Street",
+        "link": "https://www.fool.com/investing/2026/12/25/4-stocks-with-50-upside-buy-before-2027-wall-street/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-25T06:31:02+00:00",
-        "lang": "en"
+        "published": "2026-12-25T10:32:01+00:00",
+        "lang": "en",
+        "title_ko": "월스트리트에 따르면 상승 여력이 50% 이상인 4개 주식을 2027년 이전에 매수"
        },
        {
-        "title": "1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen",
-        "link": "https://www.fool.com/investing/2026/12/24/1-top-cryptocurrency-to-buy-with-roughly-130-upside-over-the-next-year-according-to-td-cowen/?.tsrc=rss",
+        "title": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027.",
+        "link": "https://www.fool.com/investing/2026/12/25/nvidia-and-micron-can-t-make-ai-chips-without-these-2-growth-stocks-here-s-why-they-could-soar-in-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-25T04:50:01+00:00",
-        "lang": "en"
+        "published": "2026-12-25T10:29:02+00:00",
+        "lang": "en",
+        "title_ko": "Nvidia와 Micron은 이 두 가지 성장주 없이는 AI 칩을 만들 수 없습니다. 2027년에 그들이 급상승할 수 있는 이유는 다음과 같습니다."
        }
       ]
      },
@@ -5842,20 +5845,20 @@
       },
       "news": [
        {
-        "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
-        "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH?.tsrc=rss",
+        "title": "Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks",
+        "link": "https://www.tikr.com/blog/warning-for-anthropic-at-2-1-trillion-its-producing-risk-faster-than-we-can-assess-it-per-david-sacks?ref=yahoofinance&tlnk=yf-261225-fhp2hxvj&.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-24T23:48:01+00:00",
+        "published": "2026-12-25T09:50:45+00:00",
         "lang": "en",
-        "title_ko": "투자자들이 연말 랠리를 준비함에 따라 S&P 500은 2주 연속 상승했습니다 — SPCX, MRNA, ANT, BE, VKTX 집중"
+        "title_ko": "2조 1천억 달러에 달하는 인류에 대한 경고: David Sacks에 따르면 \"우리가 평가할 수 있는 것보다 더 빠르게 위험을 생산하는 것\"입니다."
        },
        {
-        "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
-        "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/?.tsrc=rss",
+        "title": "‘Fair and Non-Discriminatory’: India Defends Satellite Rules as Elon Musk’s SpaceX Awaits Starlink Launch Clearance",
+        "link": "https://finance.yahoo.com/technology/articles/fair-non-discriminatory-india-defends-083730002.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-24T22:24:47+00:00",
+        "published": "2026-12-25T08:37:30+00:00",
         "lang": "en",
-        "title_ko": "오늘, 12월 24일 주식 시장: SpaceX가 2,500억 달러 규모의 AI 칩 지출 계획을 발표함에 따라 Nvidia 주가가 상승했습니다."
+        "title_ko": "'공정하고 비차별적': 인도는 Elon Musk의 SpaceX가 Starlink 출시 허가를 기다리는 동안 위성 규칙을 옹호합니다."
        }
       ]
      },
@@ -5929,13 +5932,13 @@
      }
     ],
     "live": false,
-    "fetched_at": "2026-12-25T06:48:52+00:00"
+    "fetched_at": "2026-12-25T10:56:40+00:00"
    }
   },
   "sectors": {
    "status": "ok",
-   "attempted_at": "2026-12-25T06:48:36+00:00",
-   "last_success_at": "2026-12-25T06:48:36+00:00",
+   "attempted_at": "2026-12-25T10:56:26+00:00",
+   "last_success_at": "2026-12-25T10:56:26+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-24",
@@ -6050,16 +6053,77 @@
      }
     ],
     "live": false,
-    "fetched_at": "2026-12-25T06:48:52+00:00"
+    "fetched_at": "2026-12-25T10:56:40+00:00"
    }
   },
   "news": {
    "status": "ok",
-   "attempted_at": "2026-12-25T06:48:36+00:00",
-   "last_success_at": "2026-12-25T06:48:36+00:00",
+   "attempted_at": "2026-12-25T10:56:26+00:00",
+   "last_success_at": "2026-12-25T10:56:26+00:00",
    "error": null,
    "data": {
     "items": [
+     {
+      "title": "4 Stocks With Over 50% Upside to Buy Before 2027, According to Wall Street",
+      "link": "https://www.fool.com/investing/2026/12/25/4-stocks-with-50-upside-buy-before-2027-wall-street/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-25T10:32:01+00:00",
+      "lang": "en",
+      "title_ko": "월스트리트에 따르면 상승 여력이 50% 이상인 4개 주식을 2027년 이전에 매수"
+     },
+     {
+      "title": "AI fears ‘could boost London stock market’",
+      "link": "https://uk.finance.yahoo.com/news/ai-fears-could-boost-london-100000383.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-25T10:00:00+00:00",
+      "lang": "en",
+      "title_ko": "AI는 '런던 주식시장을 부양할 수 있다'고 우려한다"
+     },
+     {
+      "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-25T09:26:50+00:00",
+      "lang": "en",
+      "title_ko": "트럼프, 중국의 AI 칩 접근을 제한하는 법안에 서명 베이징, 보복 위협"
+     },
+     {
+      "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President",
+      "link": "https://www.fool.com/investing/2026/12/25/donald-trump-told-fed-there-is-no-inflation-economists-link-2-of-3-biggest-inflation-drivers-to-president/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-25T09:26:02+00:00",
+      "lang": "en",
+      "title_ko": "도널드 트럼프는 방금 연준에 \"인플레이션은 없다\"고 말했지만 경제학자들은 인플레이션을 이끄는 3대 요인 중 2개를 대통령과 연결시켰습니다."
+     },
+     {
+      "title": "S&P 500 Could Fall 15% to Its March Low, Wall Street Strategist Warns",
+      "link": "https://beincrypto.com/sp-500-march-low-retest-rally/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-25T08:00:00+00:00",
+      "lang": "en",
+      "title_ko": "월스트리트 전략가는 S&P 500이 3월 최저치까지 15% 하락할 수 있다고 경고했습니다."
+     },
+     {
+      "title": "[뉴욕증시 주간전망(21~25일)] 산타 랠리 기대 속 PCE 인플레 지표 주목",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03d245VHFPREZHbFZqVjVVTmdZMXZzTVUtaFo1NllwZ0MzeDlSSGNKYWl0UEVObC1JRkxwaVNYOHdrZVZhUUd6Rlp1dHBlM0RaYnpOYkxLUzMzU2FuWjlvRWtGRnM4XzlqQ3pHMmVGOTRNSm5ZLUE?oc=5",
+      "source": "미주조선일보",
+      "published": "2026-12-25T07:10:31+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "뉴욕증시 오늘(25일) 성탄절 휴장…주말 겹쳐 '92시간' 거래 공백",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56OWd4R1c1QlFvMF9wRjFJeDJONXVOWmZGcndtZWRxZXROak9DZ0o3X2xEN3c0Tm1Mb25xSWpGeXJiTEQwUjFiZWRIaUxtYVBBTmRCVDE0VU1LTkgtRUpQWWczcEhqbW5OQnltZENn?oc=5",
+      "source": "국제뉴스",
+      "published": "2026-12-25T06:54:54+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "다우 5만539·S&P500 7,430 동반 상승…미·중 무역휴전 6개월 연장에 성탄절 산타랠리 시동",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tNVlMdGNzTThXWGxZZTVsS0NQUVpqQm9ra2FiYW9mVmJlcXA0eS1UZGFZQmg0TlFKTENmWnVvTU8zYjYyUkljS2Q5b2Z2aDl0V0xLUkMxYzNMSHotX3lZQ3R5Qy0yb0hfZ2dzdWlwR0RRUQ?oc=5",
+      "source": "https://www.newscenterkorea.com/",
+      "published": "2026-12-25T06:48:24+00:00",
+      "lang": "ko"
+     },
      {
       "title": "미중 '관세 휴전' 6개월 연장에 뉴욕증시 상승…다우 5만500선 마감",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VRVFFVW9wTmplSUpiNHdlb0NELXNleGR1am9HbHo5NFEzaGYzTlotc3JGcjJzeklCWlZqR01wLUpENjBBaUt3R3BxZV9TeTE0UVR1TFFOWC1jYlh6dmZ1Rnpnd1dCRE9rR0E?oc=5",
@@ -6068,66 +6132,10 @@
       "lang": "ko"
      },
      {
-      "title": "[2026 증시 실록] 9월호 해외편 | 연준 3년 만의 금리 인상…나스닥은 보란 듯 사상 최고치",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xSjlER3g1NlptRXVyRzlVR1B6ejQ0QmxIRG0xUFJyVUZhdHJZcGNYalhtM0kxV2swQXR4ZjFBN1d2YURRMDVRZFZmQk1pWXV4NkxTdFRmdmNqRURFLXpJdQ?oc=5",
-      "source": "https://www.theconnectmoney.com/",
-      "published": "2026-12-25T05:16:00+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-25T04:54:35+00:00",
-      "lang": "en"
-     },
-     {
-      "title": "뉴욕 증시 '산타 랠리' 시작...연말연시 상승장 기대감 고조",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91VFQzajlHd3BLb29IUk9nQk9LUU02MGJ3b19kMmZIMnVQRElOT1NIWE9Ga2lXeWd4cFYtWU9mVDJ2Tkcwa2JMdTF0S3VFN25xRjNuazhVeVFkQVVNenc?oc=5",
-      "source": "YTN",
-      "published": "2026-12-25T04:01:00+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "[뉴욕증시 주간결산] 칩 규제·물가 부담에도 2주 연속 상승…다우 1.95%·S&P500 1.78%↑",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01OHhRTkd2eVk5TFJYYVdWc0VvLVRKVS1SaF8tbUs5NkRXOXM2NVlwUmRKdXI2RnlPeDJtNUVYa0xhcU10YVlTSU5sV0gxeVJ3Z09EdU02RmhINjFhQ0pDUGtvWHZYZDZ2X1dzX1hlVknSAXRBVV95cUxPQy1jaHh6YnMtb2pzV2RYblNGQmpvb1RlSFhDYk5ZNzYycVhZdEYxbnVpSlNjMUNzajY2cHpmWTNOeFduQktubnBWMHA2NTJobkoxa25MWFBGXzh4Wm9FRUtJaktRNTJZU0tnYUlOZnJhT0tVVQ?oc=5",
-      "source": "더페어",
-      "published": "2026-12-25T03:49:29+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "5 Stocks Jim Cramer Has Warned Are Too Expensive",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-warned-034722439.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-25T03:47:22+00:00",
-      "lang": "en"
-     },
-     {
-      "title": "Dutch Bros’ 250-Shop Expansion Plan Comes With a Risk Jim Cramer Has Flagged",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/dutch-bros-250-shop-expansion-034713856.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-25T03:47:13+00:00",
-      "lang": "en"
-     },
-     {
-      "title": "Jim Cramer Favored Two Restaurant Rivals Despite Shake Shack’s Growth",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-favored-two-restaurant-034704016.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-25T03:47:04+00:00",
-      "lang": "en"
-     },
-     {
-      "title": "Rockwell Automation’s Improving Earnings Tell Only Half the Story for Jim Cramer",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/rockwell-automation-improving-earnings-tell-034648208.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-25T03:46:48+00:00",
-      "lang": "en"
-     },
-     {
-      "title": "“AI株 하락장 정말 끝?”…美증시 반등에도 월가가 불안한 이유 [머니+]",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOUG1ndFVPSVJ2ZFFCcl9GWTM2NC1JeU9qWkFnbEhxSGpLUmxGTHFvd2ZQNWUtNHhKelZabVQ3cDNRUDNMUmVNaW9DejJGVzdxYkkyTzZCV01LSXEzQjRRakxwTQ?oc=5",
-      "source": "에너지경제신문",
-      "published": "2026-12-25T03:22:20+00:00",
+      "title": "[뉴스프레소] 뉴욕증시, PCE 3년래 최고에도 반등 성공… 마이클버리 다시 콜옵션?",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aWkVvYlhtVVBYTWVWM1lPMzJiZkc1bEdaOFpEX21LVzB3SHpPVkhOZVEya2RVYldMSjgyZ0ZHRGFRV0ttcHJlUTFwa3dNTFJlazNSdXlYNzhLVjRTNHdlaTlJQW1CeFFG0gFuQVVfeXFMTnNWejBUSlJoQl9TcV9UQ3ZBeTVYbUhkYnVCeEpWSGdOSkdvQUh1Nk9CWkxZYmx2cHVsN3BvTTlwdThReWtkOXhoRl9lcFRpT1ZIb2R0Z2hCVDQxVG9Lbkg5Y2MyQTlhdy11VWkxenc?oc=5",
+      "source": "머니투데이",
+      "published": "2026-12-25T05:39:06+00:00",
       "lang": "ko"
      }
     ],
@@ -6143,37 +6151,32 @@
       "ko": null
      },
      {
-      "word": "rate",
-      "count": 7,
-      "ko": "금리"
-     },
-     {
       "word": "inflation",
-      "count": 6,
+      "count": 8,
       "ko": "인플레이션"
      },
      {
       "word": "nvidia",
-      "count": 6,
+      "count": 7,
       "ko": "엔비디아"
      },
      {
-      "word": "spacex",
-      "count": 6,
-      "ko": "스페이스X"
-     },
-     {
       "word": "warns",
-      "count": 6,
+      "count": 7,
       "ko": null
      },
      {
-      "word": "china",
-      "count": 5,
-      "ko": "중국"
+      "word": "rate",
+      "count": 6,
+      "ko": "금리"
      },
      {
       "word": "cramer",
+      "count": 5,
+      "ko": null
+     },
+     {
+      "word": "hikes",
       "count": 5,
       "ko": null
      },
@@ -6183,9 +6186,14 @@
       "ko": null
      },
      {
-      "word": "states",
+      "word": "s&p",
       "count": 5,
-      "ko": null
+      "ko": "S&P"
+     },
+     {
+      "word": "spacex",
+      "count": 5,
+      "ko": "스페이스X"
      },
      {
       "word": "trump",
@@ -6198,23 +6206,23 @@
       "ko": null
      },
      {
-      "word": "dec",
+      "word": "buy",
       "count": 4,
-      "ko": null
+      "ko": "매수"
      },
      {
-      "word": "hikes",
+      "word": "capital",
       "count": 4,
       "ko": null
      }
     ],
-    "keyword_base_count": 119
+    "keyword_base_count": 117
    }
   },
   "calendar": {
    "status": "ok",
-   "attempted_at": "2026-12-25T06:48:36+00:00",
-   "last_success_at": "2026-12-25T06:48:36+00:00",
+   "attempted_at": "2026-12-25T10:56:26+00:00",
+   "last_success_at": "2026-12-25T10:56:26+00:00",
    "error": null,
    "data": {
     "today_et": "2026-12-25",

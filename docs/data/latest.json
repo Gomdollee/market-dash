@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-25T23:30:27+00:00",
+ "generated_at": "2026-12-26T02:32:08+00:00",
  "sections": {
   "fx": {
    "status": "ok",
-   "attempted_at": "2026-12-25T23:30:27+00:00",
-   "last_success_at": "2026-12-25T23:30:27+00:00",
+   "attempted_at": "2026-12-26T02:32:08+00:00",
+   "last_success_at": "2026-12-26T02:32:08+00:00",
    "error": null,
    "data": {
-    "as_of": "2026-12-25",
-    "rate": 1332.78,
-    "prev_rate": 1336.25,
-    "prev_date": "2026-12-24",
-    "change_pct": -0.26,
+    "as_of": "2026-12-24",
+    "rate": 1336.25,
+    "prev_rate": 1336.33,
+    "prev_date": "2026-12-23",
+    "change_pct": -0.01,
     "summary": [
-     "환율이 3원 내렸어요 (1달러 = 1,333원).",
+     "환율이 0.1원 내렸어요 (1달러 = 1,336원).",
      "달러가 싸지면, 미국 주식을 원화로 따진 가치는 줄어들어요."
     ],
     "source": "Yahoo Finance"
@@ -21,8 +21,8 @@
   },
   "nasdaq": {
    "status": "ok",
-   "attempted_at": "2026-12-25T23:30:27+00:00",
-   "last_success_at": "2026-12-25T23:30:27+00:00",
+   "attempted_at": "2026-12-26T02:32:08+00:00",
+   "last_success_at": "2026-12-26T02:32:08+00:00",
    "error": null,
    "data": {
     "name": "나스닥 종합",
@@ -1737,13 +1737,13 @@
      "summary": "원화로 투자했다면 나스닥 지수는 +0.63%예요 (달러 기준 +0.63% + 환율 -0.01% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-25T23:30:41+00:00"
+    "fetched_at": "2026-12-26T02:32:24+00:00"
    }
   },
   "sp500": {
    "status": "ok",
-   "attempted_at": "2026-12-25T23:30:27+00:00",
-   "last_success_at": "2026-12-25T23:30:27+00:00",
+   "attempted_at": "2026-12-26T02:32:08+00:00",
+   "last_success_at": "2026-12-26T02:32:08+00:00",
    "error": null,
    "data": {
     "name": "S&P 500",
@@ -3255,7 +3255,7 @@
       }
      ],
      "long_min_pct": 30.0,
-     "data_since": "1928-01-19"
+     "data_since": "1928-01-20"
     },
     "zone": {
      "label": "고점 근처",
@@ -3291,13 +3291,13 @@
      "summary": "원화로 투자했다면 S&P 500 지수는 +0.71%예요 (달러 기준 +0.71% + 환율 -0.01% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-25T23:30:41+00:00"
+    "fetched_at": "2026-12-26T02:32:24+00:00"
    }
   },
   "gold": {
    "status": "ok",
-   "attempted_at": "2026-12-25T23:30:27+00:00",
-   "last_success_at": "2026-12-25T23:30:27+00:00",
+   "attempted_at": "2026-12-26T02:32:08+00:00",
+   "last_success_at": "2026-12-26T02:32:08+00:00",
    "error": null,
    "data": {
     "name": "국제 금값",
@@ -4732,13 +4732,13 @@
      "summary": "원화로 투자했다면 금 값은 +0.77%예요 (달러 기준 +0.78% + 환율 -0.01% 효과)."
     },
     "live": false,
-    "fetched_at": "2026-12-25T23:30:41+00:00"
+    "fetched_at": "2026-12-26T02:32:24+00:00"
    }
   },
   "fear_greed": {
    "status": "ok",
-   "attempted_at": "2026-12-25T23:30:27+00:00",
-   "last_success_at": "2026-12-25T23:30:27+00:00",
+   "attempted_at": "2026-12-26T02:32:08+00:00",
+   "last_success_at": "2026-12-26T02:32:08+00:00",
    "error": null,
    "data": {
     "score": 54.29,
@@ -5141,8 +5141,8 @@
   },
   "vix": {
    "status": "ok",
-   "attempted_at": "2026-12-25T23:30:27+00:00",
-   "last_success_at": "2026-12-25T23:30:27+00:00",
+   "attempted_at": "2026-12-26T02:32:08+00:00",
+   "last_success_at": "2026-12-26T02:32:08+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-24",
@@ -5429,13 +5429,13 @@
      ]
     ],
     "live": false,
-    "fetched_at": "2026-12-25T23:30:41+00:00"
+    "fetched_at": "2026-12-26T02:32:24+00:00"
    }
   },
   "movers": {
    "status": "ok",
-   "attempted_at": "2026-12-25T23:30:27+00:00",
-   "last_success_at": "2026-12-25T23:30:27+00:00",
+   "attempted_at": "2026-12-26T02:32:08+00:00",
+   "last_success_at": "2026-12-26T02:32:08+00:00",
    "error": null,
    "data": {
     "universe": "나스닥-100",
@@ -5750,20 +5750,20 @@
       },
       "news": [
        {
-        "title": "Rocket Lab Closed Early and Still Bleeds—Why I Can’t Stop Buying a SpaceX Rival at Fire-Sale Prices",
-        "link": "https://247wallst.com/investing/2026/12/25/rocket-lab-closed-early-and-still-bleeds-why-i-cant-stop-buying-a-spacex-rival-at-fire-sale-prices/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-25T17:17:43+00:00",
-        "lang": "en",
-        "title_ko": "로켓 연구소가 일찍 문을 닫았지만 여전히 피를 흘리고 있습니다. SpaceX 라이벌을 파격적인 가격으로 구매하는 것을 멈출 수 없는 이유"
-       },
-       {
         "title": "Rocket Lab vs. SpaceX: $3.57B Order Book vs. Launch Monopoly—Which Orbit Bet Punishes Late Money?",
         "link": "https://247wallst.com/investing/2026/12/25/rocket-lab-vs-spacex-3-57b-order-book-vs-launch-monopoly-which-orbit-bet-punishes-late-money/?.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2026-12-25T13:38:44+00:00",
         "lang": "en",
         "title_ko": "로켓 연구소 vs. SpaceX: 35억 7천만 달러 규모의 주문장 vs. 발사 독점 - 어느 궤도 베팅이 연체금을 처벌합니까?"
+       },
+       {
+        "title": "Own Rocket Lab? It Doesn't Trade Like Lockheed",
+        "link": "https://www.trefis.com/stock/lmt/articles/638318/own-rocket-lab-it-doesn-t-trade-like-lockheed/2026-12-24?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-24T17:05:06+00:00",
+        "lang": "en",
+        "title_ko": "로켓 연구소를 소유하고 계십니까? 록히드처럼 거래되지는 않습니다"
        }
       ]
      }
@@ -5785,20 +5785,20 @@
       },
       "news": [
        {
-        "title": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
-        "link": "https://www.fool.com/investing/2026/12/25/prediction-this-will-be-the-top-performing-magnificent-seven-stock-in-2027-hint-its-not-nvidia/?.tsrc=rss",
+        "title": "If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
+        "link": "https://www.fool.com/investing/2026/12/25/if-wall-streets-most-bullish-analyst-is-right-nvidia-will-be-an-8-4-trillion-company-by-the-end-of-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-25T22:25:01+00:00",
+        "published": "2026-12-26T01:20:02+00:00",
         "lang": "en",
-        "title_ko": "예측: 이 주식은 2027년 최고의 성과를 내는 \"Magnificent Seven\" 주식이 될 것입니다(힌트: Nvidia가 아닙니다)"
+        "title_ko": "월스트리트의 가장 낙관적인 분석가가 옳다면 Nvidia는 2027년 말까지 8조 4천억 달러 규모의 회사가 될 것입니다"
        },
        {
-        "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
-        "link": "https://www.fool.com/investing/2026/12/25/if-invest-usd300-month-in-vanguard-morningstar-growth-etf-in-january-2027-what-history-says-have-25-years/?.tsrc=rss",
+        "title": "Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?",
+        "link": "https://www.fool.com/investing/2026/12/25/could-investing-usd300-a-month-in-spacex-help-you-retire-a-millionaire/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-25T22:25:01+00:00",
+        "published": "2026-12-26T00:20:02+00:00",
         "lang": "en",
-        "title_ko": "2027년 1월부터 Vanguard Morningstar Growth ETF에 한 달에 300달러를 투자하면 25년 안에 얻을 수 있다고 역사가 말해주는 내용이 있습니다."
+        "title_ko": "SpaceX에 월 300달러를 투자하면 백만장자를 은퇴하는 데 도움이 될 수 있습니까?"
        }
       ]
      },
@@ -5818,20 +5818,20 @@
       },
       "news": [
        {
-        "title": "1 No-Brainer AI Memory Stock to Buy Hand Over Fist This Month",
-        "link": "https://www.fool.com/investing/2026/12/25/1-no-brainer-ai-memory-stock-to-buy-hand-over-fist-this-month/?.tsrc=rss",
+        "title": "SanDisk Is Down 9% in a Week Even After a 195% Run This Year as Wall Street Splits on Memory. Can SNDK Stock Hit $100 in 2027?",
+        "link": "https://247wallst.com/investing/2026/12/25/sandisk-is-down-9-in-a-week-even-after-a-195-run-this-year-as-wall-street-splits-on-memory-can-sndk-stock-hit-100-in-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-25T17:50:02+00:00",
+        "published": "2026-12-25T15:09:41+00:00",
         "lang": "en",
-        "title_ko": "이번 달에 주먹을 넘겨 구매할 생각할 필요가 없는 AI 메모리 주식 1개"
+        "title_ko": "월스트리트가 메모리 부문에서 분할되면서 SanDisk는 올해 195%의 실적을 거뒀음에도 불구하고 일주일 만에 9% 하락했습니다. SNDK 주식이 2027년에 100달러에 도달할 수 있을까요?"
        },
        {
-        "title": "Investor: Sandisk Is Now His “Top Pick and Largest Position” After Selling Anthropic. Its $88.9 Billion of Contracts Explain Why",
-        "link": "https://www.tikr.com/blog/investor-sandisk-is-now-his-top-pick-and-largest-position-after-selling-anthropic-its-88-9-billion-of-contracts-explain-why?ref=yahoofinance&tlnk=yf-261225-45pw395m&.tsrc=rss",
+        "title": "Here's What I Think Sandisk Stock Will Be Worth When 2028 Ends",
+        "link": "https://www.fool.com/investing/2026/12/25/here-s-what-i-think-sandisk-stock-will-be-worth-when-2028-ends/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-25T16:36:25+00:00",
+        "published": "2026-12-25T11:13:02+00:00",
         "lang": "en",
-        "title_ko": "투자자: Sandisk는 Anthropic을 매각한 후 이제 그의 \"최고 선택이자 최대 포지션\"입니다. 889억 달러 규모의 계약으로 그 이유를 설명합니다."
+        "title_ko": "2028년이 끝나면 Sandisk 주식의 가치는 다음과 같습니다."
        }
       ]
      },
@@ -5851,12 +5851,12 @@
       },
       "news": [
        {
-        "title": "Why Wall Street Predicts a 56% Rally For SpaceX Stock in 2027",
-        "link": "https://beincrypto.com/wall-street-spacex-stock-prediction-2027-starlink/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+        "title": "Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?",
+        "link": "https://www.fool.com/investing/2026/12/25/could-investing-usd300-a-month-in-spacex-help-you-retire-a-millionaire/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-25T21:04:37+00:00",
+        "published": "2026-12-26T00:20:02+00:00",
         "lang": "en",
-        "title_ko": "월스트리트가 2027년 SpaceX 주식의 56% 반등을 예측하는 이유"
+        "title_ko": "SpaceX에 월 300달러를 투자하면 백만장자를 은퇴하는 데 도움이 될 수 있습니까?"
        },
        {
         "title": "Dell Is the Real Winner in SpaceX’s Reported $250 Billion Nvidia Order",
@@ -5938,13 +5938,13 @@
      }
     ],
     "live": false,
-    "fetched_at": "2026-12-25T23:30:41+00:00"
+    "fetched_at": "2026-12-26T02:32:24+00:00"
    }
   },
   "sectors": {
    "status": "ok",
-   "attempted_at": "2026-12-25T23:30:27+00:00",
-   "last_success_at": "2026-12-25T23:30:27+00:00",
+   "attempted_at": "2026-12-26T02:32:08+00:00",
+   "last_success_at": "2026-12-26T02:32:08+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-24",
@@ -6059,22 +6059,82 @@
      }
     ],
     "live": false,
-    "fetched_at": "2026-12-25T23:30:41+00:00"
+    "fetched_at": "2026-12-26T02:32:24+00:00"
    }
   },
   "news": {
    "status": "ok",
-   "attempted_at": "2026-12-25T23:30:27+00:00",
-   "last_success_at": "2026-12-25T23:30:27+00:00",
+   "attempted_at": "2026-12-26T02:32:08+00:00",
+   "last_success_at": "2026-12-26T02:32:08+00:00",
    "error": null,
    "data": {
     "items": [
      {
-      "title": "어플라이드 머티어리얼즈 주가 하락 마감 297달러선 후퇴",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVVHQ0aS10aV9VcHZMTWxGczg0LUg4aGdMWlJGUlZITDN3cWc3MkV6YzNibXA1RmJkR3J0Vkgya0tHSDJXOGM5NXNQRQ?oc=5",
-      "source": "재경일보",
-      "published": "2026-12-25T22:30:00+00:00",
+      "title": "This Equal-Weight S&P 500 ETF Received $16.5 Billion of New Investor Money in 2026. Should You Buy It in 2027?",
+      "link": "https://www.fool.com/investing/2026/12/25/this-equal-weight-s-and-p-500-etf-received-usd16-5-billion-of-new-investor-money-in-2026-should-you-buy-it-in-2027/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-25T23:50:01+00:00",
+      "lang": "en",
+      "title_ko": "이 동일 가중치 S&P 500 ETF는 2026년에 165억 달러의 신규 투자자 자금을 받았습니다. 2027년에 이를 구매해야 할까요?"
+     },
+     {
+      "title": "[서학개미 레이더] 비트코인 5만 달러 턱밑…28일 한·미 증시 재개 변수",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1yQWFUeVY4SFhiVkU2TVpzckNDa3R0TVh4YmhzdVdyWE5Qc19WS2E1Q0c3dVpUVm05aTdSMGVmdEJmWmg2eTRFMURB?oc=5",
+      "source": "코인리더스",
+      "published": "2026-12-25T23:49:48+00:00",
       "lang": "ko"
+     },
+     {
+      "title": "[서학개미 생존공식] 엔비디아 주가, 서버주에 밀렸다…SOXL 개미 -11.7%",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsTGNrQ2djYVo3RERpWGFMbDlFVnJDalhNVWR1TUUwVUdiQm5MVHZKcWR0NHBVWmk3RGRxd1RPc1JqSFRVVWZLc1pB?oc=5",
+      "source": "코인리더스",
+      "published": "2026-12-25T23:48:19+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "What fast food restaurants are open Christmas Day",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdHBmVFdDQ1JGZW1kWkxSeEJqb0w4SWEyVFcyQW5Pa2F0bXdwOGtUZmNmWndGNmZ2QjRqNjFPb2xUOEpjVE5lRy1KS3diclVZVzhHc1FleVBrQWtjMXVVaFFYV0ZnR2ZVRVBLWkQ4eTNSQk5hVVBDRVMtbVZKOFBUMnRNQUtpc2JzYWtSc2oxdVhSZ9IBlwFBVV95cUxOZXZZQnA1bkFyRU9GZ0x1ZDZleEk2bllSY0FKWnhvT2RuQTZMd05kS3VjLUVHSDMySmszcWpVS2JxblA1emVydmhjX1RtNlZCXzl4U05YUWIwUkozTzhaUkMzUnNjdllmcDhVUWV2bzhRcUpuWFVvN1BXTWc3RUF4VE1ra2dPSXNSUUJ1RFI1X0lEQlBxWEZr?oc=5",
+      "source": "NewsNation",
+      "published": "2026-12-25T23:35:49+00:00",
+      "lang": "en",
+      "title_ko": "크리스마스날 어떤 패스트푸드점이 문을 열까요?"
+     },
+     {
+      "title": "앤트로픽 상장 한 달 만에 최고가…서학개미 3459억 원 순매수",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84Ujh0a3dESHlXUUw4ZlMzRl9SMzBwaC1lMEdrVThMMHE4Qy1fWW13SkdsUXdwaXpFdkhSYzYyQVoxWDNTZzlzakxTQVBWclZDb1BMZ0hhQm54ek5FWkR6WkdTY0NvOXc?oc=5",
+      "source": "Dosya Haber",
+      "published": "2026-12-25T23:34:00+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM3hGOENucW0xaGxGMktuMzB4el9GaWV5eXh5b0FDc2JkNTlmYTFlT1RBRnlqQUZIZ2pzcU1McjM4bGZ6THluUDJmdkd6VGdxWF9WSUpIRk01Yl9XdFNFV3Y0VnByNFRhQ0lseno5Q2kyR0NGdnVmUUh5eTk0YWNNNnc0SlVOTW9Lc3BmRw?oc=5",
+      "source": "TechCrunch",
+      "published": "2026-12-25T23:25:29+00:00",
+      "lang": "en",
+      "title_ko": "2026년은 AI 속도 포기가 중요한 해였습니다."
+     },
+     {
+      "title": "미국 증시 산타랠리 첫날 상승, S&P500 7430·다우 5만539…미중 휴전 연장에 웃었다",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YaWJyel9kTklQRUdlbzlnQkF3bU12NFQ4X1RHQS15R290cVoxRDdFRWdVX2R3Nl8xMmtzcnRSSndWS0QxdU82UWhjX2U2cnFRUzEtZHppcmRMR0lzd09hSHJfZFJ3Yzg?oc=5",
+      "source": "제민일보",
+      "published": "2026-12-25T23:01:31+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "[머니플로우] 앤트로픽 급등에 서학개미도 한주간 3천억원 순매수",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KNzAxLU9wYlEzbC1Vck5SNHEwb3ZiS1JEai03LXF0czBnYS0xcHJMaWV4U3R1ckNiTEVmX1RQRjA3TmVfa1V3bWdtMWczdEJYOUE?oc=5",
+      "source": "매일경제 마켓",
+      "published": "2026-12-25T23:00:14+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCR0pnaFZDRXdLRHdMTHV4eXd4M1JJUnE2SnVaVnBWcmU3dVJjSUtZNzl1VHVhRS1jTlNuTDlVbTFPOHdybm0zT1BiRjZNZU5KWDg4UHVEemx4ajFzdWNhNm1qczlJUXA0Snh2X2dOWGpJb3FzOThPd2Vn?oc=5",
+      "source": "The New York Times",
+      "published": "2026-12-25T22:56:26+00:00",
+      "lang": "en",
+      "title_ko": "자체적으로 거대한 가스 저장고를 보유하고 있는 카타르는 미국으로부터 가스를 구매하고 있습니다"
      },
      {
       "title": "일라이 릴리 주가 1349달러선 상승 마감",
@@ -6082,93 +6142,33 @@
       "source": "재경일보",
       "published": "2026-12-25T22:28:00+00:00",
       "lang": "ko"
-     },
-     {
-      "title": "엔테그리스 1.57% 하락 마감 143달러선 기록",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44amdBazZIZm1pYVpFTlZpYmpRZ1hSMmhLemYxbmJwVEZNaTlkZTV1ZURCejU5RmJIT2dhQklvRHBkR2F3ZEljQ2ZWMA?oc=5",
-      "source": "재경일보",
-      "published": "2026-12-25T22:26:00+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
-      "link": "https://www.fool.com/investing/2026/12/25/if-invest-usd300-month-in-vanguard-morningstar-growth-etf-in-january-2027-what-history-says-have-25-years/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-25T22:25:01+00:00",
-      "lang": "en",
-      "title_ko": "2027년 1월부터 Vanguard Morningstar Growth ETF에 한 달에 300달러를 투자하면 25년 안에 얻을 수 있다고 역사가 말해주는 내용이 있습니다."
-     },
-     {
-      "title": "스텔란티스, 뉴욕 증시서 1.58% 상승 마감",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3Z0E4V1hFUzRvUGlaS2ZHdlFIcEc2bXBhQ2tHZXI0WjZNTlQ2REQ5c0M3U1c2U0VHUGxxU1BCcnQwazFWU0Z0eW5zUQ?oc=5",
-      "source": "재경일보",
-      "published": "2026-12-25T22:24:00+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "China warns of \"chaos\" if Trump signs chip exports bill",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CM2VfZmJUbWxETl9LY0Z5TlI1UDlxX3RjYlltR0pPb09RMmNETV9EcFliZTJWZ016ZFNJLS1UM0cwbWtQMFZzVFc5YzBUREMybjhLdVVIdGp3M1BqRExPVVdOelVxYmVYRWtN?oc=5",
-      "source": "Axios",
-      "published": "2026-12-25T21:52:36+00:00",
-      "lang": "en",
-      "title_ko": "중국, 트럼프가 칩 수출 법안에 서명하면 '혼돈' 경고"
-     },
-     {
-      "title": "Disney Stock: Buy, Sell, or Hold in 2027?",
-      "link": "https://www.fool.com/investing/2026/12/25/disney-stock-buy-sell-or-hold-in-2027/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-25T21:36:02+00:00",
-      "lang": "en",
-      "title_ko": "디즈니 주식: 2027년에 매수, 매도, 보유?"
-     },
-     {
-      "title": "[미국 특징주] 태피스트리, 24일 5.79% 상승 마감",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GbDB2NnI2NVN6Nk8yNkhoM0ltOVhwblp3Y203X1JiX2pFdlNMZk9KN3RlYmtLLXhBNGlLNE1zOXlNMENKZy1aaV8waG81TFdQQkhlZDZR0gFbQVVfeXFMTUdUVmtDa25wb2huWk9BbGwwM09LYjRMNDYtUFg4Zms1anRVN1N5TTBmRGJPdGppaHNxSl8zeUF0R0dBNHVQRG5LcEQ4RkxvNzFORWRCeDBIb2x2Yw?oc=5",
-      "source": "토큰포스트",
-      "published": "2026-12-25T21:29:25+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "[서울데이터랩]미국 증시, 성탄 전 거래일 일제히 상승 마감…반도체는 차별화",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56M25jUlBvWFhELUlPaDJRLXk2QnNKcm55anh1RUw3aFltcnAtQzB6S290cXo5V2dISWN6ZWEzVlpkVTdWSUIwRHBWaEJwVlRxLUd6NzBaRGpmU3hmdVpRbnVudEhYRGpKbldQaWVPM3BtT1l4Zzg3NW53?oc=5",
-      "source": "서울신문",
-      "published": "2026-12-25T21:28:09+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "High Housing Costs Are Giving Rise to Multigenerational Living",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMzhGdzNaLV9OOFZxbmNHNFp1MkhhV2p3NzZpNGs1U0tWYmFfTHo0WDRKUnJ6cUx5MDBIYlF5R3BiYkc0cFRJRFJuVEpwN0N4UjVaVDV3MkViVVU0X1dRaGxpckNCOS1xN3dpZE0xUjdXVUlFaEM4UXRaNDJkQ1RqamtuQQ?oc=5",
-      "source": "The New York Times",
-      "published": "2026-12-25T21:05:57+00:00",
-      "lang": "en",
-      "title_ko": "높은 주택 비용으로 인해 다세대 생활이 증가하고 있습니다."
      }
     ],
     "keywords": [
      {
+      "word": "china",
+      "count": 9,
+      "ko": "중국"
+     },
+     {
       "word": "christmas",
-      "count": 10,
+      "count": 9,
       "ko": null
      },
      {
       "word": "fed",
-      "count": 10,
+      "count": 9,
       "ko": "연준"
      },
      {
-      "word": "china",
-      "count": 8,
-      "ko": "중국"
-     },
-     {
-      "word": "rate",
-      "count": 6,
-      "ko": "금리"
-     },
-     {
       "word": "s&p",
-      "count": 6,
+      "count": 7,
       "ko": "S&P"
+     },
+     {
+      "word": "spacex",
+      "count": 6,
+      "ko": "스페이스X"
      },
      {
       "word": "trump",
@@ -6191,19 +6191,14 @@
       "ko": "인플레이션"
      },
      {
-      "word": "spacex",
+      "word": "rate",
       "count": 5,
-      "ko": "스페이스X"
+      "ko": "금리"
      },
      {
-      "word": "high",
+      "word": "buy",
       "count": 4,
-      "ko": null
-     },
-     {
-      "word": "japan",
-      "count": 4,
-      "ko": null
+      "ko": "매수"
      },
      {
       "word": "key",
@@ -6211,23 +6206,28 @@
       "ko": null
      },
      {
-      "word": "million",
-      "count": 4,
-      "ko": "백만달러"
-     },
-     {
       "word": "tech",
       "count": 4,
       "ko": "기술주"
+     },
+     {
+      "word": "billion",
+      "count": 3,
+      "ko": "10억달러"
+     },
+     {
+      "word": "capital",
+      "count": 3,
+      "ko": null
      }
     ],
-    "keyword_base_count": 120
+    "keyword_base_count": 115
    }
   },
   "calendar": {
    "status": "ok",
-   "attempted_at": "2026-12-25T23:30:27+00:00",
-   "last_success_at": "2026-12-25T23:30:27+00:00",
+   "attempted_at": "2026-12-26T02:32:08+00:00",
+   "last_success_at": "2026-12-26T02:32:08+00:00",
    "error": null,
    "data": {
     "today_et": "2026-12-25",

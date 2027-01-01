@@ -1,10 +1,10 @@
 {
- "generated_at": "2027-01-01T11:37:35+00:00",
+ "generated_at": "2027-01-01T20:41:38+00:00",
  "sections": {
   "fx": {
    "status": "ok",
-   "attempted_at": "2027-01-01T11:37:35+00:00",
-   "last_success_at": "2027-01-01T11:37:35+00:00",
+   "attempted_at": "2027-01-01T20:41:38+00:00",
+   "last_success_at": "2027-01-01T20:41:38+00:00",
    "error": null,
    "data": {
     "as_of": "2027-01-01",
@@ -21,8 +21,8 @@
   },
   "nasdaq": {
    "status": "ok",
-   "attempted_at": "2027-01-01T11:37:35+00:00",
-   "last_success_at": "2027-01-01T11:37:35+00:00",
+   "attempted_at": "2027-01-01T20:41:38+00:00",
+   "last_success_at": "2027-01-01T20:41:38+00:00",
    "error": null,
    "data": {
     "name": "나스닥 종합",
@@ -1741,13 +1741,13 @@
      "summary": "원화로 투자했다면 나스닥 지수는 -0.73%예요 (달러 기준 -0.96% + 환율 +0.23% 효과)."
     },
     "live": false,
-    "fetched_at": "2027-01-01T11:37:47+00:00"
+    "fetched_at": "2027-01-01T20:41:53+00:00"
    }
   },
   "sp500": {
    "status": "ok",
-   "attempted_at": "2027-01-01T11:37:35+00:00",
-   "last_success_at": "2027-01-01T11:37:35+00:00",
+   "attempted_at": "2027-01-01T20:41:38+00:00",
+   "last_success_at": "2027-01-01T20:41:38+00:00",
    "error": null,
    "data": {
     "name": "S&P 500",
@@ -3299,13 +3299,13 @@
      "summary": "원화로 투자했다면 S&P 500 지수는 -0.67%예요 (달러 기준 -0.90% + 환율 +0.23% 효과)."
     },
     "live": false,
-    "fetched_at": "2027-01-01T11:37:47+00:00"
+    "fetched_at": "2027-01-01T20:41:53+00:00"
    }
   },
   "gold": {
    "status": "ok",
-   "attempted_at": "2027-01-01T11:37:35+00:00",
-   "last_success_at": "2027-01-01T11:37:35+00:00",
+   "attempted_at": "2027-01-01T20:41:38+00:00",
+   "last_success_at": "2027-01-01T20:41:38+00:00",
    "error": null,
    "data": {
     "name": "국제 금값",
@@ -4744,13 +4744,13 @@
      "summary": "원화로 투자했다면 금 값은 +2.02%예요 (달러 기준 +1.79% + 환율 +0.23% 효과)."
     },
     "live": false,
-    "fetched_at": "2027-01-01T11:37:47+00:00"
+    "fetched_at": "2027-01-01T20:41:53+00:00"
    }
   },
   "fear_greed": {
    "status": "ok",
-   "attempted_at": "2027-01-01T11:37:35+00:00",
-   "last_success_at": "2027-01-01T11:37:35+00:00",
+   "attempted_at": "2027-01-01T20:41:38+00:00",
+   "last_success_at": "2027-01-01T20:41:38+00:00",
    "error": null,
    "data": {
     "score": 40.69,
@@ -5153,8 +5153,8 @@
   },
   "vix": {
    "status": "ok",
-   "attempted_at": "2027-01-01T11:37:35+00:00",
-   "last_success_at": "2027-01-01T11:37:35+00:00",
+   "attempted_at": "2027-01-01T20:41:38+00:00",
+   "last_success_at": "2027-01-01T20:41:38+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-31",
@@ -5437,13 +5437,13 @@
      ]
     ],
     "live": false,
-    "fetched_at": "2027-01-01T11:37:47+00:00"
+    "fetched_at": "2027-01-01T20:41:53+00:00"
    }
   },
   "movers": {
    "status": "ok",
-   "attempted_at": "2027-01-01T11:37:35+00:00",
-   "last_success_at": "2027-01-01T11:37:35+00:00",
+   "attempted_at": "2027-01-01T20:41:38+00:00",
+   "last_success_at": "2027-01-01T20:41:38+00:00",
    "error": null,
    "data": {
     "universe": "나스닥-100",
@@ -5466,20 +5466,20 @@
       },
       "news": [
        {
-        "title": "MicroStrategy's New Financial Experiment Puts MSTR Stock on the Line",
-        "link": "https://beincrypto.com/microstrategy-daily-dividends-2027-mstr-stock/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+        "title": "Is Strategy (MSTR) A Bargain After Bitcoin’s 45% Slide?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-bargain-bitcoin-45-170823895.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2027-01-01T01:25:52+00:00",
+        "published": "2027-01-01T17:08:23+00:00",
         "lang": "en",
-        "title_ko": "MicroStrategy의 새로운 금융 실험으로 MSTR 주식이 위태로워졌습니다."
+        "title_ko": "비트코인의 45% 하락 이후 전략(MSTR)이 협상인가?"
        },
        {
-        "title": "Strategy Expands Position in Snowflake (SNOW) as High-Upside Enterprise AI Beneficiary",
-        "link": "https://finance.yahoo.com/technology/ai/articles/strategy-expands-position-snowflake-snow-164628157.html?.tsrc=rss",
+        "title": "‘I Buy Bitcoin on Every Floor,’ Says Michael Saylor. Strategy Stock Plunged 58% in 2026 as Bitcoin’s Slide Weighed on MSTR",
+        "link": "https://247wallst.com/investing/2027/01/01/i-buy-bitcoin-on-every-floor-says-michael-saylor-strategy-stock-plunged-58-in-2026-as-bitcoins-slide-weighed-on-mstr/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-31T16:46:28+00:00",
+        "published": "2027-01-01T15:09:18+00:00",
         "lang": "en",
-        "title_ko": "전략, 고수익 기업 AI 수혜자로서 Snowflake(SNOW)의 입지 확대"
+        "title_ko": "Michael Saylor는 '나는 모든 층에서 비트코인을 구매합니다'라고 말합니다. 비트코인의 하락이 MSTR에 부담을 주면서 전략 주식은 2026년에 58% 급락했습니다."
        }
       ]
      },
@@ -5553,20 +5553,20 @@
       },
       "news": [
        {
-        "title": "Robinhood Is the Broker Behind Trump Accounts, Now at $13 Billion After Musk’s SpaceX Gift",
-        "link": "https://www.tikr.com/blog/robinhood-is-the-broker-behind-trump-accounts-now-at-13-billion-after-musks-spacex-gift?ref=yahoofinance&tlnk=yf-270101-f8r3rfjq&.tsrc=rss",
+        "title": "SpaceX Celebrates “Five Starship Flights” in 2026. UBS’s $230 Target Needs 1,500 a Year by 2031",
+        "link": "https://www.tikr.com/blog/spacex-celebrates-five-starship-flights-in-2026-ubss-230-target-needs-1500-a-year-by-2031?ref=yahoofinance&tlnk=yf-270101-jhqc6h3j&.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2027-01-01T10:13:44+00:00",
+        "published": "2027-01-01T20:16:32+00:00",
         "lang": "en",
-        "title_ko": "Robinhood는 Musk의 SpaceX 선물 이후 현재 130억 달러에 달하는 Trump 계정의 브로커입니다."
+        "title_ko": "SpaceX는 2026년에 \"5개의 우주선 비행\"을 기념합니다. UBS의 230달러 목표는 2031년까지 연간 1,500개가 필요합니다."
        },
        {
-        "title": "SpaceX Is Building Itself “Into the Next Biggest Hyperscaler,” per Dan Ives. Jim Chanos Sees a Neocloud. Who’s Right?",
-        "link": "https://www.tikr.com/blog/spacex-is-building-itself-into-the-next-biggest-hyperscaler-per-dan-ives-jim-chanos-sees-a-neocloud-whos-right?ref=yahoofinance&tlnk=yf-270101-48973mg9&.tsrc=rss",
+        "title": "Is SpaceX Stock a Buy Below $160?",
+        "link": "https://www.fool.com/investing/2027/01/01/is-spacex-stock-a-buy-below-160/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2027-01-01T09:23:53+00:00",
+        "published": "2027-01-01T18:20:02+00:00",
         "lang": "en",
-        "title_ko": "SpaceX는 Dan Ives에 따르면 \"차세대 하이퍼스케일러\"를 구축하고 있습니다. Jim Chanos는 네오클라우드를 봅니다. 누가 맞나요?"
+        "title_ko": "SpaceX 주식은 160달러 이하에서 매수할 수 있나요?"
        }
       ]
      },
@@ -5615,20 +5615,20 @@
       },
       "news": [
        {
-        "title": "Oracle Has Fallen 43% in a Year. What Will It Take to Get Back to $195?",
-        "link": "https://www.tikr.com/blog/oracle-has-fallen-43-in-a-year-what-will-it-take-to-get-back-to-195?ref=yahoofinance&tlnk=yf-270101-659j5xgc&.tsrc=rss",
+        "title": "“Big Short” Steve Eisman Warned CoreWeave Could Go Bankrupt—Brad Gerstner Just Called It “Too Cheap to Ignore”",
+        "link": "https://247wallst.com/investing/2027/01/01/big-short-steve-eisman-warned-coreweave-could-go-bankrupt-brad-gerstner-just-called-it-too-cheap-to-ignore/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2027-01-01T04:29:26+00:00",
+        "published": "2027-01-01T15:28:25+00:00",
         "lang": "en",
-        "title_ko": "오라클은 1년 동안 43% 하락했습니다. $195로 돌아가려면 무엇이 필요합니까?"
+        "title_ko": "\"빅 쇼트\" Steve Eisman은 CoreWeave가 파산할 수 있다고 경고했습니다. Brad Gerstner는 \"무시하기에는 너무 저렴하다\"고 말했습니다."
        },
        {
-        "title": "CoreWeave (CRWV) Stock Looks Like A Bargain Despite Its 32% Slump",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/coreweave-crwv-stock-looks-bargain-180748477.html?.tsrc=rss",
+        "title": "AI Compute Demand Outpaces Supply “by About 50% Annually.” That’s Great News for Nvidia",
+        "link": "https://www.tikr.com/blog/ai-compute-demand-outpaces-supply-by-about-50-annually-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-270101-xphhrf7f&.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-31T18:07:48+00:00",
+        "published": "2027-01-01T14:06:35+00:00",
         "lang": "en",
-        "title_ko": "CoreWeave(CRWV) 주식은 32% 폭락에도 불구하고 저렴한 가격으로 보입니다."
+        "title_ko": "AI 컴퓨팅 수요는 “연간 약 50%” 공급을 앞지릅니다. Nvidia에게는 좋은 소식입니다."
        }
       ]
      },
@@ -5649,20 +5649,20 @@
       },
       "news": [
        {
+        "title": "A 67-Year-Old Who Bought 1,000 Rocket Lab Shares at $12 Watched a Rough 2026 Send It Down 26%. Here’s What’s Left of His $40,000 Gain",
+        "link": "https://247wallst.com/investing/2027/01/01/a-67-year-old-who-bought-1000-rocket-lab-shares-at-12-watched-a-rough-2026-send-it-down-26-heres-whats-left-of-his-40000-gain/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2027-01-01T17:09:45+00:00",
+        "lang": "en",
+        "title_ko": "Rocket Lab 주식 1,000주를 12달러에 구입한 67세 노인은 2026년을 26% 하락시키는 힘든 상황을 보았습니다. 그의 $40,000 이익 중 남은 것은 다음과 같습니다."
+       },
+       {
         "title": "RKLB, LUNR: Cathie Wood Loads Up on One Space Stock, Trims the Other",
         "link": "https://finance.yahoo.com/markets/stocks/articles/rklb-lunr-cathie-wood-loads-215101813.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2026-12-31T21:51:01+00:00",
         "lang": "en",
         "title_ko": "RKLB, LUNR: Cathie Wood가 한 공간 스톡을 로드하고 다른 공간을 다듬습니다."
-       },
-       {
-        "title": "Rocket Lab's Biggest Business Isn't Rockets",
-        "link": "https://www.fool.com/investing/2026/12/31/rocket-lab-s-biggest-business-isn-t-rockets/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-31T20:08:02+00:00",
-        "lang": "en",
-        "title_ko": "로켓연구소의 가장 큰 사업은 로켓이 아니다"
        }
       ]
      },
@@ -5674,28 +5674,28 @@
       "change_pct": -2.61,
       "volume": 26664600,
       "reason": {
-       "title": "[미국 특징주] SK하이닉스 ASML 장비 구매...\"마이크론엔 가격 협상력 부담\"",
-       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLX3MzT21SUHl5dzR6c1pQRTlCQ3ZOXy1jMUpvUFd4RF9tQ28wWHRmcW1LUEFYNThuU0NwUUYyZzVJb213aDJ3Tm1QTHZqRDFBN3I0SUJjNWJlLWRL?oc=5",
-       "source": "뉴스핌",
-       "published": "2026-12-31T00:22:00+00:00",
+       "title": "마이크론 2%↓…SK하닉·ASML 10조원 계약에 과잉공급 우려",
+       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yQ1RBeU9Ta3laOHk5d2VSckJoUEhReEFJak9hODRlQ29uUi13YWEwYTRHNGdjbDF4M2F5eDltcnBZRkNlbGJFeC1zXzJvUzNCRFo2YXVWMGpSTGVVRkRMamZjbDEyUmJE0gFuQVVfeXFMTmxtVjRGWE1Hdzh3aWJFMlk3UTFmdEkxcXo4UklSMTB5eVhLdlhYcldHY1JmMGhmd0N1a3dqTjJvUzhKYy16LWh4R1JkUzkzM2YyQXB3MmJzVTZFOVhVclVwOXFjSHZ2MlYtSmZCOHc?oc=5",
+       "source": "머니투데이",
+       "published": "2026-12-31T02:35:46+00:00",
        "lang": "ko"
       },
       "news": [
        {
-        "title": "Micron vs. Sandisk: Which Stock Could Win Big as the AI Memory Boom Faces a Major Test in 2027?",
-        "link": "https://www.fool.com/coverage/better-buy/2027/01/01/micron-vs-sandisk-which-stock-could-win-big-as-the-ai-memory-boom-faces-a-major-test-in-2027/?.tsrc=rss",
+        "title": "Micron’s $250 Billion US Build “Will Create 90,000 Plus Jobs,” Says Its CEO. Washington Has Reason to Protect Its Margins",
+        "link": "https://www.tikr.com/blog/microns-250-billion-us-build-will-create-90000-plus-jobs-says-its-ceo-washington-has-reason-to-protect-its-margins?ref=yahoofinance&tlnk=yf-270101-7r5wp9g2&.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2027-01-01T11:11:02+00:00",
+        "published": "2027-01-01T18:50:20+00:00",
         "lang": "en",
-        "title_ko": "마이크론 대 샌디스크: 2027년 AI 메모리 붐이 주요 테스트에 직면함에 따라 어떤 주식이 큰 승리를 거둘 수 있을까요?"
+        "title_ko": "Micron의 2,500억 달러 규모 미국 건설로 \"90,000개 이상의 일자리를 창출할 것\"이라고 CEO가 밝혔습니다. 워싱턴에는 마진을 보호해야 할 이유가 있습니다"
        },
        {
-        "title": "A Major Research Firm Says Memory Prices Are Cooling: Does That Make Micron a Sell?",
-        "link": "https://www.fool.com/investing/2027/01/01/a-major-research-firm-says-memory-prices-are-cooling-does-that-make-micron-a-sell/?.tsrc=rss",
+        "title": "The Best Growth Stocks to Buy in 2027 With $1,000",
+        "link": "https://www.fool.com/investing/2027/01/01/the-best-growth-stocks-to-buy-in-2027-with-usd1-000/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2027-01-01T10:46:01+00:00",
+        "published": "2027-01-01T18:50:02+00:00",
         "lang": "en",
-        "title_ko": "한 주요 조사 회사는 메모리 가격이 냉각되고 있다고 말합니다: 이것이 Micron을 매도하게 만들까요?"
+        "title_ko": "2027년에 $1,000로 구매할 수 있는 최고의 성장주"
        }
       ]
      },
@@ -5706,15 +5706,16 @@
       "close": 85.94,
       "change_pct": -2.56,
       "volume": 13047400,
-      "reason": {
-       "title": "Nebius Group (NASDAQ:NBIS) Stock Price Down 2.6% - Time to Sell?",
-       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSjkxM2hqdjJlYmd5Yy1oLWJiMDhUNzBIWlBuNTBBS0ZLVmtnME1XMEVVWE53YUpMMnRLM0RHOHlzaGZtckQtYV9BbzNGSmo1eTFicTRWTGp6YVBmOXVVY0RFS252Um5OUU9VMktGT1dVREY3b25JdmgyN3ptU2JpUWRTMEowZUJHMXFHV1BLcDVuWXdaZmU4a213eTZ6cjBNY2lKd2FlZDk2Z05ycnFFVHNrbWR5bk1q?oc=5",
-       "source": "MarketBeat",
-       "published": "2026-12-31T22:33:38+00:00",
-       "lang": "en",
-       "title_ko": "Nebius Group (NASDAQ:NBIS) 주가 2.6% 하락 - 매도 시점?"
-      },
+      "reason": null,
       "news": [
+       {
+        "title": "“Big Short” Steve Eisman Warned CoreWeave Could Go Bankrupt—Brad Gerstner Just Called It “Too Cheap to Ignore”",
+        "link": "https://247wallst.com/investing/2027/01/01/big-short-steve-eisman-warned-coreweave-could-go-bankrupt-brad-gerstner-just-called-it-too-cheap-to-ignore/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2027-01-01T15:28:25+00:00",
+        "lang": "en",
+        "title_ko": "\"빅 쇼트\" Steve Eisman은 CoreWeave가 파산할 수 있다고 경고했습니다. Brad Gerstner는 \"무시하기에는 너무 저렴하다\"고 말했습니다."
+       },
        {
         "title": "Leopold Aschenbrenner Sold Every Nebius Share but Held $333 Million in Call Options at Sept. 30. It’s Down 63% Since",
         "link": "https://www.tikr.com/blog/leopold-aschenbrenner-sold-every-nebius-share-but-held-333-million-in-call-options-at-sept-30-its-down-60-since?ref=yahoofinance&tlnk=yf-261231-77jm4j9j&.tsrc=rss",
@@ -5722,14 +5723,6 @@
         "published": "2026-12-31T13:07:38+00:00",
         "lang": "en",
         "title_ko": "Leopold Aschenbrenner는 Nebius 주식을 모두 매도했지만 9월 30일 콜 옵션으로 3억 3300만 달러를 보유했습니다. 이후 63% 하락했습니다."
-       },
-       {
-        "title": "Musk: SpaceX Now Runs “Over 1.2M Blackwells.” Nvidia’s Would-Be Biggest Buyer Isn’t Slowing",
-        "link": "https://www.tikr.com/blog/musk-spacex-now-runs-over-1-2m-blackwells-nvidias-would-be-biggest-buyer-isnt-slowing?ref=yahoofinance&tlnk=yf-261230-h2cxv4hp&.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-30T20:48:28+00:00",
-        "lang": "en",
-        "title_ko": "머스크: SpaceX는 이제 \"120만 개 이상의 블랙웰\"을 운영합니다. Nvidia의 최대 구매자가 될 예정인 기업은 속도를 늦추지 않습니다"
        }
       ]
      },
@@ -5743,20 +5736,20 @@
       "reason": null,
       "news": [
        {
+        "title": "Honeywell Technologies vs. Vertiv: Which Industrial Tech Stock Is a Better Buy for 2027?",
+        "link": "https://www.fool.com/coverage/better-buy/2026/12/31/honeywell-technologies-vs-vertiv-which-industrial-tech-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2026-12-31T16:05:02+00:00",
+        "lang": "en",
+        "title_ko": "Honeywell Technologies vs. Vertiv: 2027년에는 어느 산업 기술 주식이 더 나은 매수인가요?"
+       },
+       {
         "title": "Here's Why Honeywell International Inc. (HON) Fell More Than Broader Market",
         "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-honeywell-international-inc-221503673.html?.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2026-12-30T22:15:03+00:00",
         "lang": "en",
         "title_ko": "Honeywell International Inc.(HON)가 더 넓은 시장보다 하락한 이유는 다음과 같습니다."
-       },
-       {
-        "title": "Aerospace Fiber Optic Sensor Market Forecast to Grow from $1.48 Billion (2026) to $2.14 Billion by 2030, Profiling Safran, Honeywell, Amphenol & 21 Other Key Players",
-        "link": "https://finance.yahoo.com/technology/articles/aerospace-fiber-optic-sensor-market-150400285.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2026-12-23T15:04:00+00:00",
-        "lang": "en",
-        "title_ko": "항공우주 광섬유 센서 시장 예측은 2026년 14억 8천만 달러에서 2030년까지 21억 4천만 달러로 성장할 것입니다. Safran, Honeywell, Amphen 외 21개 주요 업체 프로파일링"
        }
       ]
      }
@@ -5778,20 +5771,20 @@
       },
       "news": [
        {
-        "title": "Oil Whipsawed in 2026. Is It Time to Buy Energy Stocks for 2027?",
-        "link": "https://www.fool.com/investing/2027/01/01/oil-whipsawed-in-2026-is-it-time-to-buy-energy-stocks-for-2027/?.tsrc=rss",
+        "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+        "link": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2027-01-01T11:22:02+00:00",
+        "published": "2027-01-01T19:15:01+00:00",
         "lang": "en",
-        "title_ko": "2026년 석유가 휘둘렸다. 2027년 에너지주를 매수해야 할 때인가?"
+        "title_ko": "2026년 최악의 성과를 낸 \"매그니피센트 7\" 주식은 2027년 목록의 최고 주식이 될 수 있습니다"
        },
        {
-        "title": "Forget Google: Broadcom Is the Real Winner if Google’s TPUs Match Nvidia’s Chip Volumes in 2027",
-        "link": "https://www.tikr.com/blog/forget-google-broadcom-is-the-real-winner-if-googles-tpus-match-nvidias-chip-volumes-in-2027?ref=yahoofinance&tlnk=yf-270101-j6ff5wxp&.tsrc=rss",
+        "title": "Uranium Fell From $136 a Pound to $18 After Its Last Boom. Here's What Happened to Cameco Shareholders.",
+        "link": "https://www.fool.com/investing/2027/01/01/uranium-fell-from-136-a-pound-to-18-after-its-last-boom-heres-what-happened-to-cameco-shareholders/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2027-01-01T11:16:33+00:00",
+        "published": "2027-01-01T19:05:01+00:00",
         "lang": "en",
-        "title_ko": "Google은 잊어라: 2027년 Google의 TPU가 Nvidia의 칩 볼륨과 일치한다면 Broadcom이 진정한 승자입니다."
+        "title_ko": "우라늄은 마지막 호황 이후 파운드당 136달러에서 18달러로 떨어졌습니다. Cameco 주주들에게 일어난 일은 다음과 같습니다."
        }
       ]
      },
@@ -5805,20 +5798,20 @@
       "reason": null,
       "news": [
        {
-        "title": "Micron vs. Sandisk: Which Stock Could Win Big as the AI Memory Boom Faces a Major Test in 2027?",
-        "link": "https://www.fool.com/coverage/better-buy/2027/01/01/micron-vs-sandisk-which-stock-could-win-big-as-the-ai-memory-boom-faces-a-major-test-in-2027/?.tsrc=rss",
+        "title": "Sandisk or Micron: Here's the Stock I Think Is Better Protected If Memory Prices Fall",
+        "link": "https://www.fool.com/investing/2027/01/01/sandisk-or-micron-here-s-the-stock-i-think-is-better-protected-if-memory-prices-fall/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2027-01-01T11:11:02+00:00",
+        "published": "2027-01-01T14:51:01+00:00",
         "lang": "en",
-        "title_ko": "마이크론 대 샌디스크: 2027년 AI 메모리 붐이 주요 테스트에 직면함에 따라 어떤 주식이 큰 승리를 거둘 수 있을까요?"
+        "title_ko": "Sandisk 또는 Micron: 메모리 가격이 하락할 경우 더 잘 보호될 수 있다고 생각하는 주식은 다음과 같습니다."
        },
        {
-        "title": "Unless US Buyers Replace China, Memory Could “End Up in a Down Cycle,” per Matt Bryson. Micron Isn’t Immune",
-        "link": "https://www.tikr.com/blog/unless-us-buyers-replace-china-memory-could-end-up-in-a-down-cycle-per-matt-bryson-micron-isnt-immune?ref=yahoofinance&tlnk=yf-261231-mf537c3w&.tsrc=rss",
+        "title": "One Stock Surged 464% on AI Memory While CoreWeave Bled 28%—Retail Bought the Wrong Side of the Data Center",
+        "link": "https://247wallst.com/investing/2027/01/01/one-stock-surged-464-on-ai-memory-while-coreweave-bled-28-retail-bought-the-wrong-side-of-the-data-center/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-31T22:36:28+00:00",
+        "published": "2027-01-01T13:59:52+00:00",
         "lang": "en",
-        "title_ko": "Matt Bryson에 따르면 미국 구매자가 중국을 대체하지 않는 한 메모리는 \"다운 사이클에 빠질 수 있습니다\". 마이크론은 면역성이 없습니다"
+        "title_ko": "한 주식은 AI 메모리에서 464% 급등한 반면 CoreWeave는 28% 하락했습니다. 소매업체는 데이터 센터의 엉뚱한 측면을 인수했습니다."
        }
       ]
      },
@@ -5838,20 +5831,20 @@
       },
       "news": [
        {
-        "title": "Intel Stock Is Up About 50% in 2026, and AMD's Has More Than Doubled. My Choice Between Them for 2027 Comes Down to Price.",
-        "link": "https://www.fool.com/investing/2026/12/31/intel-stock-is-up-about-50-in-2026-and-amd-s-has-more-than-doubled-my-choice-between-them-for-2027-comes-down-to-price/?.tsrc=rss",
+        "title": "Taiwan Semiconductor’s CEO Dismissed Rival Fabs With “There Are No Shortcuts”—Why I Can’t Stop Buying",
+        "link": "https://247wallst.com/investing/2027/01/01/taiwan-semiconductors-ceo-dismissed-rival-fabs-with-there-are-no-shortcuts-why-i-cant-stop-buying/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2027-01-01T00:56:02+00:00",
+        "published": "2027-01-01T15:45:17+00:00",
         "lang": "en",
-        "title_ko": "Intel 주식은 2026년에 약 50% 상승했고, AMD는 두 배 이상 올랐습니다. 2027년 둘 중 나의 선택은 가격으로 결정됩니다."
+        "title_ko": "대만반도체 CEO, “지름길은 없다”며 경쟁업체 해고 - 내가 매수를 멈출 수 없는 이유"
        },
        {
-        "title": "Intel (INTC) Stock Could Be Cheap Even With China Cash Flow Risk",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-stock-could-cheap-220550086.html?.tsrc=rss",
+        "title": "Intel Is Down 61% From Its June High. What Will It Take to Get Back to $140?",
+        "link": "https://www.tikr.com/blog/intel-is-down-61-from-its-june-high-what-will-it-take-to-get-back-to-140?ref=yahoofinance&tlnk=yf-270101-6wr6wjj7&.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-31T22:05:50+00:00",
+        "published": "2027-01-01T15:38:05+00:00",
         "lang": "en",
-        "title_ko": "인텔(INTC) 주식은 중국 현금 흐름 위험에도 불구하고 저렴할 수 있습니다."
+        "title_ko": "인텔은 6월 최고치 대비 61% 하락했습니다. $140로 돌아가려면 무엇이 필요할까요?"
        }
       ]
      },
@@ -5871,20 +5864,20 @@
       },
       "news": [
        {
-        "title": "Robinhood Is the Broker Behind Trump Accounts, Now at $13 Billion After Musk’s SpaceX Gift",
-        "link": "https://www.tikr.com/blog/robinhood-is-the-broker-behind-trump-accounts-now-at-13-billion-after-musks-spacex-gift?ref=yahoofinance&tlnk=yf-270101-f8r3rfjq&.tsrc=rss",
+        "title": "SpaceX Celebrates “Five Starship Flights” in 2026. UBS’s $230 Target Needs 1,500 a Year by 2031",
+        "link": "https://www.tikr.com/blog/spacex-celebrates-five-starship-flights-in-2026-ubss-230-target-needs-1500-a-year-by-2031?ref=yahoofinance&tlnk=yf-270101-jhqc6h3j&.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2027-01-01T10:13:44+00:00",
+        "published": "2027-01-01T20:16:32+00:00",
         "lang": "en",
-        "title_ko": "Robinhood는 Musk의 SpaceX 선물 이후 현재 130억 달러에 달하는 Trump 계정의 브로커입니다."
+        "title_ko": "SpaceX는 2026년에 \"5개의 우주선 비행\"을 기념합니다. UBS의 230달러 목표는 2031년까지 연간 1,500개가 필요합니다."
        },
        {
-        "title": "SpaceX Is Building Itself “Into the Next Biggest Hyperscaler,” per Dan Ives. Jim Chanos Sees a Neocloud. Who’s Right?",
-        "link": "https://www.tikr.com/blog/spacex-is-building-itself-into-the-next-biggest-hyperscaler-per-dan-ives-jim-chanos-sees-a-neocloud-whos-right?ref=yahoofinance&tlnk=yf-270101-48973mg9&.tsrc=rss",
+        "title": "Is SpaceX Stock a Buy Below $160?",
+        "link": "https://www.fool.com/investing/2027/01/01/is-spacex-stock-a-buy-below-160/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2027-01-01T09:23:53+00:00",
+        "published": "2027-01-01T18:20:02+00:00",
         "lang": "en",
-        "title_ko": "SpaceX는 Dan Ives에 따르면 \"차세대 하이퍼스케일러\"를 구축하고 있습니다. Jim Chanos는 네오클라우드를 봅니다. 누가 맞나요?"
+        "title_ko": "SpaceX 주식은 160달러 이하에서 매수할 수 있나요?"
        }
       ]
      },
@@ -5904,32 +5897,32 @@
       },
       "news": [
        {
-        "title": "MicroStrategy's New Financial Experiment Puts MSTR Stock on the Line",
-        "link": "https://beincrypto.com/microstrategy-daily-dividends-2027-mstr-stock/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+        "title": "Is Strategy (MSTR) A Bargain After Bitcoin’s 45% Slide?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-bargain-bitcoin-45-170823895.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2027-01-01T01:25:52+00:00",
+        "published": "2027-01-01T17:08:23+00:00",
         "lang": "en",
-        "title_ko": "MicroStrategy의 새로운 금융 실험으로 MSTR 주식이 위태로워졌습니다."
+        "title_ko": "비트코인의 45% 하락 이후 전략(MSTR)이 협상인가?"
        },
        {
-        "title": "Strategy Expands Position in Snowflake (SNOW) as High-Upside Enterprise AI Beneficiary",
-        "link": "https://finance.yahoo.com/technology/ai/articles/strategy-expands-position-snowflake-snow-164628157.html?.tsrc=rss",
+        "title": "‘I Buy Bitcoin on Every Floor,’ Says Michael Saylor. Strategy Stock Plunged 58% in 2026 as Bitcoin’s Slide Weighed on MSTR",
+        "link": "https://247wallst.com/investing/2027/01/01/i-buy-bitcoin-on-every-floor-says-michael-saylor-strategy-stock-plunged-58-in-2026-as-bitcoins-slide-weighed-on-mstr/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2026-12-31T16:46:28+00:00",
+        "published": "2027-01-01T15:09:18+00:00",
         "lang": "en",
-        "title_ko": "전략, 고수익 기업 AI 수혜자로서 Snowflake(SNOW)의 입지 확대"
+        "title_ko": "Michael Saylor는 '나는 모든 층에서 비트코인을 구매합니다'라고 말합니다. 비트코인의 하락이 MSTR에 부담을 주면서 전략 주식은 2026년에 58% 급락했습니다."
        }
       ]
      }
     ],
     "live": false,
-    "fetched_at": "2027-01-01T11:37:47+00:00"
+    "fetched_at": "2027-01-01T20:41:53+00:00"
    }
   },
   "sectors": {
    "status": "ok",
-   "attempted_at": "2027-01-01T11:37:35+00:00",
-   "last_success_at": "2027-01-01T11:37:35+00:00",
+   "attempted_at": "2027-01-01T20:41:38+00:00",
+   "last_success_at": "2027-01-01T20:41:38+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-31",
@@ -6044,90 +6037,95 @@
      }
     ],
     "live": false,
-    "fetched_at": "2027-01-01T11:37:47+00:00"
+    "fetched_at": "2027-01-01T20:41:53+00:00"
    }
   },
   "news": {
    "status": "ok",
-   "attempted_at": "2027-01-01T11:37:35+00:00",
-   "last_success_at": "2027-01-01T11:37:35+00:00",
+   "attempted_at": "2027-01-01T20:41:38+00:00",
+   "last_success_at": "2027-01-01T20:41:38+00:00",
    "error": null,
    "data": {
     "items": [
      {
-      "title": "10 Potential Short-Selling Opportunities for 2027",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/10-potential-short-selling-opportunities-101844929.html?.tsrc=rss",
+      "title": "History Says This ETF Could Make You a Millionaire. Here's How.",
+      "link": "https://www.fool.com/investing/2027/01/01/history-says-this-etf-could-make-you-a-millionaire-heres-how/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2027-01-01T10:18:44+00:00",
+      "published": "2027-01-01T20:20:02+00:00",
       "lang": "en",
-      "title_ko": "2027년 10가지 잠재적 공매도 기회"
+      "title_ko": "역사에 따르면 이 ETF가 당신을 백만장자로 만들 수 있다고 합니다. 방법은 다음과 같습니다."
      },
      {
-      "title": "유럽증시, 2년 연속 뉴욕증시 추월",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJbk8xQVRILWtqelotTEZDZXI5NmV5SW5SREdvRWlLUmxSVGU4bW56NEF2cVphc3NCb0N2aFl2S0FNb1UzN1hwbnNCRjBQUEhaamdmVHN5bk5RcHdjZ04waXM4WkYtYWdETlBFVg?oc=5",
-      "source": "ER 이코노믹리뷰",
-      "published": "2027-01-01T10:17:09+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "Charlie Munger Said ‘The First Rule of a Happy Life Is Low Expectations.’ It’s a Warning for a 68-Year-Old With $1 Million Who Plans on 10% a Year From Stocks",
-      "link": "https://247wallst.com/investing/2027/01/01/charlie-munger-said-the-first-rule-of-a-happy-life-is-low-expectations-its-a-warning-for-a-68-year-old-with-1-million-who-plans-on-10-a-year-from-stocks/?.tsrc=rss",
+      "title": "The S&P 500 Just Fell 4 Months in a Row to End the Year. That Hasn't Happened Since 1941",
+      "link": "https://www.fool.com/investing/2027/01/01/the-s-and-p-500-just-fell-4-months-in-a-row-to-end-the-year-that-hasn-t-happened-since-1941/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2027-01-01T10:12:00+00:00",
+      "published": "2027-01-01T20:12:24+00:00",
       "lang": "en",
-      "title_ko": "찰리 멍거는 '행복한 삶의 첫 번째 법칙은 낮은 기대'라고 말했습니다. 이는 100만 달러를 가진 68세 노인에게 1년에 10%의 주식 투자를 하겠다는 경고입니다."
+      "title_ko": "S&P 500이 4개월 연속 하락해 연말을 마감했습니다. 1941년 이후 그런 일은 일어나지 않았다"
      },
      {
-      "title": "월가 2027｜산타 실종·데드크로스…새해 뉴욕증시 가시밭길",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BdHhCTkpyQWhvazhtdkFvdkNMbDdMb0NYTU9BaDRLT0tqSEJ2RnFGWmMzdkF3S2pNMEdETGFxYkgzRTAtNV80TUhVcjdyUHpMUFRFb1BrVm5nd2JEMDZtZHJBMEdKc3c3RHc?oc=5",
-      "source": "OBC 뉴스",
-      "published": "2027-01-01T09:54:03+00:00",
-      "lang": "ko"
+      "title": "Bitcoin Has Flunked Every Test",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY1VVdEtDNDlkS1ZfSmtSamVhQ1RwemRGODAxbDlWSmVzQXdPODhBZzJ5N3RzeXhla2FiaFNhVl9yYmR2N3JFbllYMkxNMUg2YXBfM2wxQmNYTjhSbDRPTWltTGVubWJVaXFqUzc0bnNkODBuanJyVE5uRmFNUjhtYS1iT1I?oc=5",
+      "source": "WSJ",
+      "published": "2027-01-01T20:08:28+00:00",
+      "lang": "en",
+      "title_ko": "비트코인은 모든 테스트에서 낙제했습니다"
      },
      {
-      "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock.",
-      "link": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-technology-stock/?.tsrc=rss",
+      "title": "Gucci owner Kering dumped more than 150,000 handbags, shoes and other luxury goods last year",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVkZuNzBWQUhyaU8yR2N2Vl83RGVLd1hzc0Zsb0hUVDdaSnhOeU1HQWI4Z180dllhVGJRQ3VRODI2dERYTF9DbEhleEhxZVlOaTlCMmdPMlBIRVdMYi1jN1ZMS1VoWHlXRHZjZjB4RjI4V0dUeG1jMTZyQl9sdVRiRXBidWo?oc=5",
+      "source": "CBS News",
+      "published": "2027-01-01T19:44:43+00:00",
+      "lang": "en",
+      "title_ko": "구찌 오너 케링은 지난해 15만 개 이상의 핸드백, 신발, 기타 명품을 버렸습니다."
+     },
+     {
+      "title": "Why Rubrik Stock Surged 17.6% This Week",
+      "link": "https://www.fool.com/coverage/market-movers/2027/01/01/why-rubrik-stock-surged-17-6-this-week/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2027-01-01T08:35:01+00:00",
+      "published": "2027-01-01T19:38:13+00:00",
       "lang": "en",
-      "title_ko": "저는 2027년 모든 부문에서 최고의 주식을 고르겠습니다. 여기 제 최고 기술 주식이 있습니다."
+      "title_ko": "이번 주 Rubrik 주식이 17.6% 급등한 이유"
      },
      {
-      "title": "Global markets are closed, set to reopen next week for the new year",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcnl2WVBpSmNpTlBqRVhjRl9pZDdGZ25wWjJ4cWR1Rnc1Y0U3UjV2WjVobWNOQ3lqTHE3bnc4SGpjZjNpRGhHTWQxanBRU0pRcW9TeGxsdzlQYWlsWHp5Y2NReUtja2c2aWVlVWpCWWJQaGU4dWNTWW9janFzTXBqTTBiSlYzVng2R296NGZibkdSMWpQYzNFU3dwdVVpM1QtV003QzlGRQ?oc=5",
-      "source": "AP News",
-      "published": "2027-01-01T08:11:00+00:00",
-      "lang": "en",
-      "title_ko": "글로벌 시장은 문을 닫았고, 새해를 맞아 다음 주에 다시 열릴 예정입니다."
-     },
-     {
-      "title": "PayPal Holdings (PYPL) Could Be 18% Overvalued Following Its Latest Valuation Check",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/paypal-holdings-pypl-could-18-081028958.html?.tsrc=rss",
+      "title": "Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There",
+      "link": "https://www.tikr.com/blog/opinion-broadcom-micron-and-nvidia-should-do-very-well-next-year-per-bryn-talkington-the-markets-earnings-growth-lives-there?ref=yahoofinance&tlnk=yf-270101-64jr3rxq&.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2027-01-01T08:10:28+00:00",
+      "published": "2027-01-01T18:36:24+00:00",
       "lang": "en",
-      "title_ko": "PayPal Holdings(PYPL)는 최근 평가 확인에 따라 18% 과대평가될 수 있습니다."
+      "title_ko": "의견: Bryn Talkington의 말에 따르면 Broadcom, Micron 및 Nvidia는 \"내년에는 아주 좋은 결과를 얻을 것입니다\"라고 합니다. 시장의 수익 성장이 거기에 있습니다"
      },
      {
-      "title": "테바 발행 보통주 뉴욕 증시서 직거래 스타트",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa0doNVdBYVNGOUZVSmJmTnNWWE1WR05qRWxXUEZiWHZGTktMQUYyZ2M2V3poYUJqVXhhODFvOTBVZWQ2UWozeFVkem1zOGVfOE9iZFVjSDM3Q0s0Nl9jTGZENV94emxBQ0hCZzAzbm5sX3ZvM01uYjlnQVVKUk9paVNrWVcyOUdnRHI4Rl9LTHdCbmpLOUpuZFdZX3YzZw?oc=5",
-      "source": "약업닷컴",
-      "published": "2027-01-01T07:44:48+00:00",
-      "lang": "ko"
+      "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVHM4dlp5QUFIVHRXU0V3QlY5TmJGZW9rWWVaS0thYzkybTlhelVMMmd1TUFlY1cxOFMyNzFVcVpmbXZaRENSLVVaWFJtZXNZVTJwMzd0dXNDTGpIX1RuTlV4MzBvSkxjR1MydGpEZG92MTVYVUE3MzlBMW1IY3c1eE9FRDhxNTkwbl9MeGg3ckkyeFJUZmNSSlpBcFVCdw?oc=5",
+      "source": "The Guardian",
+      "published": "2027-01-01T18:33:00+00:00",
+      "lang": "en",
+      "title_ko": "중국, 폭주하는 AI 모델을 억제하는 법안 제안, 미국 안전 조약에 대한 희망 커져"
      },
      {
-      "title": "뉴욕증시, 나흘 연속 하락 마감",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9nc0NZTU5iN3Y2R1dCbkhkQ1JXZEI4eW1qMlExQlBUUEF4TDBISFZabHAyVkszSU5KdTQ3MmE2OERBQ2d4aFp6OHZBM3NPMlZocU9DYnZFUdIBV0FVX3lxTE9nc0NZTU5iN3Y2R1dCbkhkQ1JXZEI4eW1qMlExQlBUUEF4TDBISFZabHAyVkszSU5KdTQ3MmE2OERBQ2d4aFp6OHZBM3NPMlZocU9DYnZFUQ?oc=5",
-      "source": "세계일보",
-      "published": "2027-01-01T07:44:24+00:00",
-      "lang": "ko"
+      "title": "‘Get ready for Monday’ as data point to New Year’s swings - Jim Bianco (SPY)",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYTJnVzlzaUtPcTRmcWUzUlFqY0MyWmJUR1NiZEF3VEtlYjdkdGRkdjI0ZzVFT1l5V1hJbm10ekdNTDNVQWRjbjduSWk5UEwxZU42d0JEOFp5M2dpbHZxLXVRT3UzUmw1ZzNHUkZUZmhCN1RBRHRuNmRBV1Zrb2UzMklFZ01JeGpCWkhpaDEteHlfYlQ5WFdWRUlBS2hnaEQzN1JlMjYtYw?oc=5",
+      "source": "Seeking Alpha",
+      "published": "2027-01-01T18:10:25+00:00",
+      "lang": "en",
+      "title_ko": "새해 변화를 나타내는 데이터 포인트인 '월요일을 준비하세요' - Jim Bianco(SPY)"
      },
      {
-      "title": "유럽 증시, 2년 연속 뉴욕증시 눌렀다…\"AI 영향 덜 받아\"",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZWHVMYnBtQmRYVGpEdGFuN0NiYTkwdTA0NlRibEpaUVVjOE1VdUpfWGR1TXd3NW04cGphMzVtcTRqS3F1bDNJLVNQSmZnc2tvMTl1WEs4ZDBmdHBrNU5JRzFBN3A4QkZHSHc?oc=5",
-      "source": "SBS 뉴스",
-      "published": "2027-01-01T07:41:47+00:00",
-      "lang": "ko"
+      "title": "Much loved California restaurant mogul dies suddenly, leaving behind wife and two young sons",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSjRLVUlleTFObFZ2WjdoWDd6SkRrQlVOQ0NIUzh1Z1ItR2VfTlFwSHI1cVdFVjA4RVNHNWJkMjFJN0ZlcHRpeDFRSWJmZXRQUG1yTnNpRlFKTS1ZZ1E1LWYzRzNJX2ZWaG9Kb2RFOGpmcWhseGxBVWZvZllTS3haQWRZRVZUMGthS2V2MHhMdVBJMGFsUmEyNlN1NU1pZDZVRGoxd1M1VUtrZmto?oc=5",
+      "source": "New York Post",
+      "published": "2027-01-01T17:56:00+00:00",
+      "lang": "en",
+      "title_ko": "많은 사랑을 받은 캘리포니아 레스토랑 거물이 아내와 어린 두 아들을 남기고 갑자기 사망했습니다."
+     },
+     {
+      "title": "Tolls for drivers, fares for MTA and PATH riders going up in 2027",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV3hGcm1qdmVjVy1YR2dvNTZsMGF3ZXlWdk5PYnM2cHhwWUVEeFJxY1QxcjlCSjczTHNBYUNZVW9HOU54S1VzQVo0am9qdGxVUFp5TS1pLUtBTlhWM3NzMHBZWUk3SEdERldMRnNpRmJ6MkFCNDhCYVduS1AwbEs0RVJHQkh1T3BrVE1HcTNxNnJ5VjJXWWc?oc=5",
+      "source": "Gothamist",
+      "published": "2027-01-01T17:49:00+00:00",
+      "lang": "en",
+      "title_ko": "2027년에 운전자 통행료, MTA 및 PATH 탑승자 요금이 인상됩니다."
      }
     ],
     "keywords": [
@@ -6137,24 +6135,24 @@
       "ko": "연준"
      },
      {
-      "word": "china",
-      "count": 6,
-      "ko": "중국"
-     },
-     {
-      "word": "hikes",
-      "count": 6,
-      "ko": null
-     },
-     {
       "word": "trump",
       "count": 6,
       "ko": "트럼프"
      },
      {
-      "word": "anthropic",
+      "word": "data",
       "count": 5,
-      "ko": "앤트로픽"
+      "ko": "데이터/지표"
+     },
+     {
+      "word": "earnings",
+      "count": 5,
+      "ko": "실적"
+     },
+     {
+      "word": "inflation",
+      "count": 5,
+      "ko": "인플레이션"
      },
      {
       "word": "rate",
@@ -6162,29 +6160,24 @@
       "ko": "금리"
      },
      {
-      "word": "broader",
+      "word": "anthropic",
+      "count": 4,
+      "ko": "앤트로픽"
+     },
+     {
+      "word": "china",
+      "count": 4,
+      "ko": "중국"
+     },
+     {
+      "word": "hikes",
       "count": 4,
       "ko": null
      },
      {
-      "word": "inflation",
+      "word": "s&p",
       "count": 4,
-      "ko": "인플레이션"
-     },
-     {
-      "word": "million",
-      "count": 4,
-      "ko": "백만달러"
-     },
-     {
-      "word": "oil",
-      "count": 4,
-      "ko": "유가"
-     },
-     {
-      "word": "rates",
-      "count": 4,
-      "ko": "금리"
+      "ko": "S&P"
      },
      {
       "word": "spacex",
@@ -6192,28 +6185,33 @@
       "ko": "스페이스X"
      },
      {
-      "word": "bets",
+      "word": "york",
+      "count": 4,
+      "ko": null
+     },
+     {
+      "word": "ai-driven",
       "count": 3,
       "ko": null
      },
      {
-      "word": "dividend",
+      "word": "americans",
       "count": 3,
-      "ko": "배당"
+      "ko": null
      },
      {
-      "word": "end",
+      "word": "california",
       "count": 3,
       "ko": null
      }
     ],
-    "keyword_base_count": 118
+    "keyword_base_count": 120
    }
   },
   "calendar": {
    "status": "ok",
-   "attempted_at": "2027-01-01T11:37:35+00:00",
-   "last_success_at": "2027-01-01T11:37:35+00:00",
+   "attempted_at": "2027-01-01T20:41:38+00:00",
+   "last_success_at": "2027-01-01T20:41:38+00:00",
    "error": null,
    "data": {
     "today_et": "2027-01-01",
@@ -6324,9 +6322,7 @@
       "title": "휴장 · 성금요일(Good Friday)"
      }
     ],
-    "warnings": [
-     "실적일 조회 실패: AAPL, MSFT, NVDA, AMZN, GOOGL, META, TSLA"
-    ],
+    "warnings": [],
     "sessions": [
      {
       "date": "2026-12-31",

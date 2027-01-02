@@ -1,10 +1,10 @@
 {
- "generated_at": "2027-01-02T06:57:30+00:00",
+ "generated_at": "2027-01-02T10:41:13+00:00",
  "sections": {
   "fx": {
    "status": "ok",
-   "attempted_at": "2027-01-02T06:57:30+00:00",
-   "last_success_at": "2027-01-02T06:57:30+00:00",
+   "attempted_at": "2027-01-02T10:41:13+00:00",
+   "last_success_at": "2027-01-02T10:41:13+00:00",
    "error": null,
    "data": {
     "as_of": "2027-01-02",
@@ -21,8 +21,8 @@
   },
   "nasdaq": {
    "status": "ok",
-   "attempted_at": "2027-01-02T06:57:30+00:00",
-   "last_success_at": "2027-01-02T06:57:30+00:00",
+   "attempted_at": "2027-01-02T10:41:13+00:00",
+   "last_success_at": "2027-01-02T10:41:13+00:00",
    "error": null,
    "data": {
     "name": "나스닥 종합",
@@ -1741,13 +1741,13 @@
      "summary": "원화로 투자했다면 나스닥 지수는 -0.73%예요 (달러 기준 -0.96% + 환율 +0.23% 효과)."
     },
     "live": false,
-    "fetched_at": "2027-01-02T06:57:42+00:00"
+    "fetched_at": "2027-01-02T10:41:28+00:00"
    }
   },
   "sp500": {
    "status": "ok",
-   "attempted_at": "2027-01-02T06:57:30+00:00",
-   "last_success_at": "2027-01-02T06:57:30+00:00",
+   "attempted_at": "2027-01-02T10:41:13+00:00",
+   "last_success_at": "2027-01-02T10:41:13+00:00",
    "error": null,
    "data": {
     "name": "S&P 500",
@@ -3299,13 +3299,13 @@
      "summary": "원화로 투자했다면 S&P 500 지수는 -0.67%예요 (달러 기준 -0.90% + 환율 +0.23% 효과)."
     },
     "live": false,
-    "fetched_at": "2027-01-02T06:57:42+00:00"
+    "fetched_at": "2027-01-02T10:41:28+00:00"
    }
   },
   "gold": {
    "status": "ok",
-   "attempted_at": "2027-01-02T06:57:30+00:00",
-   "last_success_at": "2027-01-02T06:57:30+00:00",
+   "attempted_at": "2027-01-02T10:41:13+00:00",
+   "last_success_at": "2027-01-02T10:41:13+00:00",
    "error": null,
    "data": {
     "name": "국제 금값",
@@ -4744,13 +4744,13 @@
      "summary": "원화로 투자했다면 금 값은 +2.02%예요 (달러 기준 +1.79% + 환율 +0.23% 효과)."
     },
     "live": false,
-    "fetched_at": "2027-01-02T06:57:42+00:00"
+    "fetched_at": "2027-01-02T10:41:28+00:00"
    }
   },
   "fear_greed": {
    "status": "ok",
-   "attempted_at": "2027-01-02T06:57:30+00:00",
-   "last_success_at": "2027-01-02T06:57:30+00:00",
+   "attempted_at": "2027-01-02T10:41:13+00:00",
+   "last_success_at": "2027-01-02T10:41:13+00:00",
    "error": null,
    "data": {
     "score": 40.69,
@@ -5153,8 +5153,8 @@
   },
   "vix": {
    "status": "ok",
-   "attempted_at": "2027-01-02T06:57:30+00:00",
-   "last_success_at": "2027-01-02T06:57:30+00:00",
+   "attempted_at": "2027-01-02T10:41:13+00:00",
+   "last_success_at": "2027-01-02T10:41:13+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-31",
@@ -5437,13 +5437,13 @@
      ]
     ],
     "live": false,
-    "fetched_at": "2027-01-02T06:57:42+00:00"
+    "fetched_at": "2027-01-02T10:41:28+00:00"
    }
   },
   "movers": {
    "status": "ok",
-   "attempted_at": "2027-01-02T06:57:30+00:00",
-   "last_success_at": "2027-01-02T06:57:30+00:00",
+   "attempted_at": "2027-01-02T10:41:13+00:00",
+   "last_success_at": "2027-01-02T10:41:13+00:00",
    "error": null,
    "data": {
     "universe": "나스닥-100",
@@ -5553,20 +5553,20 @@
       },
       "news": [
        {
-        "title": "Elon Musk Says Starship Will Enable ‘Radical Breakthroughs’ in Space Exploration, Calls Rivals’ Goals ‘Simply Too Low’",
-        "link": "https://finance.yahoo.com/technology/articles/elon-musk-says-starship-enable-033006813.html?.tsrc=rss",
+        "title": "Anthropic vs. SpaceX: Which 2026 IPO Is the Best Pick for 2027?",
+        "link": "https://www.fool.com/investing/2027/01/02/anthropic-vs-spacex-which-2026-ipo-is-the-best-pick-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2027-01-02T03:30:06+00:00",
+        "published": "2027-01-02T09:05:02+00:00",
         "lang": "en",
-        "title_ko": "Elon Musk는 Starship이 우주 탐사에서 '급격한 돌파구'를 가능하게 할 것이며 라이벌의 목표는 '단순히 너무 낮음'이라고 말합니다."
+        "title_ko": "Anthropic 대 SpaceX: 2027년에 가장 좋은 2026년 IPO는 무엇입니까?"
        },
        {
-        "title": "SpaceX Is ‘All In’ on Orbital AI Data Centers, but Former Executive Questions Elon Musk’s Vision: ‘It’s Hard to Make Them Cost-Competitive’",
-        "link": "https://finance.yahoo.com/technology/ai/articles/spacex-orbital-ai-data-centers-023004615.html?.tsrc=rss",
+        "title": "Elon Musk's Grok 5 Could Trigger AI Compute Boom, Gavin Baker Says — 'Scaling Laws' Are Back",
+        "link": "https://stocktwits.com/news-articles/markets/equity/elon-musk-grok-5-trigger-ai-compute-boom-gavin-baker/cAuXrQRRaWX?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2027-01-02T02:30:04+00:00",
+        "published": "2027-01-02T07:09:32+00:00",
         "lang": "en",
-        "title_ko": "SpaceX는 궤도 AI 데이터 센터에 '올인'되어 있지만 전 임원 질문 Elon Musk의 비전: '비용 경쟁력을 갖추기가 어렵습니다'"
+        "title_ko": "Elon Musk의 Grok 5는 AI 컴퓨팅 붐을 촉발할 수 있다고 Gavin Baker는 말합니다 — '확장 법칙'이 돌아왔습니다"
        }
       ]
      },
@@ -5771,20 +5771,20 @@
       },
       "news": [
        {
-        "title": "3 Top Consumer Stocks to Buy in January and Hold for 10 Years",
-        "link": "https://www.fool.com/investing/2027/01/02/3-top-consumer-stocks-to-buy-in-january-and-hold-for-10-years/?.tsrc=rss",
+        "title": "2 Reasons to Buy Nvidia Stock in the New Year and 1 Reason to Sell",
+        "link": "https://www.fool.com/investing/2027/01/02/2-reasons-to-buy-nvidia-stock-in-the-new-year-and-1-reason-to-sell/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2027-01-02T06:35:02+00:00",
+        "published": "2027-01-02T10:25:02+00:00",
         "lang": "en",
-        "title_ko": "1월에 매수하고 10년 동안 보유할 상위 3개 소비재 주식"
+        "title_ko": "새해에 엔비디아 주식을 매수해야 할 2가지 이유와 매도해야 할 1가지 이유"
        },
        {
-        "title": "Prediction: Jensen Huang Will Be Out as Nvidia's CEO Again By the End of 2027",
-        "link": "https://www.fool.com/investing/2027/01/02/prediction-jensen-huang-will-be-out-as-nvidia-s-ceo-again-by-the-end-of-2027/?.tsrc=rss",
+        "title": "Nvidia Stock Investors Just Got Great News From Wall Street (Hint: Analysts Expect the Stock to Soar)",
+        "link": "https://www.fool.com/investing/2027/01/02/nvidia-stock-investors-got-great-news-wall-street/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2027-01-02T05:20:02+00:00",
+        "published": "2027-01-02T10:08:01+00:00",
         "lang": "en",
-        "title_ko": "예측: Jensen Huang이 2027년 말까지 다시 Nvidia의 CEO로 사임할 것입니다."
+        "title_ko": "Nvidia 주식 투자자들은 월스트리트로부터 좋은 소식을 받았습니다(힌트: 분석가들은 주식이 급등할 것으로 예상합니다)"
        }
       ]
      },
@@ -5798,20 +5798,20 @@
       "reason": null,
       "news": [
        {
+        "title": "Sandisk's Nearly $94 Billion in Contracted Revenue Could Signal a New Era for Memory Stocks",
+        "link": "https://www.fool.com/investing/2027/01/02/sandisk-s-nearly-usd94-billion-in-contracted-revenue-could-signal-a-new-era-for-memory-stocks/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2027-01-02T08:00:01+00:00",
+        "lang": "en",
+        "title_ko": "Sandisk의 계약 수익 약 940억 달러는 메모리 주식의 새로운 시대를 알리는 신호일 수 있습니다."
+       },
+       {
         "title": "Sandisk or Micron: Here's the Stock I Think Is Better Protected If Memory Prices Fall",
         "link": "https://www.fool.com/investing/2027/01/01/sandisk-or-micron-here-s-the-stock-i-think-is-better-protected-if-memory-prices-fall/?.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2027-01-01T14:51:01+00:00",
         "lang": "en",
         "title_ko": "Sandisk 또는 Micron: 메모리 가격이 하락할 경우 더 잘 보호될 수 있다고 생각하는 주식은 다음과 같습니다."
-       },
-       {
-        "title": "One Stock Surged 464% on AI Memory While CoreWeave Bled 28%—Retail Bought the Wrong Side of the Data Center",
-        "link": "https://247wallst.com/investing/2027/01/01/one-stock-surged-464-on-ai-memory-while-coreweave-bled-28-retail-bought-the-wrong-side-of-the-data-center/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2027-01-01T13:59:52+00:00",
-        "lang": "en",
-        "title_ko": "한 주식은 AI 메모리에서 464% 급등한 반면 CoreWeave는 28% 하락했습니다. 소매업체는 데이터 센터의 엉뚱한 측면을 인수했습니다."
        }
       ]
      },
@@ -5864,20 +5864,20 @@
       },
       "news": [
        {
-        "title": "Elon Musk Says Starship Will Enable ‘Radical Breakthroughs’ in Space Exploration, Calls Rivals’ Goals ‘Simply Too Low’",
-        "link": "https://finance.yahoo.com/technology/articles/elon-musk-says-starship-enable-033006813.html?.tsrc=rss",
+        "title": "Anthropic vs. SpaceX: Which 2026 IPO Is the Best Pick for 2027?",
+        "link": "https://www.fool.com/investing/2027/01/02/anthropic-vs-spacex-which-2026-ipo-is-the-best-pick-for-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2027-01-02T03:30:06+00:00",
+        "published": "2027-01-02T09:05:02+00:00",
         "lang": "en",
-        "title_ko": "Elon Musk는 Starship이 우주 탐사에서 '급격한 돌파구'를 가능하게 할 것이며 라이벌의 목표는 '단순히 너무 낮음'이라고 말합니다."
+        "title_ko": "Anthropic 대 SpaceX: 2027년에 가장 좋은 2026년 IPO는 무엇입니까?"
        },
        {
-        "title": "SpaceX Is ‘All In’ on Orbital AI Data Centers, but Former Executive Questions Elon Musk’s Vision: ‘It’s Hard to Make Them Cost-Competitive’",
-        "link": "https://finance.yahoo.com/technology/ai/articles/spacex-orbital-ai-data-centers-023004615.html?.tsrc=rss",
+        "title": "Elon Musk's Grok 5 Could Trigger AI Compute Boom, Gavin Baker Says — 'Scaling Laws' Are Back",
+        "link": "https://stocktwits.com/news-articles/markets/equity/elon-musk-grok-5-trigger-ai-compute-boom-gavin-baker/cAuXrQRRaWX?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2027-01-02T02:30:04+00:00",
+        "published": "2027-01-02T07:09:32+00:00",
         "lang": "en",
-        "title_ko": "SpaceX는 궤도 AI 데이터 센터에 '올인'되어 있지만 전 임원 질문 Elon Musk의 비전: '비용 경쟁력을 갖추기가 어렵습니다'"
+        "title_ko": "Elon Musk의 Grok 5는 AI 컴퓨팅 붐을 촉발할 수 있다고 Gavin Baker는 말합니다 — '확장 법칙'이 돌아왔습니다"
        }
       ]
      },
@@ -5916,13 +5916,13 @@
      }
     ],
     "live": false,
-    "fetched_at": "2027-01-02T06:57:42+00:00"
+    "fetched_at": "2027-01-02T10:41:28+00:00"
    }
   },
   "sectors": {
    "status": "ok",
-   "attempted_at": "2027-01-02T06:57:30+00:00",
-   "last_success_at": "2027-01-02T06:57:30+00:00",
+   "attempted_at": "2027-01-02T10:41:13+00:00",
+   "last_success_at": "2027-01-02T10:41:13+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-31",
@@ -6037,16 +6037,76 @@
      }
     ],
     "live": false,
-    "fetched_at": "2027-01-02T06:57:42+00:00"
+    "fetched_at": "2027-01-02T10:41:28+00:00"
    }
   },
   "news": {
    "status": "ok",
-   "attempted_at": "2027-01-02T06:57:30+00:00",
-   "last_success_at": "2027-01-02T06:57:30+00:00",
+   "attempted_at": "2027-01-02T10:41:13+00:00",
+   "last_success_at": "2027-01-02T10:41:13+00:00",
    "error": null,
    "data": {
     "items": [
+     {
+      "title": "The Hottest Sector in the Market Isn’t AI. It’s Up 40% vs. 13%",
+      "link": "https://www.fool.com/investing/2027/01/02/the-hottest-sector-in-the-market-isn-t-ai-it-s-up-40-vs-13/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2027-01-02T10:31:02+00:00",
+      "lang": "en",
+      "title_ko": "시장에서 가장 핫한 분야는 AI가 아니다. 40% 대 13% 상승"
+     },
+     {
+      "title": "Warren Buffett Said Buy This Vanguard Index Fund -- It Could Turn $500 Per Month Into $961,000",
+      "link": "https://www.fool.com/investing/2027/01/02/warren-buffett-said-buy-vanguard-index-fund-turn-500-to-961100/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2027-01-02T10:13:02+00:00",
+      "lang": "en",
+      "title_ko": "워렌 버핏은 이 뱅가드 인덱스 펀드를 사면 월 500달러를 961,000달러로 바꿀 수 있다고 말했습니다."
+     },
+     {
+      "title": "월드애셋, 월드코인 담보 대출·장외매각으로 2550만달러 조달",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLVDhZMUF3UWJrSGhOSE1LSjE1X1BLd1I2b1BLVTg5enppVDl3LWJSYzJqOXlkbHN1TmpEdFNBWnJlS0hfekZMQXNVZDJSZDEx?oc=5",
+      "source": "블루밍비트",
+      "published": "2027-01-02T09:29:48+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "A New Inflation Report Portends Disaster for President Donald Trump's Economy and the AI-Driven Bull Market in 2027",
+      "link": "https://www.fool.com/investing/2027/01/02/new-inflation-report-portends-disaster-for-donald-trump-economy-and-ai-driven-bull-market-in-2027/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2027-01-02T09:26:01+00:00",
+      "lang": "en",
+      "title_ko": "새로운 인플레이션 보고서는 도널드 트럼프 대통령의 경제와 2027년 AI 기반 강세장에 대한 재앙을 예고합니다."
+     },
+     {
+      "title": "사토시 비트코인 채굴서 엔비디아 GPU 사용 흔적 발견",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjUlBjZjJFV2o5NXdYUnh4bUNqZXNOcE9fTW41bjV5QUp2eUs0Znd5R1VkcHFIV3BlVHhKWnBwenFXUm5YU2JhUDBXcVRNdF84?oc=5",
+      "source": "블루밍비트",
+      "published": "2027-01-02T08:09:00+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "The 3 Best ETFs to Buy for 2027 in Case the Sell-Off Comes Back",
+      "link": "https://www.fool.com/investing/2027/01/02/the-3-best-etfs-to-buy-for-2027-in-case-the-sell-off-comes-back/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2027-01-02T07:03:02+00:00",
+      "lang": "en",
+      "title_ko": "매도세가 다시 나타날 경우를 대비해 2027년에 매수해야 할 3가지 최고의 ETF"
+     },
+     {
+      "title": "아서 헤이즈, 美·이란 전쟁에 백기…\"포트폴리오 전량 매도\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zNHEyUjFielJ4aUVmd3pSMmpCdzVSd1lHY0tYejhWLUFBT1dLT01Ta3FnRmtZWDJ5TE95QVhuTFRFY3QtcjloWDJJdEpGLTMx?oc=5",
+      "source": "블루밍비트",
+      "published": "2027-01-02T06:56:11+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "이란 대통령 \"美·이스라엘에 강력 보복할 것…후회하게 만들겠다\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE14ZWpqaEl6LTQ2S254eloxbDBPS1M0Q1hqWURUTTlxd2tDc21nMXBtbjE3NHZ3VmFEelNLNzRoYVdDdWh0bjhCbEVkMWJDTlQt?oc=5",
+      "source": "블루밍비트",
+      "published": "2027-01-02T06:44:59+00:00",
+      "lang": "ko"
+     },
      {
       "title": "엔비디아 65% 하락 시나리오…증시는 1월 4일 재개",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYY0JPc1ZDZWlHME56eDhHMF9GX0VvSmZzakpOQTdfNGdZM3lvelIybGZMVFRncmUzSnJDUnF5S251aUdZUVdTZlhubw?oc=5",
@@ -6060,72 +6120,23 @@
       "source": "네이버페이 머니스토리",
       "published": "2027-01-02T05:56:53+00:00",
       "lang": "ko"
-     },
-     {
-      "title": "JetBlue flight makes emergency landing at Fort Lauderdale airport sliding partially off runway",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS1l0NTNGLS0zODdIdkpCamZoajZTZUhYRmRKa25FY05GNmJlLUNpQU04ZzF1enp5R3ZhN0ZjZ2V3UTNCS1pzZkJFTHRENXY0VThHYW1ZekF3czZFeWRJLVU3TXhIa0VZSXFSUWEzMXFHd3NfMjQtSTUzZXFQVTRSNlBEYzZDRVhOZmRhSTdJOWliX3RYQ0VONElFbWRoMEpRc0FTblBR?oc=5",
-      "source": "CBS News",
-      "published": "2027-01-02T05:03:39+00:00",
-      "lang": "en",
-      "title_ko": "JetBlue 여객기, 포트로더데일 공항에 비상착륙, 활주로 일부 미끄러져 미끄러져"
-     },
-     {
-      "title": "Will the Fed Burst the AI Bubble? Tom Lee Bets on a Different Ending",
-      "link": "https://beincrypto.com/tom-lee-fed-ai-boom-bitcoin/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2027-01-02T04:32:42+00:00",
-      "lang": "en",
-      "title_ko": "연준은 AI 거품을 터뜨릴 것인가? Tom Lee는 다른 결말에 베팅합니다"
-     },
-     {
-      "title": "미국 반도체 수출통제법 발효 앞두고…뉴욕증시 반도체주 일제히 하락",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNS3dnT01Ec2FIdldNT1FGc2w0QWRmRWRMVGJ4Wi1WUnNBbjRsc2FaWWg0aFoyVWVpc3dMVHhGellUT21vNW1CemJ6MUpCNHVSTTBrNHZGeUJMNmJwRkVSVHE5VGxySmFVcDNrLWJkZw?oc=5",
-      "source": "전남일보|진일보",
-      "published": "2027-01-02T03:52:57+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "이란 공습설·구리 관세까지…빛바랜 4년 연속 랠리[뉴욕마감]",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6ZnRyMkhaNkVfRm9Wd3l5ektHa2tZSFNNY3V4SmZ1Zkl5WmF3TGtDODlrRHd0NDJzdjN1RWVocnFGVjVTR1hiSzRubHhDbUZ0Z1lXNjlvUnB6VURqZVhnYkdDeFhiczgy0gFuQVVfeXFMUDJOTEtxZEk4dTZOWG4zYWx0MjFvNW04Zjd6OXg1NWtiOW5qaHEyMDVUeVdhb2pTdGxUUHlHbDlTZ3NfYkt1OUUxR2haeDVILUcyVUJuLWQwRkV0WEcxVHBWNHhDcllIZVd0WVJXYlE?oc=5",
-      "source": "머니투데이",
-      "published": "2027-01-02T03:24:04+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "배당락·공습에도 견조한 증시, 1월 수급 반전 기대",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmcGNzUlNZQkZZV2YzOWZZNjZwNkljdlVjZ25iVE9BejdIZTRfRUtnWHlhdUZLaWw0bXpIR1Vabk1lM1JCMFQtTE5qVnNIZWN4WW94VUJPN1RMQQ?oc=5",
-      "source": "네이버페이 머니스토리",
-      "published": "2027-01-02T03:21:07+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "트럼프, 이란 재공습…지금 알아야 할 것만 정리했습니다｜Global Money Club",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1obDNSYnVOOFdUWnZ1eTYzRU81OXhDTjJlaVBSbGVPRFdrM0ZmS0pwUGRDMjF3V3poeXN3WDU2b1JNWHU5TXZRTEh1TW1nUTNQMGZ5Qk1iVkRlTjg?oc=5",
-      "source": "중앙일보",
-      "published": "2027-01-02T03:00:00+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "트럼프 \"하메네이·혁명수비대 총사령관 사망 가능성 50~70%\"",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50SG5GTU1Lbm1ucUJkSnc5eWNmMVljWVRXeWM2SFQ5amxvVWFCXzBWRDRjVkRoRXVYaXluUTB1WmhESjQ0QXZCTlRyWWlpbFRK?oc=5",
-      "source": "블루밍비트",
-      "published": "2027-01-02T02:52:40+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "Bitcoin price news: BTC falls 4% on fresh wave of attacks against Iran",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS00yZnY2d1g2WE5UTVdsTWlhV3d2R0hyTnhnS0ZIbTZGLW5TODMxa2hTX1RJZzM2V0FFZWg0T1FXQ2tkV1ExVjR5QS1CZXliUG02U1JzbERNUjNzZEQ2WmFGWnFmTlRJMUJobnU0MjZ4VDhrdXh2b1NPT29rU3gzc1ZMNmFJSmFKdERXZ2h1S0tSTVhHcE5KTmt1RTh3b2tnN1lVUDdKM3FvRDdmM2c?oc=5",
-      "source": "CoinDesk",
-      "published": "2027-01-02T02:45:00+00:00",
-      "lang": "en",
-      "title_ko": "비트코인 가격 뉴스: 이란에 대한 새로운 공격으로 BTC가 4% 하락"
      }
     ],
     "keywords": [
      {
       "word": "fed",
-      "count": 9,
+      "count": 10,
       "ko": "연준"
+     },
+     {
+      "word": "hikes",
+      "count": 6,
+      "ko": null
+     },
+     {
+      "word": "inflation",
+      "count": 6,
+      "ko": "인플레이션"
      },
      {
       "word": "trump",
@@ -6133,24 +6144,9 @@
       "ko": "트럼프"
      },
      {
-      "word": "hikes",
-      "count": 5,
-      "ko": null
-     },
-     {
-      "word": "inflation",
-      "count": 5,
-      "ko": "인플레이션"
-     },
-     {
       "word": "rate",
       "count": 5,
       "ko": "금리"
-     },
-     {
-      "word": "s&p",
-      "count": 5,
-      "ko": "S&P"
      },
      {
       "word": "anthropic",
@@ -6158,17 +6154,22 @@
       "ko": "앤트로픽"
      },
      {
-      "word": "data",
+      "word": "buy",
       "count": 4,
-      "ko": "데이터/지표"
+      "ko": "매수"
      },
      {
-      "word": "growth",
+      "word": "iran",
       "count": 4,
-      "ko": "성장"
+      "ko": null
      },
      {
-      "word": "law",
+      "word": "president",
+      "count": 4,
+      "ko": null
+     },
+     {
+      "word": "price",
       "count": 4,
       "ko": null
      },
@@ -6178,14 +6179,9 @@
       "ko": "금리"
      },
      {
-      "word": "street",
-      "count": 4,
-      "ko": "월가"
-     },
-     {
-      "word": "wall",
-      "count": 4,
-      "ko": "월가"
+      "word": "ai-driven",
+      "count": 3,
+      "ko": null
      },
      {
       "word": "americans",
@@ -6196,6 +6192,11 @@
       "word": "baby",
       "count": 3,
       "ko": null
+     },
+     {
+      "word": "bets",
+      "count": 3,
+      "ko": null
      }
     ],
     "keyword_base_count": 120
@@ -6203,8 +6204,8 @@
   },
   "calendar": {
    "status": "ok",
-   "attempted_at": "2027-01-02T06:57:30+00:00",
-   "last_success_at": "2027-01-02T06:57:30+00:00",
+   "attempted_at": "2027-01-02T10:41:13+00:00",
+   "last_success_at": "2027-01-02T10:41:13+00:00",
    "error": null,
    "data": {
     "today_et": "2027-01-02",

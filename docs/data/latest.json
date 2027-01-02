@@ -1,28 +1,28 @@
 {
- "generated_at": "2027-01-01T20:41:38+00:00",
+ "generated_at": "2027-01-02T02:50:21+00:00",
  "sections": {
   "fx": {
    "status": "ok",
-   "attempted_at": "2027-01-01T20:41:38+00:00",
-   "last_success_at": "2027-01-01T20:41:38+00:00",
+   "attempted_at": "2027-01-02T02:50:21+00:00",
+   "last_success_at": "2027-01-02T02:50:21+00:00",
    "error": null,
    "data": {
-    "as_of": "2027-01-01",
-    "rate": 1326.8,
-    "prev_rate": 1333.61,
-    "prev_date": "2026-12-31",
-    "change_pct": -0.51,
+    "as_of": "2026-12-31",
+    "rate": 1333.61,
+    "prev_rate": 1330.55,
+    "prev_date": "2026-12-30",
+    "change_pct": 0.23,
     "summary": [
-     "환율이 7원 내렸어요 (1달러 = 1,327원).",
-     "달러가 싸지면, 미국 주식을 원화로 따진 가치는 줄어들어요."
+     "환율이 3원 올랐어요 (1달러 = 1,334원).",
+     "달러가 비싸지면, 미국 주식을 원화로 따진 가치는 늘어나요."
     ],
     "source": "Yahoo Finance"
    }
   },
   "nasdaq": {
    "status": "ok",
-   "attempted_at": "2027-01-01T20:41:38+00:00",
-   "last_success_at": "2027-01-01T20:41:38+00:00",
+   "attempted_at": "2027-01-02T02:50:21+00:00",
+   "last_success_at": "2027-01-02T02:50:21+00:00",
    "error": null,
    "data": {
     "name": "나스닥 종합",
@@ -1741,13 +1741,13 @@
      "summary": "원화로 투자했다면 나스닥 지수는 -0.73%예요 (달러 기준 -0.96% + 환율 +0.23% 효과)."
     },
     "live": false,
-    "fetched_at": "2027-01-01T20:41:53+00:00"
+    "fetched_at": "2027-01-02T02:50:39+00:00"
    }
   },
   "sp500": {
    "status": "ok",
-   "attempted_at": "2027-01-01T20:41:38+00:00",
-   "last_success_at": "2027-01-01T20:41:38+00:00",
+   "attempted_at": "2027-01-02T02:50:21+00:00",
+   "last_success_at": "2027-01-02T02:50:21+00:00",
    "error": null,
    "data": {
     "name": "S&P 500",
@@ -3263,7 +3263,7 @@
       }
      ],
      "long_min_pct": 30.0,
-     "data_since": "1928-01-26"
+     "data_since": "1928-01-27"
     },
     "zone": {
      "label": "약한 하락",
@@ -3299,13 +3299,13 @@
      "summary": "원화로 투자했다면 S&P 500 지수는 -0.67%예요 (달러 기준 -0.90% + 환율 +0.23% 효과)."
     },
     "live": false,
-    "fetched_at": "2027-01-01T20:41:53+00:00"
+    "fetched_at": "2027-01-02T02:50:39+00:00"
    }
   },
   "gold": {
    "status": "ok",
-   "attempted_at": "2027-01-01T20:41:38+00:00",
-   "last_success_at": "2027-01-01T20:41:38+00:00",
+   "attempted_at": "2027-01-02T02:50:21+00:00",
+   "last_success_at": "2027-01-02T02:50:21+00:00",
    "error": null,
    "data": {
     "name": "국제 금값",
@@ -4744,13 +4744,13 @@
      "summary": "원화로 투자했다면 금 값은 +2.02%예요 (달러 기준 +1.79% + 환율 +0.23% 효과)."
     },
     "live": false,
-    "fetched_at": "2027-01-01T20:41:53+00:00"
+    "fetched_at": "2027-01-02T02:50:39+00:00"
    }
   },
   "fear_greed": {
    "status": "ok",
-   "attempted_at": "2027-01-01T20:41:38+00:00",
-   "last_success_at": "2027-01-01T20:41:38+00:00",
+   "attempted_at": "2027-01-02T02:50:21+00:00",
+   "last_success_at": "2027-01-02T02:50:21+00:00",
    "error": null,
    "data": {
     "score": 40.69,
@@ -5153,8 +5153,8 @@
   },
   "vix": {
    "status": "ok",
-   "attempted_at": "2027-01-01T20:41:38+00:00",
-   "last_success_at": "2027-01-01T20:41:38+00:00",
+   "attempted_at": "2027-01-02T02:50:21+00:00",
+   "last_success_at": "2027-01-02T02:50:21+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-31",
@@ -5437,13 +5437,13 @@
      ]
     ],
     "live": false,
-    "fetched_at": "2027-01-01T20:41:53+00:00"
+    "fetched_at": "2027-01-02T02:50:39+00:00"
    }
   },
   "movers": {
    "status": "ok",
-   "attempted_at": "2027-01-01T20:41:38+00:00",
-   "last_success_at": "2027-01-01T20:41:38+00:00",
+   "attempted_at": "2027-01-02T02:50:21+00:00",
+   "last_success_at": "2027-01-02T02:50:21+00:00",
    "error": null,
    "data": {
     "universe": "나스닥-100",
@@ -5553,20 +5553,20 @@
       },
       "news": [
        {
+        "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+        "link": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2027-01-01T22:37:00+00:00",
+        "lang": "en",
+        "title_ko": "Hochul은 OpenAI, Google 및 Musk의 SpaceX에 AI 재해를 보고할 수 있는 72시간을 제공하지만 대부분의 법에 따라 피해가 먼저 발생하도록 요구합니다."
+       },
+       {
         "title": "SpaceX Celebrates “Five Starship Flights” in 2026. UBS’s $230 Target Needs 1,500 a Year by 2031",
         "link": "https://www.tikr.com/blog/spacex-celebrates-five-starship-flights-in-2026-ubss-230-target-needs-1500-a-year-by-2031?ref=yahoofinance&tlnk=yf-270101-jhqc6h3j&.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2027-01-01T20:16:32+00:00",
         "lang": "en",
         "title_ko": "SpaceX는 2026년에 \"5개의 우주선 비행\"을 기념합니다. UBS의 230달러 목표는 2031년까지 연간 1,500개가 필요합니다."
-       },
-       {
-        "title": "Is SpaceX Stock a Buy Below $160?",
-        "link": "https://www.fool.com/investing/2027/01/01/is-spacex-stock-a-buy-below-160/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2027-01-01T18:20:02+00:00",
-        "lang": "en",
-        "title_ko": "SpaceX 주식은 160달러 이하에서 매수할 수 있나요?"
        }
       ]
      },
@@ -5607,10 +5607,10 @@
       "change_pct": -4.18,
       "volume": 26251600,
       "reason": {
-       "title": "코어위브, 수요일 주가 4% 이상 하락한 이유는?",
-       "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOc25YTi1qV3BOQmJvWkN1M243a29uVTNYZHRJblRENnhKdUdGcnFhTHNDam82bFdaeDYyWUJkbUl2aDdpSHZwc2JOZHNFVDQzcGcybk56OGlpaHZ5bV9zQTBiRC1GTDNyckZBbVZ0bGhwVjRvblNmY1hYektMV1kwTmZvdTBLenV6UHpMUE1lendoWUM1c1JoSEJXTHZIREpnenh1dkhQLWk2azd5TGlZWGdqakdjTGsyZlo5TEx6MDNzbnZWdFJreGVjOEFuM3hTcG8xTFRVRlJkR2E0VFFsWF9pdnJYR1VvdEpxelVoQnFDODZ6SXVidGpkS1ZXUHdJVjl3ZExndWU2X292VkloaEZ3Q2VicGRZc3Z0QzNKOWxwLXhQQ0pqWHpR?oc=5",
-       "source": "Benzinga",
-       "published": "2026-12-31T01:35:46+00:00",
+       "title": "[美특징주]코어위브, 하락…개별 악재 없지만 부채 우려 지속",
+       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRnNCWnVmVWI5VkhJUlpGZF9aeVJjcnc5a2VhNXNtZmZfSXA1eTh6Mmt5ckhjaUtqYjRfcE0wXzkwVng3YzdfOGRoSnVMM0xOVDFvWEF5cHVOcUlKM0NiOFBnTElDb0Nocy00Y2hIUGlxeXBydVZOSzhnZEV5NGpGYw?oc=5",
+       "source": "이데일리",
+       "published": "2026-12-31T16:37:46+00:00",
        "lang": "ko"
       },
       "news": [
@@ -5682,20 +5682,20 @@
       },
       "news": [
        {
+        "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+        "link": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2027-01-02T01:41:01+00:00",
+        "lang": "en",
+        "title_ko": "Microsoft, Costco 및 Micron은 주식 분할 없이 수십 년을 보냈습니다. 여기 내가 먼저 생각하는 것이 있습니다."
+       },
+       {
         "title": "Micron’s $250 Billion US Build “Will Create 90,000 Plus Jobs,” Says Its CEO. Washington Has Reason to Protect Its Margins",
         "link": "https://www.tikr.com/blog/microns-250-billion-us-build-will-create-90000-plus-jobs-says-its-ceo-washington-has-reason-to-protect-its-margins?ref=yahoofinance&tlnk=yf-270101-7r5wp9g2&.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2027-01-01T18:50:20+00:00",
         "lang": "en",
         "title_ko": "Micron의 2,500억 달러 규모 미국 건설로 \"90,000개 이상의 일자리를 창출할 것\"이라고 CEO가 밝혔습니다. 워싱턴에는 마진을 보호해야 할 이유가 있습니다"
-       },
-       {
-        "title": "The Best Growth Stocks to Buy in 2027 With $1,000",
-        "link": "https://www.fool.com/investing/2027/01/01/the-best-growth-stocks-to-buy-in-2027-with-usd1-000/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2027-01-01T18:50:02+00:00",
-        "lang": "en",
-        "title_ko": "2027년에 $1,000로 구매할 수 있는 최고의 성장주"
        }
       ]
      },
@@ -5771,20 +5771,20 @@
       },
       "news": [
        {
-        "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
-        "link": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/?.tsrc=rss",
+        "title": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026",
+        "link": "https://www.thestreet.com/investing/stocks/cathie-wood-dumped-nvidia-stock-1-billion-tech-bet-2026?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2027-01-01T19:15:01+00:00",
+        "published": "2027-01-02T02:17:00+00:00",
         "lang": "en",
-        "title_ko": "2026년 최악의 성과를 낸 \"매그니피센트 7\" 주식은 2027년 목록의 최고 주식이 될 수 있습니다"
+        "title_ko": "Cathie Wood는 2026년에 10억 달러 기술 투자를 위해 Nvidia 주식을 버렸습니다."
        },
        {
-        "title": "Uranium Fell From $136 a Pound to $18 After Its Last Boom. Here's What Happened to Cameco Shareholders.",
-        "link": "https://www.fool.com/investing/2027/01/01/uranium-fell-from-136-a-pound-to-18-after-its-last-boom-heres-what-happened-to-cameco-shareholders/?.tsrc=rss",
+        "title": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027",
+        "link": "https://www.fool.com/investing/2027/01/01/prediction-nvidia-will-cut-forward-guidance-within-the-first-few-months-of-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2027-01-01T19:05:01+00:00",
+        "published": "2027-01-01T22:53:02+00:00",
         "lang": "en",
-        "title_ko": "우라늄은 마지막 호황 이후 파운드당 136달러에서 18달러로 떨어졌습니다. Cameco 주주들에게 일어난 일은 다음과 같습니다."
+        "title_ko": "예측: Nvidia는 2027년 처음 몇 달 내에 향후 지침을 삭감할 예정입니다."
        }
       ]
      },
@@ -5864,20 +5864,20 @@
       },
       "news": [
        {
+        "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+        "link": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html?.tsrc=rss",
+        "source": "Yahoo Finance",
+        "published": "2027-01-01T22:37:00+00:00",
+        "lang": "en",
+        "title_ko": "Hochul은 OpenAI, Google 및 Musk의 SpaceX에 AI 재해를 보고할 수 있는 72시간을 제공하지만 대부분의 법에 따라 피해가 먼저 발생하도록 요구합니다."
+       },
+       {
         "title": "SpaceX Celebrates “Five Starship Flights” in 2026. UBS’s $230 Target Needs 1,500 a Year by 2031",
         "link": "https://www.tikr.com/blog/spacex-celebrates-five-starship-flights-in-2026-ubss-230-target-needs-1500-a-year-by-2031?ref=yahoofinance&tlnk=yf-270101-jhqc6h3j&.tsrc=rss",
         "source": "Yahoo Finance",
         "published": "2027-01-01T20:16:32+00:00",
         "lang": "en",
         "title_ko": "SpaceX는 2026년에 \"5개의 우주선 비행\"을 기념합니다. UBS의 230달러 목표는 2031년까지 연간 1,500개가 필요합니다."
-       },
-       {
-        "title": "Is SpaceX Stock a Buy Below $160?",
-        "link": "https://www.fool.com/investing/2027/01/01/is-spacex-stock-a-buy-below-160/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "published": "2027-01-01T18:20:02+00:00",
-        "lang": "en",
-        "title_ko": "SpaceX 주식은 160달러 이하에서 매수할 수 있나요?"
        }
       ]
      },
@@ -5916,13 +5916,13 @@
      }
     ],
     "live": false,
-    "fetched_at": "2027-01-01T20:41:53+00:00"
+    "fetched_at": "2027-01-02T02:50:39+00:00"
    }
   },
   "sectors": {
    "status": "ok",
-   "attempted_at": "2027-01-01T20:41:38+00:00",
-   "last_success_at": "2027-01-01T20:41:38+00:00",
+   "attempted_at": "2027-01-02T02:50:21+00:00",
+   "last_success_at": "2027-01-02T02:50:21+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-31",
@@ -6037,95 +6037,89 @@
      }
     ],
     "live": false,
-    "fetched_at": "2027-01-01T20:41:53+00:00"
+    "fetched_at": "2027-01-02T02:50:39+00:00"
    }
   },
   "news": {
    "status": "ok",
-   "attempted_at": "2027-01-01T20:41:38+00:00",
-   "last_success_at": "2027-01-01T20:41:38+00:00",
+   "attempted_at": "2027-01-02T02:50:21+00:00",
+   "last_success_at": "2027-01-02T02:50:21+00:00",
    "error": null,
    "data": {
     "items": [
      {
-      "title": "History Says This ETF Could Make You a Millionaire. Here's How.",
-      "link": "https://www.fool.com/investing/2027/01/01/history-says-this-etf-could-make-you-a-millionaire-heres-how/?.tsrc=rss",
+      "title": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026",
+      "link": "https://www.thestreet.com/investing/stocks/cathie-wood-dumped-nvidia-stock-1-billion-tech-bet-2026?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2027-01-01T20:20:02+00:00",
+      "published": "2027-01-02T02:17:00+00:00",
       "lang": "en",
-      "title_ko": "역사에 따르면 이 ETF가 당신을 백만장자로 만들 수 있다고 합니다. 방법은 다음과 같습니다."
+      "title_ko": "Cathie Wood는 2026년에 10억 달러 기술 투자를 위해 Nvidia 주식을 버렸습니다."
      },
      {
-      "title": "The S&P 500 Just Fell 4 Months in a Row to End the Year. That Hasn't Happened Since 1941",
-      "link": "https://www.fool.com/investing/2027/01/01/the-s-and-p-500-just-fell-4-months-in-a-row-to-end-the-year-that-hasn-t-happened-since-1941/?.tsrc=rss",
+      "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcWR0VnJNWG1kUmpNaWhKT0l5QUFCSTR5UFl4OWtzRFBsUWRxQVlSd0tpVHVwWGs4MWs0VGhvYno5NTlUOTN3UHprMThwakZMc1Itd3FMeUY5bm9lSFVUQXRDdnQ1bVV2Y00wQk5vNWNVbmRDVTBNNlhqUTJuWVVadllEajQ?oc=5",
+      "source": "The New York Times",
+      "published": "2027-01-02T01:40:57+00:00",
+      "lang": "en",
+      "title_ko": "JetBlue 비행기는 기수 기어를 올린 채 착륙한 후 플로리다에서 대피했습니다"
+     },
+     {
+      "title": "美 이란 공격에 월가 '블랙 먼데이' 오나…유가·국채금리 동반 급등 경계",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Hc25HWHBONER6RE01bnFmbVRmTVNGMFJ0UEphaDBJZTNrUnZZbDZCU2trdXlGYmZuenRRX1h4djhxamszUktCZTlvNV9QTnZrTnR2OUFmVXFEbVcw?oc=5",
+      "source": "뉴스핌",
+      "published": "2027-01-02T01:24:00+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "뉴욕증시, 중동 군사 긴장·금리 압박에 일제 하락",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3R2xlSlNMN0dNSW5rTzZHRlZ1aFpUOWEyODl5WnhtLXB1YmxzdE11T0I4Ym5iNXN4NFV5d1lYMkl4MHBDZmZnbHVVRXBWZE5GYUc3N1c1d9IBXEFVX3lxTFBVNEYxZmdkYTdXX3d3djU1Zzl6T3R6ckhaMnhpMXV2bHNXWEpTSFY2dmJuSU01N093dVNZc2NzelJPbXVRczNRSm9JMGlyLWp0SC1qS3owMUllNWJt?oc=5",
+      "source": "기독일보",
+      "published": "2027-01-02T01:22:19+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "2027년 글로벌 금융시장 3대 리스크는?",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44Zm81UENzTFcxaHNudzUwSlVCVnNRY3FVcEpvODlWREVaWXI2WkdMNGNDTFVKakdGak1pY2lXbERFb3B2eU04emFoM1FXMkJfaHJXdWY4RnZGemFkdk1hYXlvYWl6Z2Q5aV96UHJaUW_SAXRBVV95cUxPaVVkSVk1eEFoRlVEU2dXcE1XNjNabFdpbDlCNFJCLVFpRXpNQ2JfWjlrYUx3eUl0eTNpa0YzbjRQQ2JjZ1dHa2dVLUg0WGJrTXJUMEs0TUJKTGVpSTRwcWh5Z0pjWjZtTVg5MlVrdzNhV1BwWA?oc=5",
+      "source": "더페어",
+      "published": "2027-01-02T01:10:51+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "하메네이 벙커 피격…혁명수비대 총사령관도 생사 불명",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Rb1h1dUM0WFRPaVduZmlEYmlPdHNmUEhBa0JZTlcydTNDOU9QaHBSYkdNWlpGM0U2MEx3eGtYNDZkSjJXRkY4ZXI3WnMyakNj?oc=5",
+      "source": "블루밍비트",
+      "published": "2027-01-02T00:54:48+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "Should You Sell Your Stocks When the Market Is Shaky? Here's What 100 Years of History Suggest.",
+      "link": "https://www.fool.com/investing/2027/01/01/should-you-sell-your-stocks-when-the-market-is-shaky-here-s-what-100-years-of-history-suggest/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2027-01-01T20:12:24+00:00",
+      "published": "2027-01-02T00:50:02+00:00",
       "lang": "en",
-      "title_ko": "S&P 500이 4개월 연속 하락해 연말을 마감했습니다. 1941년 이후 그런 일은 일어나지 않았다"
+      "title_ko": "시장이 흔들리면 주식을 팔아야 할까요? 100년의 역사가 제안하는 바는 다음과 같습니다."
      },
      {
-      "title": "Bitcoin Has Flunked Every Test",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY1VVdEtDNDlkS1ZfSmtSamVhQ1RwemRGODAxbDlWSmVzQXdPODhBZzJ5N3RzeXhla2FiaFNhVl9yYmR2N3JFbllYMkxNMUg2YXBfM2wxQmNYTjhSbDRPTWltTGVubWJVaXFqUzc0bnNkODBuanJyVE5uRmFNUjhtYS1iT1I?oc=5",
-      "source": "WSJ",
-      "published": "2027-01-01T20:08:28+00:00",
-      "lang": "en",
-      "title_ko": "비트코인은 모든 테스트에서 낙제했습니다"
+      "title": "[다음 주 증시 전망] '수출 1조 달러' 신기록 확인…새해 첫 주 코스피, 장비 허가·CES·삼성 4Q·美 고용 4개 시험대",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRTmxiN0N0aTJoUTJuU1JfNVRXelhzQ0xyRU0tSktwd0xrb0dZbWwxNFVsWHRhVXVOSFFTeVdud1BPbEUtenZ4d3ZWTzZ3SjVkNnpwMjhHM2NoZUNQMDFGTkdHLWlWRVFFbjBuTmY1TQ?oc=5",
+      "source": "톱뉴스",
+      "published": "2027-01-01T23:58:11+00:00",
+      "lang": "ko"
      },
      {
-      "title": "Gucci owner Kering dumped more than 150,000 handbags, shoes and other luxury goods last year",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVkZuNzBWQUhyaU8yR2N2Vl83RGVLd1hzc0Zsb0hUVDdaSnhOeU1HQWI4Z180dllhVGJRQ3VRODI2dERYTF9DbEhleEhxZVlOaTlCMmdPMlBIRVdMYi1jN1ZMS1VoWHlXRHZjZjB4RjI4V0dUeG1jMTZyQl9sdVRiRXBidWo?oc=5",
-      "source": "CBS News",
-      "published": "2027-01-01T19:44:43+00:00",
-      "lang": "en",
-      "title_ko": "구찌 오너 케링은 지난해 15만 개 이상의 핸드백, 신발, 기타 명품을 버렸습니다."
+      "title": "미·이스라엘, 새해 첫날 이란 공습···가자지구서도 15명 숨져",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSYklmdEdOOFZ0UXBBYU9ybnlMSU93VVhmZERpdGFCMFJFc0lqd0ZPVWJqemdpRG5WQ0FuNzBjbURRcy1TYnRaREQtX2tMS3RscVNnZnNCVjR6MTJXSjF6cDNBUE1feV9WVF930gFvQVVfeXFMTnhqdFRNb0x0Z3ZfQ2hrWkg3VTRtVmJqU3h1T2poZi1wbEdINUtzSFBVdTloa3FUbndzN0ZpXzBwSHNSOG8xYjkxRDFtbXkwblN3Ym5xV1pETUlLcU5DbVR5aGZrWWlSc0syTDV4OUJz?oc=5",
+      "source": "글로벌E",
+      "published": "2027-01-01T23:31:44+00:00",
+      "lang": "ko"
      },
      {
-      "title": "Why Rubrik Stock Surged 17.6% This Week",
-      "link": "https://www.fool.com/coverage/market-movers/2027/01/01/why-rubrik-stock-surged-17-6-this-week/?.tsrc=rss",
+      "title": "AMD Was an $11 Stock 10 Years Ago. Here’s What a $1,000 Investment Became",
+      "link": "https://247wallst.com/investing/2027/01/01/amd-was-an-11-stock-10-years-ago-heres-what-a-1000-investment-became/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2027-01-01T19:38:13+00:00",
+      "published": "2027-01-01T23:07:49+00:00",
       "lang": "en",
-      "title_ko": "이번 주 Rubrik 주식이 17.6% 급등한 이유"
-     },
-     {
-      "title": "Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There",
-      "link": "https://www.tikr.com/blog/opinion-broadcom-micron-and-nvidia-should-do-very-well-next-year-per-bryn-talkington-the-markets-earnings-growth-lives-there?ref=yahoofinance&tlnk=yf-270101-64jr3rxq&.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2027-01-01T18:36:24+00:00",
-      "lang": "en",
-      "title_ko": "의견: Bryn Talkington의 말에 따르면 Broadcom, Micron 및 Nvidia는 \"내년에는 아주 좋은 결과를 얻을 것입니다\"라고 합니다. 시장의 수익 성장이 거기에 있습니다"
-     },
-     {
-      "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVHM4dlp5QUFIVHRXU0V3QlY5TmJGZW9rWWVaS0thYzkybTlhelVMMmd1TUFlY1cxOFMyNzFVcVpmbXZaRENSLVVaWFJtZXNZVTJwMzd0dXNDTGpIX1RuTlV4MzBvSkxjR1MydGpEZG92MTVYVUE3MzlBMW1IY3c1eE9FRDhxNTkwbl9MeGg3ckkyeFJUZmNSSlpBcFVCdw?oc=5",
-      "source": "The Guardian",
-      "published": "2027-01-01T18:33:00+00:00",
-      "lang": "en",
-      "title_ko": "중국, 폭주하는 AI 모델을 억제하는 법안 제안, 미국 안전 조약에 대한 희망 커져"
-     },
-     {
-      "title": "‘Get ready for Monday’ as data point to New Year’s swings - Jim Bianco (SPY)",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYTJnVzlzaUtPcTRmcWUzUlFqY0MyWmJUR1NiZEF3VEtlYjdkdGRkdjI0ZzVFT1l5V1hJbm10ekdNTDNVQWRjbjduSWk5UEwxZU42d0JEOFp5M2dpbHZxLXVRT3UzUmw1ZzNHUkZUZmhCN1RBRHRuNmRBV1Zrb2UzMklFZ01JeGpCWkhpaDEteHlfYlQ5WFdWRUlBS2hnaEQzN1JlMjYtYw?oc=5",
-      "source": "Seeking Alpha",
-      "published": "2027-01-01T18:10:25+00:00",
-      "lang": "en",
-      "title_ko": "새해 변화를 나타내는 데이터 포인트인 '월요일을 준비하세요' - Jim Bianco(SPY)"
-     },
-     {
-      "title": "Much loved California restaurant mogul dies suddenly, leaving behind wife and two young sons",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSjRLVUlleTFObFZ2WjdoWDd6SkRrQlVOQ0NIUzh1Z1ItR2VfTlFwSHI1cVdFVjA4RVNHNWJkMjFJN0ZlcHRpeDFRSWJmZXRQUG1yTnNpRlFKTS1ZZ1E1LWYzRzNJX2ZWaG9Kb2RFOGpmcWhseGxBVWZvZllTS3haQWRZRVZUMGthS2V2MHhMdVBJMGFsUmEyNlN1NU1pZDZVRGoxd1M1VUtrZmto?oc=5",
-      "source": "New York Post",
-      "published": "2027-01-01T17:56:00+00:00",
-      "lang": "en",
-      "title_ko": "많은 사랑을 받은 캘리포니아 레스토랑 거물이 아내와 어린 두 아들을 남기고 갑자기 사망했습니다."
-     },
-     {
-      "title": "Tolls for drivers, fares for MTA and PATH riders going up in 2027",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV3hGcm1qdmVjVy1YR2dvNTZsMGF3ZXlWdk5PYnM2cHhwWUVEeFJxY1QxcjlCSjczTHNBYUNZVW9HOU54S1VzQVo0am9qdGxVUFp5TS1pLUtBTlhWM3NzMHBZWUk3SEdERldMRnNpRmJ6MkFCNDhCYVduS1AwbEs0RVJHQkh1T3BrVE1HcTNxNnJ5VjJXWWc?oc=5",
-      "source": "Gothamist",
-      "published": "2027-01-01T17:49:00+00:00",
-      "lang": "en",
-      "title_ko": "2027년에 운전자 통행료, MTA 및 PATH 탑승자 요금이 인상됩니다."
+      "title_ko": "AMD는 10년 전에는 11달러의 주식이었습니다. 1,000달러 투자의 결과는 다음과 같습니다."
      }
     ],
     "keywords": [
@@ -6135,19 +6129,9 @@
       "ko": "연준"
      },
      {
-      "word": "trump",
-      "count": 6,
-      "ko": "트럼프"
-     },
-     {
-      "word": "data",
+      "word": "hikes",
       "count": 5,
-      "ko": "데이터/지표"
-     },
-     {
-      "word": "earnings",
-      "count": 5,
-      "ko": "실적"
+      "ko": null
      },
      {
       "word": "inflation",
@@ -6155,39 +6139,49 @@
       "ko": "인플레이션"
      },
      {
+      "word": "million",
+      "count": 5,
+      "ko": "백만달러"
+     },
+     {
       "word": "rate",
       "count": 5,
       "ko": "금리"
      },
      {
-      "word": "anthropic",
-      "count": 4,
-      "ko": "앤트로픽"
+      "word": "street",
+      "count": 5,
+      "ko": "월가"
      },
      {
-      "word": "china",
-      "count": 4,
-      "ko": "중국"
+      "word": "trump",
+      "count": 5,
+      "ko": "트럼프"
      },
      {
-      "word": "hikes",
+      "word": "wall",
+      "count": 5,
+      "ko": "월가"
+     },
+     {
+      "word": "growth",
+      "count": 4,
+      "ko": "성장"
+     },
+     {
+      "word": "law",
       "count": 4,
       "ko": null
+     },
+     {
+      "word": "rates",
+      "count": 4,
+      "ko": "금리"
      },
      {
       "word": "s&p",
       "count": 4,
       "ko": "S&P"
-     },
-     {
-      "word": "spacex",
-      "count": 4,
-      "ko": "스페이스X"
-     },
-     {
-      "word": "york",
-      "count": 4,
-      "ko": null
      },
      {
       "word": "ai-driven",
@@ -6200,9 +6194,9 @@
       "ko": null
      },
      {
-      "word": "california",
+      "word": "anthropic",
       "count": 3,
-      "ko": null
+      "ko": "앤트로픽"
      }
     ],
     "keyword_base_count": 120
@@ -6210,8 +6204,8 @@
   },
   "calendar": {
    "status": "ok",
-   "attempted_at": "2027-01-01T20:41:38+00:00",
-   "last_success_at": "2027-01-01T20:41:38+00:00",
+   "attempted_at": "2027-01-02T02:50:21+00:00",
+   "last_success_at": "2027-01-02T02:50:21+00:00",
    "error": null,
    "data": {
     "today_et": "2027-01-01",

@@ -1,28 +1,28 @@
 {
- "generated_at": "2027-01-02T02:50:21+00:00",
+ "generated_at": "2027-01-02T06:57:30+00:00",
  "sections": {
   "fx": {
    "status": "ok",
-   "attempted_at": "2027-01-02T02:50:21+00:00",
-   "last_success_at": "2027-01-02T02:50:21+00:00",
+   "attempted_at": "2027-01-02T06:57:30+00:00",
+   "last_success_at": "2027-01-02T06:57:30+00:00",
    "error": null,
    "data": {
-    "as_of": "2026-12-31",
-    "rate": 1333.61,
-    "prev_rate": 1330.55,
-    "prev_date": "2026-12-30",
-    "change_pct": 0.23,
+    "as_of": "2027-01-02",
+    "rate": 1326.8,
+    "prev_rate": 1333.61,
+    "prev_date": "2026-12-31",
+    "change_pct": -0.51,
     "summary": [
-     "환율이 3원 올랐어요 (1달러 = 1,334원).",
-     "달러가 비싸지면, 미국 주식을 원화로 따진 가치는 늘어나요."
+     "환율이 7원 내렸어요 (1달러 = 1,327원).",
+     "달러가 싸지면, 미국 주식을 원화로 따진 가치는 줄어들어요."
     ],
     "source": "Yahoo Finance"
    }
   },
   "nasdaq": {
    "status": "ok",
-   "attempted_at": "2027-01-02T02:50:21+00:00",
-   "last_success_at": "2027-01-02T02:50:21+00:00",
+   "attempted_at": "2027-01-02T06:57:30+00:00",
+   "last_success_at": "2027-01-02T06:57:30+00:00",
    "error": null,
    "data": {
     "name": "나스닥 종합",
@@ -1741,13 +1741,13 @@
      "summary": "원화로 투자했다면 나스닥 지수는 -0.73%예요 (달러 기준 -0.96% + 환율 +0.23% 효과)."
     },
     "live": false,
-    "fetched_at": "2027-01-02T02:50:39+00:00"
+    "fetched_at": "2027-01-02T06:57:42+00:00"
    }
   },
   "sp500": {
    "status": "ok",
-   "attempted_at": "2027-01-02T02:50:21+00:00",
-   "last_success_at": "2027-01-02T02:50:21+00:00",
+   "attempted_at": "2027-01-02T06:57:30+00:00",
+   "last_success_at": "2027-01-02T06:57:30+00:00",
    "error": null,
    "data": {
     "name": "S&P 500",
@@ -3299,13 +3299,13 @@
      "summary": "원화로 투자했다면 S&P 500 지수는 -0.67%예요 (달러 기준 -0.90% + 환율 +0.23% 효과)."
     },
     "live": false,
-    "fetched_at": "2027-01-02T02:50:39+00:00"
+    "fetched_at": "2027-01-02T06:57:42+00:00"
    }
   },
   "gold": {
    "status": "ok",
-   "attempted_at": "2027-01-02T02:50:21+00:00",
-   "last_success_at": "2027-01-02T02:50:21+00:00",
+   "attempted_at": "2027-01-02T06:57:30+00:00",
+   "last_success_at": "2027-01-02T06:57:30+00:00",
    "error": null,
    "data": {
     "name": "국제 금값",
@@ -4744,13 +4744,13 @@
      "summary": "원화로 투자했다면 금 값은 +2.02%예요 (달러 기준 +1.79% + 환율 +0.23% 효과)."
     },
     "live": false,
-    "fetched_at": "2027-01-02T02:50:39+00:00"
+    "fetched_at": "2027-01-02T06:57:42+00:00"
    }
   },
   "fear_greed": {
    "status": "ok",
-   "attempted_at": "2027-01-02T02:50:21+00:00",
-   "last_success_at": "2027-01-02T02:50:21+00:00",
+   "attempted_at": "2027-01-02T06:57:30+00:00",
+   "last_success_at": "2027-01-02T06:57:30+00:00",
    "error": null,
    "data": {
     "score": 40.69,
@@ -5153,8 +5153,8 @@
   },
   "vix": {
    "status": "ok",
-   "attempted_at": "2027-01-02T02:50:21+00:00",
-   "last_success_at": "2027-01-02T02:50:21+00:00",
+   "attempted_at": "2027-01-02T06:57:30+00:00",
+   "last_success_at": "2027-01-02T06:57:30+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-31",
@@ -5437,13 +5437,13 @@
      ]
     ],
     "live": false,
-    "fetched_at": "2027-01-02T02:50:39+00:00"
+    "fetched_at": "2027-01-02T06:57:42+00:00"
    }
   },
   "movers": {
    "status": "ok",
-   "attempted_at": "2027-01-02T02:50:21+00:00",
-   "last_success_at": "2027-01-02T02:50:21+00:00",
+   "attempted_at": "2027-01-02T06:57:30+00:00",
+   "last_success_at": "2027-01-02T06:57:30+00:00",
    "error": null,
    "data": {
     "universe": "나스닥-100",
@@ -5553,20 +5553,20 @@
       },
       "news": [
        {
-        "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
-        "link": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html?.tsrc=rss",
+        "title": "Elon Musk Says Starship Will Enable ‘Radical Breakthroughs’ in Space Exploration, Calls Rivals’ Goals ‘Simply Too Low’",
+        "link": "https://finance.yahoo.com/technology/articles/elon-musk-says-starship-enable-033006813.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2027-01-01T22:37:00+00:00",
+        "published": "2027-01-02T03:30:06+00:00",
         "lang": "en",
-        "title_ko": "Hochul은 OpenAI, Google 및 Musk의 SpaceX에 AI 재해를 보고할 수 있는 72시간을 제공하지만 대부분의 법에 따라 피해가 먼저 발생하도록 요구합니다."
+        "title_ko": "Elon Musk는 Starship이 우주 탐사에서 '급격한 돌파구'를 가능하게 할 것이며 라이벌의 목표는 '단순히 너무 낮음'이라고 말합니다."
        },
        {
-        "title": "SpaceX Celebrates “Five Starship Flights” in 2026. UBS’s $230 Target Needs 1,500 a Year by 2031",
-        "link": "https://www.tikr.com/blog/spacex-celebrates-five-starship-flights-in-2026-ubss-230-target-needs-1500-a-year-by-2031?ref=yahoofinance&tlnk=yf-270101-jhqc6h3j&.tsrc=rss",
+        "title": "SpaceX Is ‘All In’ on Orbital AI Data Centers, but Former Executive Questions Elon Musk’s Vision: ‘It’s Hard to Make Them Cost-Competitive’",
+        "link": "https://finance.yahoo.com/technology/ai/articles/spacex-orbital-ai-data-centers-023004615.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2027-01-01T20:16:32+00:00",
+        "published": "2027-01-02T02:30:04+00:00",
         "lang": "en",
-        "title_ko": "SpaceX는 2026년에 \"5개의 우주선 비행\"을 기념합니다. UBS의 230달러 목표는 2031년까지 연간 1,500개가 필요합니다."
+        "title_ko": "SpaceX는 궤도 AI 데이터 센터에 '올인'되어 있지만 전 임원 질문 Elon Musk의 비전: '비용 경쟁력을 갖추기가 어렵습니다'"
        }
       ]
      },
@@ -5771,20 +5771,20 @@
       },
       "news": [
        {
-        "title": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026",
-        "link": "https://www.thestreet.com/investing/stocks/cathie-wood-dumped-nvidia-stock-1-billion-tech-bet-2026?.tsrc=rss",
+        "title": "3 Top Consumer Stocks to Buy in January and Hold for 10 Years",
+        "link": "https://www.fool.com/investing/2027/01/02/3-top-consumer-stocks-to-buy-in-january-and-hold-for-10-years/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2027-01-02T02:17:00+00:00",
+        "published": "2027-01-02T06:35:02+00:00",
         "lang": "en",
-        "title_ko": "Cathie Wood는 2026년에 10억 달러 기술 투자를 위해 Nvidia 주식을 버렸습니다."
+        "title_ko": "1월에 매수하고 10년 동안 보유할 상위 3개 소비재 주식"
        },
        {
-        "title": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027",
-        "link": "https://www.fool.com/investing/2027/01/01/prediction-nvidia-will-cut-forward-guidance-within-the-first-few-months-of-2027/?.tsrc=rss",
+        "title": "Prediction: Jensen Huang Will Be Out as Nvidia's CEO Again By the End of 2027",
+        "link": "https://www.fool.com/investing/2027/01/02/prediction-jensen-huang-will-be-out-as-nvidia-s-ceo-again-by-the-end-of-2027/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2027-01-01T22:53:02+00:00",
+        "published": "2027-01-02T05:20:02+00:00",
         "lang": "en",
-        "title_ko": "예측: Nvidia는 2027년 처음 몇 달 내에 향후 지침을 삭감할 예정입니다."
+        "title_ko": "예측: Jensen Huang이 2027년 말까지 다시 Nvidia의 CEO로 사임할 것입니다."
        }
       ]
      },
@@ -5864,20 +5864,20 @@
       },
       "news": [
        {
-        "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
-        "link": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html?.tsrc=rss",
+        "title": "Elon Musk Says Starship Will Enable ‘Radical Breakthroughs’ in Space Exploration, Calls Rivals’ Goals ‘Simply Too Low’",
+        "link": "https://finance.yahoo.com/technology/articles/elon-musk-says-starship-enable-033006813.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2027-01-01T22:37:00+00:00",
+        "published": "2027-01-02T03:30:06+00:00",
         "lang": "en",
-        "title_ko": "Hochul은 OpenAI, Google 및 Musk의 SpaceX에 AI 재해를 보고할 수 있는 72시간을 제공하지만 대부분의 법에 따라 피해가 먼저 발생하도록 요구합니다."
+        "title_ko": "Elon Musk는 Starship이 우주 탐사에서 '급격한 돌파구'를 가능하게 할 것이며 라이벌의 목표는 '단순히 너무 낮음'이라고 말합니다."
        },
        {
-        "title": "SpaceX Celebrates “Five Starship Flights” in 2026. UBS’s $230 Target Needs 1,500 a Year by 2031",
-        "link": "https://www.tikr.com/blog/spacex-celebrates-five-starship-flights-in-2026-ubss-230-target-needs-1500-a-year-by-2031?ref=yahoofinance&tlnk=yf-270101-jhqc6h3j&.tsrc=rss",
+        "title": "SpaceX Is ‘All In’ on Orbital AI Data Centers, but Former Executive Questions Elon Musk’s Vision: ‘It’s Hard to Make Them Cost-Competitive’",
+        "link": "https://finance.yahoo.com/technology/ai/articles/spacex-orbital-ai-data-centers-023004615.html?.tsrc=rss",
         "source": "Yahoo Finance",
-        "published": "2027-01-01T20:16:32+00:00",
+        "published": "2027-01-02T02:30:04+00:00",
         "lang": "en",
-        "title_ko": "SpaceX는 2026년에 \"5개의 우주선 비행\"을 기념합니다. UBS의 230달러 목표는 2031년까지 연간 1,500개가 필요합니다."
+        "title_ko": "SpaceX는 궤도 AI 데이터 센터에 '올인'되어 있지만 전 임원 질문 Elon Musk의 비전: '비용 경쟁력을 갖추기가 어렵습니다'"
        }
       ]
      },
@@ -5916,13 +5916,13 @@
      }
     ],
     "live": false,
-    "fetched_at": "2027-01-02T02:50:39+00:00"
+    "fetched_at": "2027-01-02T06:57:42+00:00"
    }
   },
   "sectors": {
    "status": "ok",
-   "attempted_at": "2027-01-02T02:50:21+00:00",
-   "last_success_at": "2027-01-02T02:50:21+00:00",
+   "attempted_at": "2027-01-02T06:57:30+00:00",
+   "last_success_at": "2027-01-02T06:57:30+00:00",
    "error": null,
    "data": {
     "as_of": "2026-12-31",
@@ -6037,96 +6037,100 @@
      }
     ],
     "live": false,
-    "fetched_at": "2027-01-02T02:50:39+00:00"
+    "fetched_at": "2027-01-02T06:57:42+00:00"
    }
   },
   "news": {
    "status": "ok",
-   "attempted_at": "2027-01-02T02:50:21+00:00",
-   "last_success_at": "2027-01-02T02:50:21+00:00",
+   "attempted_at": "2027-01-02T06:57:30+00:00",
+   "last_success_at": "2027-01-02T06:57:30+00:00",
    "error": null,
    "data": {
     "items": [
      {
-      "title": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026",
-      "link": "https://www.thestreet.com/investing/stocks/cathie-wood-dumped-nvidia-stock-1-billion-tech-bet-2026?.tsrc=rss",
+      "title": "엔비디아 65% 하락 시나리오…증시는 1월 4일 재개",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYY0JPc1ZDZWlHME56eDhHMF9GX0VvSmZzakpOQTdfNGdZM3lvelIybGZMVFRncmUzSnJDUnF5S251aUdZUVdTZlhubw?oc=5",
+      "source": "재경일보",
+      "published": "2027-01-02T06:10:22+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "긴축 우려에 뉴욕증시 하락… 스페이스X는 AI 무단 활용 논란",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuSHBmMUVoQmJ4ekRDYVhfR19tU2NwS2VlaU5xV3hfbEJycnBuNjlyS0pCcEZLdWx2NmhtZ01sWFNvazE1RV9WdUIyeVhuX25EanZsYkpBLV8?oc=5",
+      "source": "네이버페이 머니스토리",
+      "published": "2027-01-02T05:56:53+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "JetBlue flight makes emergency landing at Fort Lauderdale airport sliding partially off runway",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS1l0NTNGLS0zODdIdkpCamZoajZTZUhYRmRKa25FY05GNmJlLUNpQU04ZzF1enp5R3ZhN0ZjZ2V3UTNCS1pzZkJFTHRENXY0VThHYW1ZekF3czZFeWRJLVU3TXhIa0VZSXFSUWEzMXFHd3NfMjQtSTUzZXFQVTRSNlBEYzZDRVhOZmRhSTdJOWliX3RYQ0VONElFbWRoMEpRc0FTblBR?oc=5",
+      "source": "CBS News",
+      "published": "2027-01-02T05:03:39+00:00",
+      "lang": "en",
+      "title_ko": "JetBlue 여객기, 포트로더데일 공항에 비상착륙, 활주로 일부 미끄러져 미끄러져"
+     },
+     {
+      "title": "Will the Fed Burst the AI Bubble? Tom Lee Bets on a Different Ending",
+      "link": "https://beincrypto.com/tom-lee-fed-ai-boom-bitcoin/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
       "source": "Yahoo Finance",
-      "published": "2027-01-02T02:17:00+00:00",
+      "published": "2027-01-02T04:32:42+00:00",
       "lang": "en",
-      "title_ko": "Cathie Wood는 2026년에 10억 달러 기술 투자를 위해 Nvidia 주식을 버렸습니다."
+      "title_ko": "연준은 AI 거품을 터뜨릴 것인가? Tom Lee는 다른 결말에 베팅합니다"
      },
      {
-      "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcWR0VnJNWG1kUmpNaWhKT0l5QUFCSTR5UFl4OWtzRFBsUWRxQVlSd0tpVHVwWGs4MWs0VGhvYno5NTlUOTN3UHprMThwakZMc1Itd3FMeUY5bm9lSFVUQXRDdnQ1bVV2Y00wQk5vNWNVbmRDVTBNNlhqUTJuWVVadllEajQ?oc=5",
-      "source": "The New York Times",
-      "published": "2027-01-02T01:40:57+00:00",
-      "lang": "en",
-      "title_ko": "JetBlue 비행기는 기수 기어를 올린 채 착륙한 후 플로리다에서 대피했습니다"
-     },
-     {
-      "title": "美 이란 공격에 월가 '블랙 먼데이' 오나…유가·국채금리 동반 급등 경계",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Hc25HWHBONER6RE01bnFmbVRmTVNGMFJ0UEphaDBJZTNrUnZZbDZCU2trdXlGYmZuenRRX1h4djhxamszUktCZTlvNV9QTnZrTnR2OUFmVXFEbVcw?oc=5",
-      "source": "뉴스핌",
-      "published": "2027-01-02T01:24:00+00:00",
+      "title": "미국 반도체 수출통제법 발효 앞두고…뉴욕증시 반도체주 일제히 하락",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNS3dnT01Ec2FIdldNT1FGc2w0QWRmRWRMVGJ4Wi1WUnNBbjRsc2FaWWg0aFoyVWVpc3dMVHhGellUT21vNW1CemJ6MUpCNHVSTTBrNHZGeUJMNmJwRkVSVHE5VGxySmFVcDNrLWJkZw?oc=5",
+      "source": "전남일보|진일보",
+      "published": "2027-01-02T03:52:57+00:00",
       "lang": "ko"
      },
      {
-      "title": "뉴욕증시, 중동 군사 긴장·금리 압박에 일제 하락",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3R2xlSlNMN0dNSW5rTzZHRlZ1aFpUOWEyODl5WnhtLXB1YmxzdE11T0I4Ym5iNXN4NFV5d1lYMkl4MHBDZmZnbHVVRXBWZE5GYUc3N1c1d9IBXEFVX3lxTFBVNEYxZmdkYTdXX3d3djU1Zzl6T3R6ckhaMnhpMXV2bHNXWEpTSFY2dmJuSU01N093dVNZc2NzelJPbXVRczNRSm9JMGlyLWp0SC1qS3owMUllNWJt?oc=5",
-      "source": "기독일보",
-      "published": "2027-01-02T01:22:19+00:00",
+      "title": "이란 공습설·구리 관세까지…빛바랜 4년 연속 랠리[뉴욕마감]",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6ZnRyMkhaNkVfRm9Wd3l5ektHa2tZSFNNY3V4SmZ1Zkl5WmF3TGtDODlrRHd0NDJzdjN1RWVocnFGVjVTR1hiSzRubHhDbUZ0Z1lXNjlvUnB6VURqZVhnYkdDeFhiczgy0gFuQVVfeXFMUDJOTEtxZEk4dTZOWG4zYWx0MjFvNW04Zjd6OXg1NWtiOW5qaHEyMDVUeVdhb2pTdGxUUHlHbDlTZ3NfYkt1OUUxR2haeDVILUcyVUJuLWQwRkV0WEcxVHBWNHhDcllIZVd0WVJXYlE?oc=5",
+      "source": "머니투데이",
+      "published": "2027-01-02T03:24:04+00:00",
       "lang": "ko"
      },
      {
-      "title": "2027년 글로벌 금융시장 3대 리스크는?",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44Zm81UENzTFcxaHNudzUwSlVCVnNRY3FVcEpvODlWREVaWXI2WkdMNGNDTFVKakdGak1pY2lXbERFb3B2eU04emFoM1FXMkJfaHJXdWY4RnZGemFkdk1hYXlvYWl6Z2Q5aV96UHJaUW_SAXRBVV95cUxPaVVkSVk1eEFoRlVEU2dXcE1XNjNabFdpbDlCNFJCLVFpRXpNQ2JfWjlrYUx3eUl0eTNpa0YzbjRQQ2JjZ1dHa2dVLUg0WGJrTXJUMEs0TUJKTGVpSTRwcWh5Z0pjWjZtTVg5MlVrdzNhV1BwWA?oc=5",
-      "source": "더페어",
-      "published": "2027-01-02T01:10:51+00:00",
+      "title": "배당락·공습에도 견조한 증시, 1월 수급 반전 기대",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmcGNzUlNZQkZZV2YzOWZZNjZwNkljdlVjZ25iVE9BejdIZTRfRUtnWHlhdUZLaWw0bXpIR1Vabk1lM1JCMFQtTE5qVnNIZWN4WW94VUJPN1RMQQ?oc=5",
+      "source": "네이버페이 머니스토리",
+      "published": "2027-01-02T03:21:07+00:00",
       "lang": "ko"
      },
      {
-      "title": "하메네이 벙커 피격…혁명수비대 총사령관도 생사 불명",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Rb1h1dUM0WFRPaVduZmlEYmlPdHNmUEhBa0JZTlcydTNDOU9QaHBSYkdNWlpGM0U2MEx3eGtYNDZkSjJXRkY4ZXI3WnMyakNj?oc=5",
+      "title": "트럼프, 이란 재공습…지금 알아야 할 것만 정리했습니다｜Global Money Club",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1obDNSYnVOOFdUWnZ1eTYzRU81OXhDTjJlaVBSbGVPRFdrM0ZmS0pwUGRDMjF3V3poeXN3WDU2b1JNWHU5TXZRTEh1TW1nUTNQMGZ5Qk1iVkRlTjg?oc=5",
+      "source": "중앙일보",
+      "published": "2027-01-02T03:00:00+00:00",
+      "lang": "ko"
+     },
+     {
+      "title": "트럼프 \"하메네이·혁명수비대 총사령관 사망 가능성 50~70%\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50SG5GTU1Lbm1ucUJkSnc5eWNmMVljWVRXeWM2SFQ5amxvVWFCXzBWRDRjVkRoRXVYaXluUTB1WmhESjQ0QXZCTlRyWWlpbFRK?oc=5",
       "source": "블루밍비트",
-      "published": "2027-01-02T00:54:48+00:00",
+      "published": "2027-01-02T02:52:40+00:00",
       "lang": "ko"
      },
      {
-      "title": "Should You Sell Your Stocks When the Market Is Shaky? Here's What 100 Years of History Suggest.",
-      "link": "https://www.fool.com/investing/2027/01/01/should-you-sell-your-stocks-when-the-market-is-shaky-here-s-what-100-years-of-history-suggest/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2027-01-02T00:50:02+00:00",
+      "title": "Bitcoin price news: BTC falls 4% on fresh wave of attacks against Iran",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS00yZnY2d1g2WE5UTVdsTWlhV3d2R0hyTnhnS0ZIbTZGLW5TODMxa2hTX1RJZzM2V0FFZWg0T1FXQ2tkV1ExVjR5QS1CZXliUG02U1JzbERNUjNzZEQ2WmFGWnFmTlRJMUJobnU0MjZ4VDhrdXh2b1NPT29rU3gzc1ZMNmFJSmFKdERXZ2h1S0tSTVhHcE5KTmt1RTh3b2tnN1lVUDdKM3FvRDdmM2c?oc=5",
+      "source": "CoinDesk",
+      "published": "2027-01-02T02:45:00+00:00",
       "lang": "en",
-      "title_ko": "시장이 흔들리면 주식을 팔아야 할까요? 100년의 역사가 제안하는 바는 다음과 같습니다."
-     },
-     {
-      "title": "[다음 주 증시 전망] '수출 1조 달러' 신기록 확인…새해 첫 주 코스피, 장비 허가·CES·삼성 4Q·美 고용 4개 시험대",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRTmxiN0N0aTJoUTJuU1JfNVRXelhzQ0xyRU0tSktwd0xrb0dZbWwxNFVsWHRhVXVOSFFTeVdud1BPbEUtenZ4d3ZWTzZ3SjVkNnpwMjhHM2NoZUNQMDFGTkdHLWlWRVFFbjBuTmY1TQ?oc=5",
-      "source": "톱뉴스",
-      "published": "2027-01-01T23:58:11+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "미·이스라엘, 새해 첫날 이란 공습···가자지구서도 15명 숨져",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSYklmdEdOOFZ0UXBBYU9ybnlMSU93VVhmZERpdGFCMFJFc0lqd0ZPVWJqemdpRG5WQ0FuNzBjbURRcy1TYnRaREQtX2tMS3RscVNnZnNCVjR6MTJXSjF6cDNBUE1feV9WVF930gFvQVVfeXFMTnhqdFRNb0x0Z3ZfQ2hrWkg3VTRtVmJqU3h1T2poZi1wbEdINUtzSFBVdTloa3FUbndzN0ZpXzBwSHNSOG8xYjkxRDFtbXkwblN3Ym5xV1pETUlLcU5DbVR5aGZrWWlSc0syTDV4OUJz?oc=5",
-      "source": "글로벌E",
-      "published": "2027-01-01T23:31:44+00:00",
-      "lang": "ko"
-     },
-     {
-      "title": "AMD Was an $11 Stock 10 Years Ago. Here’s What a $1,000 Investment Became",
-      "link": "https://247wallst.com/investing/2027/01/01/amd-was-an-11-stock-10-years-ago-heres-what-a-1000-investment-became/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2027-01-01T23:07:49+00:00",
-      "lang": "en",
-      "title_ko": "AMD는 10년 전에는 11달러의 주식이었습니다. 1,000달러 투자의 결과는 다음과 같습니다."
+      "title_ko": "비트코인 가격 뉴스: 이란에 대한 새로운 공격으로 BTC가 4% 하락"
      }
     ],
     "keywords": [
      {
       "word": "fed",
-      "count": 8,
+      "count": 9,
       "ko": "연준"
+     },
+     {
+      "word": "trump",
+      "count": 6,
+      "ko": "트럼프"
      },
      {
       "word": "hikes",
@@ -6139,29 +6143,24 @@
       "ko": "인플레이션"
      },
      {
-      "word": "million",
-      "count": 5,
-      "ko": "백만달러"
-     },
-     {
       "word": "rate",
       "count": 5,
       "ko": "금리"
      },
      {
-      "word": "street",
+      "word": "s&p",
       "count": 5,
-      "ko": "월가"
+      "ko": "S&P"
      },
      {
-      "word": "trump",
-      "count": 5,
-      "ko": "트럼프"
+      "word": "anthropic",
+      "count": 4,
+      "ko": "앤트로픽"
      },
      {
-      "word": "wall",
-      "count": 5,
-      "ko": "월가"
+      "word": "data",
+      "count": 4,
+      "ko": "데이터/지표"
      },
      {
       "word": "growth",
@@ -6179,14 +6178,14 @@
       "ko": "금리"
      },
      {
-      "word": "s&p",
+      "word": "street",
       "count": 4,
-      "ko": "S&P"
+      "ko": "월가"
      },
      {
-      "word": "ai-driven",
-      "count": 3,
-      "ko": null
+      "word": "wall",
+      "count": 4,
+      "ko": "월가"
      },
      {
       "word": "americans",
@@ -6194,9 +6193,9 @@
       "ko": null
      },
      {
-      "word": "anthropic",
+      "word": "baby",
       "count": 3,
-      "ko": "앤트로픽"
+      "ko": null
      }
     ],
     "keyword_base_count": 120
@@ -6204,11 +6203,11 @@
   },
   "calendar": {
    "status": "ok",
-   "attempted_at": "2027-01-02T02:50:21+00:00",
-   "last_success_at": "2027-01-02T02:50:21+00:00",
+   "attempted_at": "2027-01-02T06:57:30+00:00",
+   "last_success_at": "2027-01-02T06:57:30+00:00",
    "error": null,
    "data": {
-    "today_et": "2027-01-01",
+    "today_et": "2027-01-02",
     "start": "2027-01-01",
     "end": "2027-03-31",
     "events": [
@@ -6319,12 +6318,6 @@
     "warnings": [],
     "sessions": [
      {
-      "date": "2026-12-31",
-      "open": "2026-12-31T23:30:00+09:00",
-      "close": "2027-01-01T06:00:00+09:00",
-      "early": false
-     },
-     {
       "date": "2027-01-04",
       "open": "2027-01-04T23:30:00+09:00",
       "close": "2027-01-05T06:00:00+09:00",
@@ -6406,6 +6399,12 @@
       "date": "2027-01-22",
       "open": "2027-01-22T23:30:00+09:00",
       "close": "2027-01-23T06:00:00+09:00",
+      "early": false
+     },
+     {
+      "date": "2027-01-25",
+      "open": "2027-01-25T23:30:00+09:00",
+      "close": "2027-01-26T06:00:00+09:00",
       "early": false
      }
     ]
